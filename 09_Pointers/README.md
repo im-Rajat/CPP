@@ -203,7 +203,49 @@ cout << "sizeof(*ptrChar) = " << sizeof(*ptrChar) << endl;    // 1 (size of char
     void (*funcPtr)(int) = myFunction;  // Pointer to a function taking an integer argument
     ```
 
-<hr>
+## C/C++ `const` Pointers Cheat Sheet
+
+### Golden Rules
+1. **Read Right-to-Left:** Start from the variable name and read backward.
+2. **The `*` Divider:**
+   - `const` **before** `*` -> **Value** is locked (Read-Only Data).
+   - `const` **after** `*` -> **Pointer** is locked (Fixed Address).
+3. **`const` Binding Rule:** `const` locks whatever is immediately to its **left** (if nothing is on the left, it locks what is on its **right**).
+
+---
+
+### Quick Reference Matrix
+
+| Declaration | Read Right-to-Left | Change Value (`*p = 20`) | Change Address (`p = &b`) | Must Initialize? |
+| :--- | :--- | :--- | :--- | :--- |
+| `const int* p`<br>`int const* p` | Pointer to a `const int` | **No** (Error) | **Yes** | No |
+| `int* const p` | `const` pointer to an `int` | **Yes** | **No** (Error) | **Yes** |
+| `const int* const p` | `const` pointer to a `const int` | **No** (Error) | **No** (Error) | **Yes** |
+
+---
+
+### Code Snippets & Rules
+
+```cpp
+int a = 10, b = 20;
+
+// 1. Pointer to Constant (Data is locked, pointer can move)
+const int* p1 = &a;     // Same as: int const* p1 = &a;
+// *p1 = 99;            // ERROR: Cannot modify value
+p1 = &b;                // OK: Can point elsewhere
+
+// 2. Constant Pointer (Address is locked, data can change)
+int* const p2 = &a;     // MUST initialize on declaration
+*p2 = 99;               // OK: 'a' becomes 99
+// p2 = &b;             // ERROR: Cannot change address
+
+// 3. Constant Pointer to Constant (Both locked)
+const int* const p3 = &a;
+// *p3 = 99;            // ERROR
+// p3 = &b;             // ERROR
+```
+
+---
 
 # References
 
