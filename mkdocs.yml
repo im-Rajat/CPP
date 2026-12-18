@@ -66,8 +66,8 @@ nav:
       - Strings: 100-Strings/README.md
       - Functions: 110-Functions/README.md
       - Structures: 120-Structures/README.md
-  - OOP:
-      - Classes & Objects: 130-Classes-and-Objects/README.md
+  - OOPS:
+      - Introduction to OOPS: 130-Introduction-to-OOPS/README.md
       - Constructors & Destructors: 140-Constructors-and-Destructors/README.md
       - Operator Overloading: 150-Operator-Overloading/README.md
       - Inheritance: 160-Inheritance/README.md

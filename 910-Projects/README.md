@@ -29,7 +29,7 @@ A menu-driven console banking system that saves every account to a file, so the 
 
 | Concept | Topic note |
 |---|---|
-| Classes, objects, `this` | [Classes & Objects](../130-Classes-and-Objects/README.md) |
+| Classes, objects, `this` | [Classes & Objects](../130-Introduction-to-OOPS/README.md) |
 | Constructors and destructors | [Constructors & Destructors](../140-Constructors-and-Destructors/README.md) |
 | Operator overloading with friend functions (`<<`, `>>`) | [Operator Overloading](../150-Operator-Overloading/README.md) |
 | Static data members/functions, friends | [Friend, Static & Inner Classes](../180-Friend-Static-and-Inner-Classes/README.md) |

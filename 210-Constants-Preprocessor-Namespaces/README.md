@@ -223,7 +223,7 @@ int main() {
 
 - [Pointers and References](../090-Pointers-References/README.md) – pointer to constant, constant pointer, constant pointer to constant
 - [Functions](../110-Functions/README.md) – call by reference
-- [Classes and Objects](../130-Classes-and-Objects/README.md) – member functions
+- [Classes and Objects](../130-Introduction-to-OOPS/README.md) – member functions
 - [Interview Questions](../900-Interview-Questions/README.md)
 
 ## Sources

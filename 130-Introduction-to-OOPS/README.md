@@ -1,4 +1,4 @@
-# Classes and Objects (Introduction to OOPS)
+# Introduction to OOPS (Classes and Objects)
 
 OOP stands for **Object-Oriented Programming**. It is about creating objects that contain both data and functions.
 

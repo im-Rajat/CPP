@@ -192,7 +192,7 @@ classDiagram
 ## Related Topics
 
 - [Friend, Static and Inner Classes](../180-Friend-Static-and-Inner-Classes/README.md) – friend functions and friend classes
-- [Classes and Objects](../130-Classes-and-Objects/README.md) – member functions, scope resolution operator, `this` pointer
+- [Classes and Objects](../130-Introduction-to-OOPS/README.md) – member functions, scope resolution operator, `this` pointer
 - [IO Streams and Files](../220-IO-Streams-and-Files/README.md) – `ostream`, `cout`, `cin`
 - [Interview Questions](../900-Interview-Questions/README.md) – "C++ Friend Function"
 

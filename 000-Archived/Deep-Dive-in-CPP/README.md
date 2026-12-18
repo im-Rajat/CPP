@@ -23,7 +23,7 @@ This folder keeps the raw material for the course. The notes themselves live in 
 | 09 Pointers | [PDF](09-Pointers/Section09-Pointers.pdf) | [090 Pointers & References](../../090-Pointers-References/README.md) |
 | 10 Strings | [PDF](10-Strings/Section10-Strings.pdf) | [100 Strings](../../100-Strings/README.md) |
 | 11 Functions | [PDF](11-Functions/Section11-Functions.pdf) | [110 Functions](../../110-Functions/README.md) (function templates → [200](../../200-Templates/README.md)) |
-| 12 Introduction to OOPS | [PDF](12-Introduction-to-OOPS/Section12-Introduction-to-OOPS.pdf) | [130 Classes & Objects](../../130-Classes-and-Objects/README.md), [140 Constructors](../../140-Constructors-and-Destructors/README.md) |
+| 12 Introduction to OOPS | [PDF](12-Introduction-to-OOPS/Section12-Introduction-to-OOPS.pdf) | [130 Introduction to OOPS](../../130-Introduction-to-OOPS/README.md), [140 Constructors](../../140-Constructors-and-Destructors/README.md) |
 | 13 Operator Overloading | [PDF](13-Operator-Overloading/Section13-Operator-Overloading.pdf) | [150 Operator Overloading](../../150-Operator-Overloading/README.md) |
 | 14 Inheritance | [PDF](14-Inheritance/Section14-Inheritance.pdf) | [160 Inheritance](../../160-Inheritance/README.md) |
 | 15 Base Class Pointer Derived Class Object | [PDF](15-Base-Class-Pointer-Derived-Class-Object/Section15-Base-Class-Pointer-Derived-Class-Object.pdf) | [160 Inheritance](../../160-Inheritance/README.md) |

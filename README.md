@@ -18,7 +18,8 @@ Topic-wise C++ notes. Every topic has **one** note that combines what I learned 
 | 100 | [Strings](100-Strings/README.md) | char arrays, `<cstring>`, `std::string`, iterators |
 | 110 | [Functions](110-Functions/README.md) | Overloading, default args, parameter passing, return by address/reference, scope, static, recursion, function pointers |
 | 120 | [Structures](120-Structures/README.md) | `struct` |
-| 130 | [Classes & Objects](130-Classes-and-Objects/README.md) | OOP principles, classes, objects on heap, data hiding, accessors/mutators, `::`, inline, `this`, struct vs class |
+|  | **OOPS (Object-Oriented Programming): 130 – 180** |  |
+| 130 | [Introduction to OOPS (Classes & Objects)](130-Introduction-to-OOPS/README.md) | What OOP is, the 4 principles, classes, objects on heap, data hiding, accessors/mutators, `::`, inline, `this`, struct vs class |
 | 140 | [Constructors & Destructors](140-Constructors-and-Destructors/README.md) | Constructor types, shallow/deep copy, destructors, virtual destructors, delegation |
 | 150 | [Operator Overloading](150-Operator-Overloading/README.md) | Member, friend and insertion operator overloading |
 | 160 | [Inheritance](160-Inheritance/README.md) | Constructors in inheritance, is-a/has-a, access specifiers, types, diamond problem, base pointer to derived object |

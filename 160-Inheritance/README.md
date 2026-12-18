@@ -379,7 +379,7 @@ int main() {
 
 ## Related Topics
 
-- [Classes and Objects](../130-Classes-and-Objects/README.md) – classes, access specifiers basics, getters/setters
+- [Classes and Objects](../130-Introduction-to-OOPS/README.md) – classes, access specifiers basics, getters/setters
 - [Constructors and Destructors](../140-Constructors-and-Destructors/README.md) – constructor/destructor order in inheritance, virtual destructors
 - [Polymorphism](../170-Polymorphism/README.md) – function overriding, virtual functions, abstract classes
 - [Interview Questions](../900-Interview-Questions/README.md) – "Inheritance", "Constructor and Destructor Calling Order"
