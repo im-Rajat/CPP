@@ -43,7 +43,7 @@ jobs:
         run: |
           mkdir docs
           rsync -av --exclude='docs' --exclude='.git' --exclude='.github' --exclude='mkdocs.yml' \
-            --exclude='Course_Files' --exclude='*.one' --exclude='*.mp4' --exclude='Original_Markdown_Notes' \
+            --exclude='Course_Files' --exclude='*.one' --exclude='*.mp4' --exclude='Original-Markdown-Notes' \
             ./ docs/
           
       # Build the static HTML files into the default 'site/' folder
