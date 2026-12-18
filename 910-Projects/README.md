@@ -47,4 +47,4 @@ A menu-driven console banking system that saves every account to a file, so the 
 
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 25: Student Project - Banking System ([PDF notes](../000-Archived/Deep-Dive-in-CPP/25-Student-Project-Banking-System/Section25-Student-Project-Banking-System.pdf))
+- Deep Dive in C++ – my section notes: [Section 25: Student Project - Banking System](../000-Archived/Deep-Dive-in-CPP/25-Student-Project-Banking-System/Section25-Student-Project-Banking-System.pdf)

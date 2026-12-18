@@ -399,17 +399,7 @@ classDiagram
 
 - [ClassPointer.cpp](ClassPointer.cpp) – a `Base*` pointing to a `Derived` object can call only `Base` functions (`ptr->func2()` is commented out as an error); a `Derived*` to a `Base` object is invalid (commented out); heap objects with `new Derived` and `new Derived()`.
 
-## Related Topics
-
-- [Classes and Objects](../130-OOPS-Classes-and-Objects/README.md) – classes, access specifiers basics, getters/setters
-- [Constructors and Destructors](../140-Constructors-and-Destructors/README.md) – constructor/destructor order in inheritance, virtual destructors
-- [Polymorphism](../170-Polymorphism/README.md) – function overriding, virtual functions, abstract classes
-- [Interview Questions](../900-Interview-Questions/README.md) – "Inheritance", "Constructor and Destructor Calling Order"
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 14: Inheritance ([PDF notes](../000-Archived/Deep-Dive-in-CPP/14-Inheritance/Section14-Inheritance.pdf))
-- Deep Dive in C++ (Udemy) – Section 15: Base Class Pointer Derived Class Object ([PDF notes](../000-Archived/Deep-Dive-in-CPP/15-Base-Class-Pointer-Derived-Class-Object/Section15-Base-Class-Pointer-Derived-Class-Object.pdf))
-- Deep Dive in C++ (Udemy) – Section 27: Miscellaneous #2 – Constructor in Inheritance ([PDF notes](../000-Archived/Deep-Dive-in-CPP/27-Miscellaneous-2/Section27-Miscellaneous-2.pdf))
-- W3Schools C++ Tutorial (personal summary) – <https://www.w3schools.com/cpp/>
-- Deep Dive in C++ (Udemy) – Section 24: C++11 ([PDF notes](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf)) – `final`
+- Deep Dive in C++ – my section notes: [Section 14: Inheritance](../000-Archived/Deep-Dive-in-CPP/14-Inheritance/Section14-Inheritance.pdf) · [Section 15: Base Class Pointer Derived Class Object](../000-Archived/Deep-Dive-in-CPP/15-Base-Class-Pointer-Derived-Class-Object/Section15-Base-Class-Pointer-Derived-Class-Object.pdf) · [Section 27: Miscellaneous #2 – Constructor in Inheritance](../000-Archived/Deep-Dive-in-CPP/27-Miscellaneous-2/Section27-Miscellaneous-2.pdf) · [Section 24: C++11](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf) (`final`)
+- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)

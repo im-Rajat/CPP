@@ -357,14 +357,6 @@ flowchart TD
 4.  Android
 5.  iOS
 
-## Related Topics
-
-- [Program Development](../020-Program-Development/README.md) – programming paradigms, flow charts, compile/link/load steps and main memory layout
-- [C++ Basics](../030-CPP-Basics/README.md) – writing and running the first C++ program
-- [Data Types and Variables](../040-Data-Types-and-Variables/README.md) – octal/hex literal prefixes in C++
-- [Operators](../050-Operators/README.md) – bitwise operators work on the binary representation
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 2: Essential Fundamentals ([PDF notes](../000-Archived/Deep-Dive-in-CPP/02-Essential-Fundamentals/Section02-Essential-Fundamentals.pdf))
-- Deep Dive in C++ (Udemy) – Section 26: Miscellaneous #1 – Number Systems and conversions ([PDF notes](../000-Archived/Deep-Dive-in-CPP/26-Miscellaneous-1/Section26-Miscellaneous-1.pdf))
+- Deep Dive in C++ – my section notes: [Section 2: Essential Fundamentals](../000-Archived/Deep-Dive-in-CPP/02-Essential-Fundamentals/Section02-Essential-Fundamentals.pdf) · [Section 26: Miscellaneous #1 – Number Systems and conversions](../000-Archived/Deep-Dive-in-CPP/26-Miscellaneous-1/Section26-Miscellaneous-1.pdf)

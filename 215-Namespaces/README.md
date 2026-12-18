@@ -100,14 +100,6 @@ int main() {
 
 - [Namespaces.cpp](Namespaces.cpp) – two namespaces `First` and `Second` each define `fun()`; `using namespace First` makes `fun()` call the first one, `Second::fun()` calls the other.
 
-## Related Topics
-
-- [C++ Basics](../030-CPP-Basics/README.md) – `using namespace std;` and the program without it
-- [Preprocessor Directives](../210-Preprocessor-Directives/README.md) – `#include`
-- [Classes and Objects](../130-OOPS-Classes-and-Objects/README.md) – scope resolution operator `::`
-- [Interview Questions](../900-Interview-Questions/README.md)
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 20: Constants, Preprocessor Directives, and Namespaces ([PDF notes](../000-Archived/Deep-Dive-in-CPP/20-Constants-Preprocessor-Directives-and-Namespaces/Section20-Constants-Preprocessor-Directives-and-Namespaces.pdf))
-- Personal notes: Namespace in C++ (formerly in 99_Miscellaneous)
+- Deep Dive in C++ – my section notes: [Section 20: Constants, Preprocessor Directives, and Namespaces](../000-Archived/Deep-Dive-in-CPP/20-Constants-Preprocessor-Directives-and-Namespaces/Section20-Constants-Preprocessor-Directives-and-Namespaces.pdf)

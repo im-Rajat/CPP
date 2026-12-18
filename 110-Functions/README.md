@@ -544,17 +544,8 @@ sum(5, 1, 4, 3, 10, 2);   // n=5 elements
 - [recursive_functions.cpp](recursive_functions.cpp) – printing before vs after the recursive call (`5 4 3 2 1 0` vs `0 1 2 3 4 5`)
 - [return_pointer_reference.cpp](return_pointer_reference.cpp) – returning a heap array by pointer and returning by reference to use a function call as an L-value
 
-## Related Topics
-
-- [Pointers and References](../090-Pointers-and-References/README.md) – pointers, references and `const` pointers used by call by address / call by reference
-- [Templates](../200-Templates/README.md) – function templates (generic functions) and class templates
-- [Polymorphism](../170-Polymorphism/README.md) – function overriding and runtime polymorphism with virtual functions
-- [Constants (`const`)](../040-Data-Types-and-Variables/README.md#constants-const) – `const` parameters (`const int &x`) and `const` member functions
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 11: Functions ([PDF notes](../000-Archived/Deep-Dive-in-CPP/11-Functions/Section11-Functions.pdf))
-- W3Schools C++ Tutorial (personal summary) – C++ Functions, Pass By Reference, Pass By Pointer, Function Overloading (<https://www.w3schools.com/cpp/>)
+- Deep Dive in C++ – my section notes: [Section 11: Functions](../000-Archived/Deep-Dive-in-CPP/11-Functions/Section11-Functions.pdf) · [Section 20: Constants, Preprocessor Directives, and Namespaces](../000-Archived/Deep-Dive-in-CPP/20-Constants-Preprocessor-Directives-and-Namespaces/Section20-Constants-Preprocessor-Directives-and-Namespaces.pdf) (`const` reference parameters) · [Section 24: C++11](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf) (lambda expressions, ellipses)
+- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
 - C++ Core Guidelines: [GitHub - isocpp/CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
-- Deep Dive in C++ (Udemy) – Section 20: Constants, Preprocessor Directives, and Namespaces ([PDF notes](../000-Archived/Deep-Dive-in-CPP/20-Constants-Preprocessor-Directives-and-Namespaces/Section20-Constants-Preprocessor-Directives-and-Namespaces.pdf)) – `const` reference parameters
-- Deep Dive in C++ (Udemy) – Section 24: C++11 ([PDF notes](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf)) – lambda expressions, ellipses

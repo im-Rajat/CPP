@@ -140,13 +140,6 @@ flowchart TD
     CodeSec ~~~ Heap ~~~ Stack
 ```
 
-## Related Topics
-
-- [Computer Fundamentals](../010-Computer-Fundamentals/README.md) – how a computer works, compiler vs interpreter
-- [C++ Basics](../030-CPP-Basics/README.md) – the `First.cpp` program and the online IDE
-- [Pointers and References](../090-Pointers-and-References/README.md) – using heap memory with `new` / `delete`
-- [Functions](../110-Functions/README.md) – function calls and stack frames
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 3: Program Development ([PDF notes](../000-Archived/Deep-Dive-in-CPP/03-Program-Development/Section03-Program-Development.pdf))
+- Deep Dive in C++ – my section notes: [Section 3: Program Development](../000-Archived/Deep-Dive-in-CPP/03-Program-Development/Section03-Program-Development.pdf)

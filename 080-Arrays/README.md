@@ -391,14 +391,7 @@ for (auto &row : A) {      // Access each row by reference
 - [reference_in_array.cpp](reference_in_array.cpp) – shows that a for-each copy does not change the array while `int &i` does, and iterates a 2D `string` array by reference.
 - [stl_array.cpp](stl_array.cpp) – creates a `std::array<int, 5>` and reads elements with `[]` and `.at()`.
 
-## Related Topics
-
-- [Loops](../070-Loops/README.md) – `for`, while and range-based for loops
-- [Pointers and References](../090-Pointers-and-References/README.md) – references and pointers in depth
-- [Strings](../100-Strings/README.md) – character arrays
-- [STL](../230-STL/README.md) – `std::array`, `std::vector` and other containers
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 8: Arrays ([PDF notes](../000-Archived/Deep-Dive-in-CPP/08-Arrays/Section08-Arrays.pdf))
-- W3Schools C++ Tutorial (personal summary) – C++ Arrays, Omit Array Size (<https://www.w3schools.com/cpp/>)
+- Deep Dive in C++ – my section notes: [Section 8: Arrays](../000-Archived/Deep-Dive-in-CPP/08-Arrays/Section08-Arrays.pdf)
+- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)

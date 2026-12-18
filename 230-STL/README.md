@@ -308,13 +308,6 @@ int main() {
 - [STL.cpp](STL.cpp) – `std::list` with `push_back`, iterator loop that increments each value (`++*itr`), `pop_back` and a range-based for loop.
 - [STL_Map.cpp](STL_Map.cpp) – `std::map<int, string>` with `insert(pair...)`, iterator loop over `first`/`second`, `find()` and `operator[]`.
 
-## Related Topics
-
-- [Arrays](../080-Arrays/README.md) – built-in arrays and `std::array`
-- [Templates](../200-Templates/README.md) – STL containers and algorithms are templates
-- [Data Types & Variables](../040-Data-Types-and-Variables/README.md#type-inference-auto-and-decltype-c11) – `auto`; [Loops](../070-Loops/README.md) – range-based for loop
-- [Interview Questions](../900-Interview-Questions/README.md)
-
 ## Conceptual Review Questions
 
 **Q: From where does insertion and deletion get accomplished in Queues?**
@@ -342,5 +335,4 @@ int main() {
 
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 23: Standard Template Library ([PDF notes](../000-Archived/Deep-Dive-in-CPP/23-STL/Section23-STL.pdf))
-- Personal STL cheat sheet `CPP_STL.cpp` (formerly in 99_Miscellaneous)
+- Deep Dive in C++ – my section notes: [Section 23: Standard Template Library](../000-Archived/Deep-Dive-in-CPP/23-STL/Section23-STL.pdf)

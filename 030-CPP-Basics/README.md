@@ -147,24 +147,9 @@ cout << "Hello World!";
 - [simple_program.cpp](simple_program.cpp) – "Hello World" with `using namespace std;`
 - [simple_program_without_namespace.cpp](simple_program_without_namespace.cpp) – "Hello World" using the `std::` prefix instead of `using namespace std;`
 
-## Related Topics
-
-- [Program Development](../020-Program-Development/README.md) – editing, compiling, linking, loading and executing a program
-- [Data Types and Variables](../040-Data-Types-and-Variables/README.md) – variables, identifiers, constants and data types
-- [Operators](../050-Operators/README.md) – arithmetic, logical, bitwise operators and math functions
-- [Strings](../100-Strings/README.md) – `string`, `getline` and `cin` with strings
-- [Preprocessor Directives](../210-Preprocessor-Directives/README.md) – more on `#include`
-- [Namespaces](../215-Namespaces/README.md) – more on `namespace std`
-- [IO Streams and Files](../220-IO-Streams-and-Files/README.md) – `cin` / `cout` in depth
-- [Interview Questions](../900-Interview-Questions/README.md)
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 1: Introduction ([PDF notes](../000-Archived/Deep-Dive-in-CPP/01-Introduction/Section01-Introduction.pdf))
-- Deep Dive in C++ (Udemy) – Section 4: Compiler and IDE Setup ([PDF notes](../000-Archived/Deep-Dive-in-CPP/04-Compiler-and-IDE-Setup/Section04-Compiler-and-IDE-Setup.pdf))
-- Deep Dive in C++ (Udemy) – Section 5: C++ Basics ([PDF notes](../000-Archived/Deep-Dive-in-CPP/05-CPP-Basics/Section05-CPP-Basics.pdf); course files in the repo at `000-Archived/Deep-Dive-in-CPP/05-CPP-Basics/Course_Files/`, not published)
-- Course page: [https://www.udemy.com/course/cpp-deep-dive](https://www.udemy.com/course/cpp-deep-dive)
-- W3Schools C++ Tutorial (personal summary) – [https://www.w3schools.com/cpp/](https://www.w3schools.com/cpp/)
+- Deep Dive in C++ – my section notes: [Section 1: Introduction](../000-Archived/Deep-Dive-in-CPP/01-Introduction/Section01-Introduction.pdf) · [Section 4: Compiler and IDE Setup](../000-Archived/Deep-Dive-in-CPP/04-Compiler-and-IDE-Setup/Section04-Compiler-and-IDE-Setup.pdf) · [Section 5: C++ Basics](../000-Archived/Deep-Dive-in-CPP/05-CPP-Basics/Section05-CPP-Basics.pdf)
+- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
 - Online IDE: [https://www.onlinegdb.com](https://www.onlinegdb.com)
-- GeeksForGeeks, ChatGPT
 - Indentation styles: [https://en.wikipedia.org/wiki/Indentation_style](https://en.wikipedia.org/wiki/Indentation_style)

@@ -247,12 +247,7 @@ while (i < 5);
 
 - `continue` statement can apply in other loops as well.
 
-## Related Topics
-
-- [Conditional Statements](../060-Conditional-Statements/README.md) – `break` in `switch`
-- [Arrays](../080-Arrays/README.md) – looping through arrays with `for` and for-each
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 7: Loops ([PDF notes](../000-Archived/Deep-Dive-in-CPP/07-Loops/Section07-Loops.pdf))
-- W3Schools C++ Tutorial (personal summary) – C++ Loops, `break` and `continue` in Loops (<https://www.w3schools.com/cpp/>)
+- Deep Dive in C++ – my section notes: [Section 7: Loops](../000-Archived/Deep-Dive-in-CPP/07-Loops/Section07-Loops.pdf)
+- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)

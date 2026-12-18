@@ -1,6 +1,5 @@
 # C/C++ Interview Questions
 
-
 ```cpp
 #include<stdio.h>
 #include <iostream>
@@ -43,7 +42,6 @@ public:
 Node *n1 = new Node(1, NULL);
 ```
 
-
 ### Q) Dynamic Memory Allocation
 
 To dynamically allocate an array of 10 integers in C, you can use `malloc`.
@@ -56,7 +54,6 @@ int *p = malloc(sizeof(int)*10);
 
   * The `malloc()` function allocates memory during program execution.
   * It does not initialize the allocated memory; the memory contains garbage values.
-
 
 #### Q) calloc()
 
@@ -88,18 +85,15 @@ int *p; // p is a pointer to an integer
 p = &a; // p now holds the address of a
 ```
 
-
 ### Q) NULL Pointer in C
 
   * A **NULL pointer** is a pointer that does not point to any memory address.
   * Assigning a `0` value or the `NULL` macro to a pointer makes it a NULL pointer.
 
-
 ### Q) Far Pointer in C
 
   * A **far pointer** is a 32-bit pointer that can access memory outside the default memory segment.
   * It was primarily used in 16-bit segmented memory architectures (like MS-DOS) to access the entire 1MB of addressable memory.
-
 
 ### Q) What is Dangling Pointer in C++
 
@@ -114,7 +108,6 @@ free(ptr);                     // Deallocate memory, ptr is now a dangling point
 ptr = NULL;                    // ptr is no longer a dangling pointer
 ```
 
-
 ### Q) Polymorphism in C++
 
 **Polymorphism** means "many forms." It allows objects to behave differently in different situations.
@@ -122,13 +115,11 @@ ptr = NULL;                    // ptr is no longer a dangling pointer
   * **Compile-Time Polymorphism**: Achieved through function overloading and operator overloading. The compiler resolves which function to call at compile time.
   * **Runtime Polymorphism**: Achieved through virtual functions and function overriding. The decision on which function to call is made at runtime.
 
-
 ### Q) Toggling the k-th Bit of a Number
 
 You can toggle the k-th bit of a number `n` using the XOR (`^`) operator.
 
   * `return (n ^ (1 << (k - 1)));`
-
 
 ### Q) Constructor and Destructor Calling Order
 
@@ -136,7 +127,6 @@ For inherited classes, the order of execution is:
 
 1.  **Parent Constructor** -\> **Child Constructor**
 2.  **Child Destructor** -\> **Parent Destructor**
-
 
 ### Q) Void Pointers
 
@@ -153,7 +143,6 @@ ptr = str;      // Valid: a pointer of any type can be assigned to a void pointe
 str = (char*)ptr; // Valid: explicit type casting is required.
 ```
 
-
 ### Q) Abstract Class in C++
 
   * An **abstract class** is a class that has at least one **pure virtual function**.
@@ -161,11 +150,9 @@ str = (char*)ptr; // Valid: explicit type casting is required.
   * You cannot create an object of an abstract class.
   * Derived classes must provide an implementation for all pure virtual functions of the base class.
 
-
 ### Q) Data Abstraction in C++
 
 **Data abstraction** refers to the concept of hiding complex implementation details and showing only the essential features of the object. It helps in managing complexity by separating the interface from the implementation.
-
 
 ### Q) C++ Friend Function
 
@@ -209,7 +196,6 @@ int main()
 }
 ```
 
-
 ### Q) Inheritance
 
 **Inheritance** is a mechanism where a new class (derived class) inherits properties and behaviors from an existing class (base class).
@@ -223,7 +209,6 @@ public:
     float bonus = 5000;
 };
 ```
-
 
 ### Q) Copy Constructor
 
@@ -261,7 +246,6 @@ int main()
 }
 ```
 
-
 ### Q) Fixing Memory Leaks
 
 To prevent memory leaks, you must `delete` any memory that you allocate with `new`. It is also good practice to set the pointer to `NULL` after deleting it to avoid creating a dangling pointer.
@@ -291,7 +275,6 @@ C language uses 4 storage classes, namely:
 | **static** | Data segment | Zero | Within block | Till end of program |
 | **register** | CPU Register | Garbage | Within block | End of block |
 
-
 ### Q) Memory Layout of C Programs :
 
 A typical memory representation of a C program consists of the following sections:
@@ -303,7 +286,6 @@ A typical memory representation of a C program consists of the following section
 5.  Stack
 
 <img src="images/memory_layout.jpg" alt="memory_layout" width="500"/>
-
 
 ### Q) Example of Passing by Pointer:
 
@@ -334,7 +316,6 @@ int main()
 }
 ```
 
-
 ### Q) Example of Passing by Reference:
 
 ```cpp
@@ -362,7 +343,6 @@ int main()
 }
 ```
 
-
 ### Q) Difference between malloc() and calloc()?
 
 | Feature | `calloc()` | `malloc()` |
@@ -371,7 +351,6 @@ int main()
 | **Initialization** | Initializes the content of the memory to zero. | Does not initialize the content of memory, so it contains garbage values. |
 | **Number of arguments** | It consists of two arguments. | It consists of only one argument. |
 | **Return value** | It returns a pointer pointing to the allocated memory. | It returns a pointer pointing to the allocated memory. |
-
 
 ### Q) Polymorphism
 
@@ -450,7 +429,6 @@ int main() {
 }
 ```
 
-
 ### Q) Inheritance :
 
 ```cpp
@@ -489,7 +467,6 @@ class D : private A   // 'private' is default for classes
     // z is not accessible from D
 };
 ```
-
 
 ## References:
 

@@ -258,16 +258,8 @@ cout << log(2);      // Natural logarithm
 - [bitwise_operators.cpp](bitwise_operators.cpp) – AND, OR, XOR, NOT, left shift and logical/arithmetic right shift on `unsigned int` and `int`, with output
 - [postfix_prefix.cpp](postfix_prefix.cpp) – difference between postfix (`x++`) and prefix (`++y`) increment, with output
 
-## Related Topics
-
-- [Computer Fundamentals](../010-Computer-Fundamentals/README.md) – binary numbers used by the bitwise operators
-- [Data Types and Variables](../040-Data-Types-and-Variables/README.md) – `signed` / `unsigned` types
-- [Conditional Statements](../060-Conditional-Statements/README.md) – using relational/logical operators in `if`, short circuit evaluation
-- [Operator Overloading](../150-Operator-Overloading/README.md) – defining operators for your own classes
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 5: C++ Basics ([PDF notes](../000-Archived/Deep-Dive-in-CPP/05-CPP-Basics/Section05-CPP-Basics.pdf); course files in the repo at `000-Archived/Deep-Dive-in-CPP/05-CPP-Basics/Course_Files/`, not published)
-- Deep Dive in C++ (Udemy) – Section 6: Conditional Statements – Relational and Logical Operators ([PDF notes](../000-Archived/Deep-Dive-in-CPP/06-Conditional-Statements/Section06-Conditional-Statements.pdf))
-- W3Schools C++ Tutorial (personal summary) – [https://www.w3schools.com/cpp/](https://www.w3schools.com/cpp/)
+- Deep Dive in C++ – my section notes: [Section 5: C++ Basics](../000-Archived/Deep-Dive-in-CPP/05-CPP-Basics/Section05-CPP-Basics.pdf) · [Section 6: Conditional Statements – Relational and Logical Operators](../000-Archived/Deep-Dive-in-CPP/06-Conditional-Statements/Section06-Conditional-Statements.pdf)
+- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
 - PrepBytes – [https://www.prepbytes.com/blog/cpp-programming/cpp-operator-precedence/](https://www.prepbytes.com/blog/cpp-programming/cpp-operator-precedence/)

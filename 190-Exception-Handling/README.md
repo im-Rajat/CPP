@@ -234,13 +234,7 @@ catch (...) {
 
 - [ExceptionHandling.cpp](ExceptionHandling.cpp) – throws `y` when dividing by zero, catches it as `int` and prints "Division by 0 not possible", then continues to print "Bye".
 
-## Related Topics
-
-- [Inheritance](../160-Inheritance/README.md) – custom exception classes derive from `exception`; catch the child class before the parent
-- [Functions](../110-Functions/README.md#ellipses-variable-number-of-arguments) – ellipsis (`...`) is also used for variadic functions
-- [Interview Questions](../900-Interview-Questions/README.md)
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 18: Exception Handling ([PDF notes](../000-Archived/Deep-Dive-in-CPP/18-Exception-Handling/Section18-Exception-Handling.pdf))
-- W3Schools C++ Tutorial (personal summary) – C++ Exceptions: <https://www.w3schools.com/cpp/>
+- Deep Dive in C++ – my section notes: [Section 18: Exception Handling](../000-Archived/Deep-Dive-in-CPP/18-Exception-Handling/Section18-Exception-Handling.pdf)
+- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)

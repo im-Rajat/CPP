@@ -506,13 +506,7 @@ cout << endl << str3;  // Output: TODAY
 - [iterators.cpp](iterators.cpp) – uppercases a `string` with `string::iterator`, prints it reversed with `reverse_iterator`, and uppercases via index access.
 - [string_functions.cpp](string_functions.cpp) – `std::string` input with `getline`, `push_back`, `pop_back`, and size/length/capacity with `resize` and `shrink_to_fit`.
 
-## Related Topics
-
-- [Arrays](../080-Arrays/README.md) – char arrays are arrays of `char`
-- [Pointers and References](../090-Pointers-and-References/README.md) – `char*` and string literals
-- [STL](../230-STL/README.md) – iterators on other containers
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 10: Strings ([PDF notes](../000-Archived/Deep-Dive-in-CPP/10-Strings/Section10-Strings.pdf))
-- W3Schools C++ Tutorial (personal summary) – C++ Strings, String Operations, `cin` and Strings (<https://www.w3schools.com/cpp/>)
+- Deep Dive in C++ – my section notes: [Section 10: Strings](../000-Archived/Deep-Dive-in-CPP/10-Strings/Section10-Strings.pdf)
+- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)

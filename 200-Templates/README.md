@@ -117,12 +117,6 @@ The complete implementation (dynamic array of size `sz`, "Stack is Full" / "Stac
 - [function_template.cpp](function_template.cpp) – a generic `sum()` function template called with `int`, `float` and `double`
 - [class_template_stack.cpp](class_template_stack.cpp) – a generic `Stack<T>` class template with `push()`/`pop()` defined outside the class, used as `Stack<int>` and `Stack<float>`
 
-## Related Topics
-
-- [Functions](../110-Functions/README.md) – function overloading (one alternative to function templates)
-- [STL](../230-STL/README.md) – the Standard Template Library, built on templates
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 19: Template Functions and Classes ([PDF notes](../000-Archived/Deep-Dive-in-CPP/19-Template-Functions-and-Classes/Section19-Template-Functions-and-Classes.pdf))
-- Deep Dive in C++ (Udemy) – Section 11: Functions (function templates part) ([PDF notes](../000-Archived/Deep-Dive-in-CPP/11-Functions/Section11-Functions.pdf))
+- Deep Dive in C++ – my section notes: [Section 19: Template Functions and Classes](../000-Archived/Deep-Dive-in-CPP/19-Template-Functions-and-Classes/Section19-Template-Functions-and-Classes.pdf) · [Section 11: Functions](../000-Archived/Deep-Dive-in-CPP/11-Functions/Section11-Functions.pdf) (function templates)

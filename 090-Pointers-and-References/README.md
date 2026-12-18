@@ -597,17 +597,8 @@ int *&z = y;  // z is a reference to the pointer y
 - [reference.cpp](reference.cpp) – references as aliases, updating through a reference, and a reference to a pointer
 - [SmartPointers.cpp](SmartPointers.cpp) – `unique_ptr<Rectangle>` with ownership moved by `std::move`, and two `shared_ptr` sharing one object (`use_count()` is 2).
 
-## Related Topics
-
-- [Arrays](../080-Arrays/README.md) – arrays and their relationship with pointers
-- [Functions](../110-Functions/README.md) – function pointers, call by address / call by reference, return by address / reference
-- [Constants (`const`)](../040-Data-Types-and-Variables/README.md#constants-const) – `const` identifiers, `const` in functions, `const` vs `#define`
-- [Interview Questions](../900-Interview-Questions/README.md) – NULL, dangling, far and void pointers, `malloc()` / `calloc()`
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 9: Pointers ([PDF notes](../000-Archived/Deep-Dive-in-CPP/09-Pointers/Section09-Pointers.pdf))
-- Deep Dive in C++ (Udemy) – Section 20: Constants, Preprocessor Directives and Namespaces (constant pointers part) ([PDF notes](../000-Archived/Deep-Dive-in-CPP/20-Constants-Preprocessor-Directives-and-Namespaces/Section20-Constants-Preprocessor-Directives-and-Namespaces.pdf))
-- W3Schools C++ Tutorial (personal summary) – References and Pointers, C++ References, C++ Memory Address, C++ Pointers, Dereferencing, Modify Pointer Value (<https://www.w3schools.com/cpp/>)
+- Deep Dive in C++ – my section notes: [Section 9: Pointers](../000-Archived/Deep-Dive-in-CPP/09-Pointers/Section09-Pointers.pdf) · [Section 24: C++11](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf) (smart pointers) · [Section 20: Constants, Preprocessor Directives and Namespaces](../000-Archived/Deep-Dive-in-CPP/20-Constants-Preprocessor-Directives-and-Namespaces/Section20-Constants-Preprocessor-Directives-and-Namespaces.pdf) (constant pointers)
+- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
 - C++ Core Guidelines: [GitHub - isocpp/CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
-- Deep Dive in C++ (Udemy) – Section 24: C++11 ([PDF notes](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf)) – smart pointers

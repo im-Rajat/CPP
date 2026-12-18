@@ -210,12 +210,6 @@ int main() {
 - [InnerNestedClass.cpp](InnerNestedClass.cpp) – `Outer` holds an `Inner` object and calls its `Display()`; `main` also creates `Outer::Inner` directly.
 - [StaticMembers.cpp](StaticMembers.cpp) – static `count` incremented by every constructor and read via the class name, objects and the static function `getCount()`.
 
-## Related Topics
-
-- [Operator Overloading](../150-Operator-Overloading/README.md) – friend functions are mostly used to overload operators
-- [Classes and Objects](../130-OOPS-Classes-and-Objects/README.md) – access specifiers (private, protected, public)
-- [Interview Questions](../900-Interview-Questions/README.md)
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 17: Friend and Static Members / Inner Classes ([PDF notes](../000-Archived/Deep-Dive-in-CPP/17-Friend-and-Static-Members-Inner-Classes/Section17-Friend-and-Static-Members-Inner-Classes.pdf))
+- Deep Dive in C++ – my section notes: [Section 17: Friend and Static Members / Inner Classes](../000-Archived/Deep-Dive-in-CPP/17-Friend-and-Static-Members-Inner-Classes/Section17-Friend-and-Static-Members-Inner-Classes.pdf)

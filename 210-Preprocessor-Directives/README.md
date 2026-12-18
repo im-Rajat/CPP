@@ -58,13 +58,6 @@ Used to prevent header files from being included multiple times.
 * *Logic:* Define `PI` only if it is not already defined.
 * If we don't use `#ifndef` and `PI` was defined earlier, it gives an error. It is recommended to use this structure.
 
-## Related Topics
-
-- [Constants (`const`)](../040-Data-Types-and-Variables/README.md#constants-const) – `const` vs `#define`, `const` in functions
-- [Namespaces](../215-Namespaces/README.md)
-- [C++ Basics](../030-CPP-Basics/README.md) – `#include` in the first program
-- [Interview Questions](../900-Interview-Questions/README.md)
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 20: Constants, Preprocessor Directives, and Namespaces ([PDF notes](../000-Archived/Deep-Dive-in-CPP/20-Constants-Preprocessor-Directives-and-Namespaces/Section20-Constants-Preprocessor-Directives-and-Namespaces.pdf))
+- Deep Dive in C++ – my section notes: [Section 20: Constants, Preprocessor Directives, and Namespaces](../000-Archived/Deep-Dive-in-CPP/20-Constants-Preprocessor-Directives-and-Namespaces/Section20-Constants-Preprocessor-Directives-and-Namespaces.pdf)

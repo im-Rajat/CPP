@@ -22,4 +22,4 @@ When you learn C++14/17/20 features, add them to their topic note and list them 
 
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 24: C++11 ([PDF notes](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf))
+- Deep Dive in C++ – my section notes: [Section 24: C++11](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf)

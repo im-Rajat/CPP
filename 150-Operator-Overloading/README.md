@@ -189,13 +189,6 @@ classDiagram
 - [FriendOperatorOverloading.cpp](FriendOperatorOverloading.cpp) – `Complex` with `operator+` overloaded as a friend function defined outside the class; `c3 = c1 + c2` (equivalent to `operator+(c1, c2)`).
 - [InsertionOperatorOverloading.cpp](InsertionOperatorOverloading.cpp) – friend `operator<<` for `Complex`, called both as `operator<<(cout, c1)` and as `cout << c1`.
 
-## Related Topics
-
-- [Friend, Static Members and Nested Classes](../180-Friend-Static-Members-Nested-Classes/README.md) – friend functions and friend classes
-- [Classes and Objects](../130-OOPS-Classes-and-Objects/README.md) – member functions, scope resolution operator, `this` pointer
-- [IO Streams and Files](../220-IO-Streams-and-Files/README.md) – `ostream`, `cout`, `cin`
-- [Interview Questions](../900-Interview-Questions/README.md) – "C++ Friend Function"
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 13: Operator Overloading ([PDF notes](../000-Archived/Deep-Dive-in-CPP/13-Operator-Overloading/Section13-Operator-Overloading.pdf))
+- Deep Dive in C++ – my section notes: [Section 13: Operator Overloading](../000-Archived/Deep-Dive-in-CPP/13-Operator-Overloading/Section13-Operator-Overloading.pdf)

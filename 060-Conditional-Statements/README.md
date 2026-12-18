@@ -281,13 +281,7 @@ switch (grade) {
 - [conditional_statements.cpp](conditional_statements.cpp) – reads a number and prints whether it is positive, negative or zero using `if` / `else if` / `else`.
 - [switch_statement.cpp](switch_statement.cpp) – reads a grade (`A`–`F`) and prints a message using a `switch` with `break` and `default`.
 
-## Related Topics
-
-- [Operators](../050-Operators/README.md) – relational and logical operator tables (from Deep Dive Section 6)
-- [Loops](../070-Loops/README.md) – `break` and `continue` inside loops
-- [Interview Questions](../900-Interview-Questions/README.md)
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 6: Conditional Statements ([PDF notes](../000-Archived/Deep-Dive-in-CPP/06-Conditional-Statements/Section06-Conditional-Statements.pdf))
-- W3Schools C++ Tutorial (personal summary) – C++ Conditionals, Short Hand If...Else, C++ Switch Statements (<https://www.w3schools.com/cpp/>)
+- Deep Dive in C++ – my section notes: [Section 6: Conditional Statements](../000-Archived/Deep-Dive-in-CPP/06-Conditional-Statements/Section06-Conditional-Statements.pdf)
+- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)

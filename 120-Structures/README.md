@@ -75,12 +75,3 @@ Structures (also called structs) are a way to group several related variables in
 ## Code Files
 
 - [structures.cpp](structures.cpp) – a `Rectangle` struct with data members and a `calculateArea()` member function, accessed with the dot operator
-
-## Related Topics
-
-- [Classes and Objects](../130-OOPS-Classes-and-Objects/README.md) – classes, and struct vs class in more detail
-- [Arrays](../080-Arrays/README.md) – arrays hold many values of one type; structures group values of different types
-
-## Sources
-
-- Personal notes (Structures); no matching Deep Dive in C++ section

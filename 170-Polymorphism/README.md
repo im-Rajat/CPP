@@ -55,6 +55,8 @@ public:
 
 ## Virtual Functions
 
+> A virtual function marked `final` cannot be overridden ([Inheritance – `final`](../160-Inheritance/README.md#the-final-keyword-c11)), and a base class used polymorphically needs a [virtual destructor](../140-Constructors-and-Destructors/README.md#virtual-destructor).
+
 - **The Problem:** When we create a pointer of a **Base class** and point it to an object of a **Derived class**, and both have a function with the same name (overriding). If we call the function using the base pointer, the **Base class function** is called by default.
 - **The Solution:** To execute the correct function (the one belonging to the object, i.e., the Derived class), we use **Virtual Functions**.
 - **How:** Add the keyword `virtual` before the function in the Base class. Now, if we call the function using a Base class pointer pointing to a Derived object, the **Derived class function** will be called.
@@ -203,15 +205,7 @@ Based on the functions inside the Base Class:
 - [PureVirtualFunctions.cpp](PureVirtualFunctions.cpp) – `Car` with a non-virtual `start()` and a virtual `stop()` (no pure virtual function yet) overridden by `Innova` and `Swift`; through a `Car*`, `start()` always prints "Car started" while `stop()` calls the derived version. (Its output comment for the Innova `ptr->stop()` says "Innova started"; the real output is "Innova stopped".)
 - [AbstractClass.cpp](AbstractClass.cpp) – abstract class `Car` with pure virtual `start()`, implemented by `Innova` and `Swift`; `Car c;` is an error, but a `Car*` can point to either derived object.
 
-## Related Topics
-
-- [Inheritance – `final`](../160-Inheritance/README.md#the-final-keyword-c11) – a `final` virtual function cannot be overridden (C++11)
-- [Inheritance](../160-Inheritance/README.md) – base class pointer to derived class object, generalization vs specialization
-- [Virtual Destructor](../140-Constructors-and-Destructors/README.md#virtual-destructor) – why the base class destructor should be `virtual`
-- [Functions](../110-Functions/README.md) – function overloading (compile-time polymorphism)
-- [Interview Questions](../900-Interview-Questions/README.md) – "Polymorphism in C++", "Polymorphism", "Compare compile time polymorphism and Runtime polymorphism", "Abstract Class in C++"
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 16: Polymorphism ([PDF notes](../000-Archived/Deep-Dive-in-CPP/16-Polymorphism/Section16-Polymorphism.pdf))
-- W3Schools C++ Tutorial (personal summary) – <https://www.w3schools.com/cpp/>
+- Deep Dive in C++ – my section notes: [Section 16: Polymorphism](../000-Archived/Deep-Dive-in-CPP/16-Polymorphism/Section16-Polymorphism.pdf)
+- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)

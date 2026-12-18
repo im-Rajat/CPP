@@ -281,13 +281,7 @@ flowchart LR
 - [Student.txt](Student.txt) – data file written and read by `Serialization.cpp` (`John`, `10`, `CS`).
 - [Test.txt](Test.txt) – same student data (`John`, `10`, `CS`); it is the file name used by the course version of the serialization program (`Serialization248.cpp` in the Section 22 Course_Files).
 
-## Related Topics
-
-- [Operator Overloading](../150-Operator-Overloading/README.md) – overloading `<<` and `>>`
-- [Friend, Static Members and Nested Classes](../180-Friend-Static-Members-Nested-Classes/README.md) – friend functions used for the stream operators
-- [Interview Questions](../900-Interview-Questions/README.md)
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 22: I/O Streams ([PDF notes](../000-Archived/Deep-Dive-in-CPP/22-IO-Streams/Section22-IO-Streams.pdf))
-- W3Schools C++ Tutorial (personal summary) – C++ Files: <https://www.w3schools.com/cpp/>
+- Deep Dive in C++ – my section notes: [Section 22: I/O Streams](../000-Archived/Deep-Dive-in-CPP/22-IO-Streams/Section22-IO-Streams.pdf)
+- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)

@@ -320,17 +320,7 @@ int main() {
 - [Destructor.cpp](Destructor.cpp) – `Demo` class: a local object is destroyed when `fun()` ends; a heap object is destroyed only when `delete p` is called.
 - [VirtualDestructor.cpp](VirtualDestructor.cpp) – `Base` with a `virtual` destructor and `Derived`; shows the construction/destruction order for a local `Derived` object and for `delete` through a `Base*`.
 
-## Related Topics
-
-- [Classes and Objects](../130-OOPS-Classes-and-Objects/README.md) – classes, data hiding (setters/getters), types of functions in a class, `this` pointer
-- [Inheritance](../160-Inheritance/README.md) – constructors in inheritance, calling a parameterized base constructor
-- [Polymorphism](../170-Polymorphism/README.md) – virtual functions and runtime polymorphism
-- [Modern C++](../240-Modern-CPP/README.md) – index of the other C++11 features (auto, final, lambdas, smart pointers, ellipses)
-- [Interview Questions](../900-Interview-Questions/README.md) – "Constructor and Destructor Calling Order", "Copy Constructor", "Fixing Memory Leaks"
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 12: Introduction to OOPS ([PDF notes](../000-Archived/Deep-Dive-in-CPP/12-Introduction-to-OOPS/Section12-Introduction-to-OOPS.pdf))
-- Deep Dive in C++ (Udemy) – Section 21: Destructor and Virtual Destructors ([PDF notes](../000-Archived/Deep-Dive-in-CPP/21-Destructor-and-Virtual-Destructors/Section21-Destructor-and-Virtual-Destructors.pdf))
-- Deep Dive in C++ (Udemy) – Section 24: C++ 11 ([PDF notes](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf))
-- W3Schools C++ Tutorial (personal summary) – <https://www.w3schools.com/cpp/>
+- Deep Dive in C++ – my section notes: [Section 12: Introduction to OOPS](../000-Archived/Deep-Dive-in-CPP/12-Introduction-to-OOPS/Section12-Introduction-to-OOPS.pdf) · [Section 21: Destructor and Virtual Destructors](../000-Archived/Deep-Dive-in-CPP/21-Destructor-and-Virtual-Destructors/Section21-Destructor-and-Virtual-Destructors.pdf) · [Section 24: C++ 11](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf)
+- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)

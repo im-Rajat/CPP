@@ -370,6 +370,8 @@ int main() {
 
 ## Types of Functions in a Class
 
+> `const` member functions (`void Display() const`) are explained in [Constants](../040-Data-Types-and-Variables/README.md#const-member-functions).
+
 - **Constructor** (Non-Parameterized, Parameterized, Copy) – see [Constructors and Destructors](../140-Constructors-and-Destructors/README.md)
 - **Mutators** (`setLength`, `setBreadth`)
 - **Accessors** (`getLength`, `getBreadth`)
@@ -451,17 +453,7 @@ struct Demo {
 - [Classes.cpp](Classes.cpp) – `Rectangle` class with public `length`/`breadth`, `area()` and a perimeter function (named `parameter()`); uses an object on the stack, a pointer to a stack object, and an object created on the heap with `new Rectangle()`.
 - [class_object.cpp](class_object.cpp) – `Rectangle` with `float` members, `area()` defined inside and `perimeter()` defined outside the class with `::`; stack object, pointer to an object, heap objects with `new Rectangle` vs `new Rectangle()`, with the expected output.
 
-## Related Topics
-
-- [Constants – const member functions](../040-Data-Types-and-Variables/README.md#const-member-functions) – `void Display() const`
-- [Structures](../120-Structures/README.md) – structures in C/C++
-- [Pointers and References](../090-Pointers-and-References/README.md) – pointers, `new` and heap memory
-- [Constructors and Destructors](../140-Constructors-and-Destructors/README.md) – constructors, copy constructors (shallow/deep copy), destructors
-- [Inheritance](../160-Inheritance/README.md) – inheritance, access specifier matrix, modes of inheritance
-- [Polymorphism](../170-Polymorphism/README.md) – function overriding, virtual functions, abstract classes
-- [Interview Questions](../900-Interview-Questions/README.md) – "Data Abstraction in C++", "Abstract Class in C++"
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 12: Introduction to OOPS ([PDF notes](../000-Archived/Deep-Dive-in-CPP/12-Introduction-to-OOPS/Section12-Introduction-to-OOPS.pdf))
-- W3Schools C++ Tutorial (personal summary) – <https://www.w3schools.com/cpp/>
+- Deep Dive in C++ – my section notes: [Section 12: Introduction to OOPS](../000-Archived/Deep-Dive-in-CPP/12-Introduction-to-OOPS/Section12-Introduction-to-OOPS.pdf)
+- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)

@@ -577,26 +577,9 @@ int sum = (int)x + 1;  // `x` is explicitly converted to `int`
 - [DataTypes.cpp](DataTypes.cpp) – prints `sizeof` for `char`, `unsigned char`, `int`, `float`, `long`, `double`, `long double` and the `CHAR_MIN`/`CHAR_MAX`, `UCHAR_MAX`, `INT_MIN`/`INT_MAX` limits (note: its comment `// -127 -> 128` for `CHAR_MIN CHAR_MAX` should read `-128 -> 127`; the `long` size shown as 4 is 8 on 64-bit Linux/macOS)
 - [datatypes_size.cpp](datatypes_size.cpp) – prints the size of `char`, `bool`, `int`, `float`, `double`, `long`, `short int`, `long int`, `signed/unsigned long int`, `wchar_t` and the `char` min/max values, with sample output
 
-## Related Topics
-
-- [Computer Fundamentals](../010-Computer-Fundamentals/README.md) – number systems and conversions (binary, octal, hexadecimal)
-- [C++ Basics](../030-CPP-Basics/README.md) – first program, comments, user input
-- [Operators](../050-Operators/README.md)
-- [Arrays](../080-Arrays/README.md), [Pointers and References](../090-Pointers-and-References/README.md), [Functions](../110-Functions/README.md) – the derived types in detail
-- [Strings](../100-Strings/README.md) – the `string` class
-- [Structures](../120-Structures/README.md), [Classes and Objects](../130-OOPS-Classes-and-Objects/README.md) – user-defined types in detail
-- [Inheritance](../160-Inheritance/README.md) – "Constructor in Inheritance" from Deep Dive Section 27 lives there
-- [Polymorphism](../170-Polymorphism/README.md) – virtual functions used by `dynamic_cast`
-- [Preprocessor Directives](../210-Preprocessor-Directives/README.md) – `#define` constants and macros
-- [Pointers and References](../090-Pointers-and-References/README.md#cc-const-pointers-cheat-sheet) – `const` pointers cheat sheet
-- [Modern C++](../240-Modern-CPP/README.md) – index of C++11 features and where each one lives
-
 ## Sources
 
-- Deep Dive in C++ (Udemy) – Section 5: C++ Basics ([PDF notes](../000-Archived/Deep-Dive-in-CPP/05-CPP-Basics/Section05-CPP-Basics.pdf); course files in the repo at `000-Archived/Deep-Dive-in-CPP/05-CPP-Basics/Course_Files/`, not published)
-- Deep Dive in C++ (Udemy) – Section 27: Miscellaneous #2 ([PDF notes](../000-Archived/Deep-Dive-in-CPP/27-Miscellaneous-2/Section27-Miscellaneous-2.pdf); Variables and Literals handout in the repo at `000-Archived/Deep-Dive-in-CPP/27-Miscellaneous-2/Course_Files/VariableLiteralls.pdf`, not published)
-- W3Schools C++ Tutorial (personal summary) – [https://www.w3schools.com/cpp/](https://www.w3schools.com/cpp/)
+- Deep Dive in C++ – my section notes: [Section 5: C++ Basics](../000-Archived/Deep-Dive-in-CPP/05-CPP-Basics/Section05-CPP-Basics.pdf) · [Section 27: Miscellaneous #2](../000-Archived/Deep-Dive-in-CPP/27-Miscellaneous-2/Section27-Miscellaneous-2.pdf) · [Section 20: Constants, Preprocessor Directives, and Namespaces](../000-Archived/Deep-Dive-in-CPP/20-Constants-Preprocessor-Directives-and-Namespaces/Section20-Constants-Preprocessor-Directives-and-Namespaces.pdf) (`const`) · [Section 24: C++11](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf) (`auto`, `decltype`)
+- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
 - GeeksForGeeks – [https://www.geeksforgeeks.org/cpp-data-types/](https://www.geeksforgeeks.org/cpp-data-types/)
 - Unicode – [http://www.unicode.org](http://www.unicode.org)
-- Deep Dive in C++ (Udemy) – Section 20: Constants, Preprocessor Directives, and Namespaces ([PDF notes](../000-Archived/Deep-Dive-in-CPP/20-Constants-Preprocessor-Directives-and-Namespaces/Section20-Constants-Preprocessor-Directives-and-Namespaces.pdf)) – `const`
-- Deep Dive in C++ (Udemy) – Section 24: C++11 ([PDF notes](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf)) – `auto`, `decltype`
