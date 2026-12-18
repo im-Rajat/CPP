@@ -344,6 +344,60 @@ int main() {
 - To avoid dangling pointers, we can set the pointer to `nullptr` or `NULL` after deallocating the memory:
 - `ptr = nullptr;  // Set the pointer to nullptr after deallocating the memory`
 
+## Smart Pointers (C++11)
+
+* Pointers are used for accessing resources external to the program, like Heap Memory.
+* **The Problem:** With standard heap memory, we must manually deallocate it. If we forget, it causes **Memory Leakage**.
+* **Solution:** C++ provides smart pointers which automatically manage memory. When the pointer goes out of scope, it automatically deallocates the memory.
+* Defined in header: `#include <memory>`
+
+```mermaid
+graph TD
+    A[Smart Pointers] --> B[unique_ptr]
+    A --> C[shared_ptr]
+    A --> D[weak_ptr]
+    B --> B1[Strict ownership<br>Cannot be shared]
+    C --> C1[Reference Counting<br>Shared ownership]
+    D --> D1[No Reference Count<br>Prevents Deadlocks]
+```
+
+### 1. unique_ptr
+
+* Instead of `Rectangle *p = new Rectangle(10, 5);`, we write:
+    ```cpp
+    unique_ptr<Rectangle> p1(new Rectangle(10, 5));
+    cout << p1->area();
+    ```
+* `unique_ptr` takes care of deletion when it goes out of scope.
+* Only **one** pointer can point to the object. We cannot share the object with another pointer.
+* We can transfer control to another pointer using `std::move`, removing the first pointer.
+
+### 2. shared_ptr
+
+* Syntax:
+    ```cpp
+    shared_ptr<Rectangle> p1(new Rectangle(10, 5));
+    ```
+* More than one pointer can point to the same object.
+* It maintains a **Reference Counter** (`ref_counter`) to track how many pointers are pointing to the object.
+* We can check the count using `p1.use_count()`.
+
+### 3. weak_ptr
+
+* Same as shared pointer, but it **will not maintain a reference counter**.
+* A `weak_ptr` is created from a `shared_ptr`:
+    ```cpp
+    shared_ptr<Rectangle> p1(new Rectangle(10, 5));
+    weak_ptr<Rectangle> p2(p1);
+    ```
+* It holds a "weak" reference. It does not have a strong hold on the object.
+* **Use Case:** If pointers hold objects and request others, they may form a **deadlock**. Weak pointers are useful to avoid circular dependency deadlocks.
+* It is strictly between unique and shared.
+
+See [SmartPointers.cpp](code/SmartPointers.cpp) for `unique_ptr` with `std::move` and two `shared_ptr` sharing one object.
+
+**Recommendation:** It is suggested to use `unique_ptr` or `shared_ptr` instead of normal pointers to avoid memory leaks. It acts like Garbage Collection.
+
 ## Function Pointers
 
 - Pointers can also store the address of a function. See [Functions – Function Pointers](../110-Functions/README.md#function-pointers).
@@ -541,12 +595,13 @@ int *&z = y;  // z is a reference to the pointer y
 - [pointers.cpp](code/pointers.cpp) – pointer declaration, initialization, dereferencing, modifying a value through a pointer, and `sizeof` of pointers
 - [pointer_arithmetic.cpp](code/pointer_arithmetic.cpp) – pointer increment/decrement, offsets and negative indexing (`p[-2]`) on arrays
 - [reference.cpp](code/reference.cpp) – references as aliases, updating through a reference, and a reference to a pointer
+- [SmartPointers.cpp](code/SmartPointers.cpp) – `unique_ptr<Rectangle>` with ownership moved by `std::move`, and two `shared_ptr` sharing one object (`use_count()` is 2).
 
 ## Related Topics
 
 - [Arrays](../080-Arrays/README.md) – arrays and their relationship with pointers
 - [Functions](../110-Functions/README.md) – function pointers, call by address / call by reference, return by address / reference
-- [Constants, Preprocessor Directives and Namespaces](../210-Constants-Preprocessor-Namespaces/README.md) – `const` identifiers, `const` in functions, `#define`
+- [Constants (`const`)](../040-Data-Types-and-Variables/README.md#constants-const) – `const` identifiers, `const` in functions, `const` vs `#define`
 - [Interview Questions](../900-Interview-Questions/README.md) – NULL, dangling, far and void pointers, `malloc()` / `calloc()`
 
 ## Sources
@@ -555,3 +610,4 @@ int *&z = y;  // z is a reference to the pointer y
 - Deep Dive in C++ (Udemy) – Section 20: Constants, Preprocessor Directives and Namespaces (constant pointers part) ([PDF notes](../000-Archived/Deep-Dive-in-CPP/20-Constants-Preprocessor-Directives-and-Namespaces/Section20-Constants-Preprocessor-Directives-and-Namespaces.pdf))
 - W3Schools C++ Tutorial (personal summary) – References and Pointers, C++ References, C++ Memory Address, C++ Pointers, Dereferencing, Modify Pointer Value (<https://www.w3schools.com/cpp/>)
 - C++ Core Guidelines: [GitHub - isocpp/CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
+- Deep Dive in C++ (Udemy) – Section 24: C++11 ([PDF notes](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf)) – smart pointers

@@ -53,7 +53,7 @@ markdown_extensions:
 nav:
   - Home: README.md
   - Foundations:
-      - Essential Fundamentals: 010-Essential-Fundamentals/README.md
+      - Computer Fundamentals: 010-Computer-Fundamentals/README.md
       - Program Development: 020-Program-Development/README.md
   - Core C++:
       - C++ Basics: 030-CPP-Basics/README.md
@@ -62,24 +62,25 @@ nav:
       - Conditional Statements: 060-Conditional-Statements/README.md
       - Loops: 070-Loops/README.md
       - Arrays: 080-Arrays/README.md
-      - Pointers & References: 090-Pointers-References/README.md
+      - Pointers & References: 090-Pointers-and-References/README.md
       - Strings: 100-Strings/README.md
       - Functions: 110-Functions/README.md
       - Structures: 120-Structures/README.md
-  - OOPS:
-      - Introduction to OOPS: 130-Introduction-to-OOPS/README.md
+  - OOP (OOPS):
+      - Classes & Objects: 130-OOP-Classes-and-Objects/README.md
       - Constructors & Destructors: 140-Constructors-and-Destructors/README.md
       - Operator Overloading: 150-Operator-Overloading/README.md
       - Inheritance: 160-Inheritance/README.md
       - Polymorphism: 170-Polymorphism/README.md
-      - Friend, Static & Inner Classes: 180-Friend-Static-and-Inner-Classes/README.md
+      - Friend, Static Members & Nested Classes: 180-Friend-Static-Members-Nested-Classes/README.md
   - Advanced:
       - Exception Handling: 190-Exception-Handling/README.md
       - Templates: 200-Templates/README.md
-      - Constants, Preprocessor & Namespaces: 210-Constants-Preprocessor-Namespaces/README.md
+      - Preprocessor Directives: 210-Preprocessor-Directives/README.md
+      - Namespaces: 215-Namespaces/README.md
       - I/O Streams & Files: 220-IO-Streams-and-Files/README.md
       - STL: 230-STL/README.md
-      - Modern C++: 240-Modern-CPP/README.md
+      - Modern C++ (index): 240-Modern-CPP/README.md
   - More:
       - Interview Questions: 900-Interview-Questions/README.md
       - Projects: 910-Projects/README.md

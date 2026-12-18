@@ -394,7 +394,7 @@ for (auto &row : A) {      // Access each row by reference
 ## Related Topics
 
 - [Loops](../070-Loops/README.md) – `for`, while and range-based for loops
-- [Pointers and References](../090-Pointers-References/README.md) – references and pointers in depth
+- [Pointers and References](../090-Pointers-and-References/README.md) – references and pointers in depth
 - [Strings](../100-Strings/README.md) – character arrays
 - [STL](../230-STL/README.md) – `std::array`, `std::vector` and other containers
 

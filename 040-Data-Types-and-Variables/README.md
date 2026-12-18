@@ -370,7 +370,7 @@ int _x;
 // int for; (Cannot use keywords)
 ```
 
-## Constants
+## Constants (`const`)
 
 - When we do not want to change existing variable values (to prevent a variable's value from being changed), we use the `const` keyword.
 - This will declare the variable as "constant", which means unchangeable and read-only.
@@ -386,6 +386,61 @@ myNum = 10;            // ERROR: assignment of read-only variable 'myNum'
 const int minutesPerHour;
 minutesPerHour = 60; // error
 ```
+
+### Rules for Constant Identifiers
+
+**Syntax:** `const int x = 10;`
+
+* `x++` or `x = 5` is **not allowed**.
+* It is a constant identifier, not a variable.
+* When we say "constant", it means we cannot modify its value.
+* `int const x = 10;` is the same as `const int x = 10;`.
+* `int *ptr = &x` is **not allowed**.
+    * We cannot store the address of a constant identifier in a normal pointer.
+    * *Reason:* It would risk violating the constant nature of `x`.
+* **Exception:** We *can* have a pointer to a constant: `const int *ptr = &x;`.
+
+> **Summary:** Constant identifiers cannot be modified throughout the program.
+
+### Constants vs. Preprocessor Directives (`#define`)
+
+See [Preprocessor Directives](../210-Preprocessor-Directives/README.md) for `#define`.
+
+**We also use `#define x 10`. What is the difference?**
+
+| Feature | `#define x 10` | `const int x = 10;` |
+| :--- | :--- | :--- |
+| **Type** | Preprocessor Directive (Symbolic Constant). | Constant Identifier. |
+| **Scope** | Global (unless undefined). Part of the pre-compiler. | Follows variable scope rules. Part of the language/compiler. |
+| **Memory** | Does **not** consume memory (text replacement). | Consumes memory. |
+| **Usage** | Good for global constraints used everywhere. | Good for constants inside functions/classes. |
+
+### Const in Functions
+
+#### Const Member Functions
+
+If we want to restrict a function from modifying the data members of a class, we add `const` to the function definition.
+
+```cpp
+void Display() const {
+    // Cannot modify class variables here
+}
+```
+
+#### Const Reference Parameters (Call by Reference)
+
+In standard Call by Reference, the function accesses the actual memory location, meaning it *can* modify the original variable. If we want efficiency (no copying) but safety (no modification), we use `const`.
+
+```cpp
+void fun(const int &x, int &y);
+```
+
+* `x` cannot be modified by `fun`.
+* Parameters can also be made constants.
+
+### Constant Pointers & Pointers to Constants
+
+Pointer to a constant (`const int *ptr`), constant pointer (`int *const ptr`) and constant pointer to a constant (`const int *const ptr`) are covered, with the cheat sheet and a diagram, in [Pointers and References](../090-Pointers-and-References/README.md#cc-const-pointers-cheat-sheet).
 
 ## Literals
 
@@ -495,6 +550,28 @@ int sum = (int)x + 1;  // `x` is explicitly converted to `int`
     char* b = reinterpret_cast<char*>(&a);  // Interpret `int` as `char*`
     ```
 
+## Type Inference: `auto` and `decltype` (C++11)
+
+### auto
+
+* When we don't know the data type that we require or it depends on the result, then we can declare it as `auto`.
+* Example:
+    ```cpp
+    auto x = 2 * 5.7 + 'a';   // automatically it will become double
+    cout << x;
+    ```
+* We can use `auto` when we are calling a function and we don't know what the return type of that function is.
+
+### decltype
+
+* One more feature of C++11 is when we want to copy the data type of another variable but we don't know its data type, but we have the variable name, then we can use `decltype` function.
+    ```cpp
+    float y = 10.5;
+    decltype(y) z = 12.5;
+    ```
+    * Data type of `z` will be the same as the data type of `y`.
+    * Variable `z` will be of float type because `y` is of float type.
+
 ## Code Files
 
 - [DataTypes.cpp](code/DataTypes.cpp) – prints `sizeof` for `char`, `unsigned char`, `int`, `float`, `long`, `double`, `long double` and the `CHAR_MIN`/`CHAR_MAX`, `UCHAR_MAX`, `INT_MIN`/`INT_MAX` limits (note: its comment `// -127 -> 128` for `CHAR_MIN CHAR_MAX` should read `-128 -> 127`; the `long` size shown as 4 is 8 on 64-bit Linux/macOS)
@@ -502,16 +579,17 @@ int sum = (int)x + 1;  // `x` is explicitly converted to `int`
 
 ## Related Topics
 
-- [Essential Fundamentals](../010-Essential-Fundamentals/README.md) – number systems and conversions (binary, octal, hexadecimal)
+- [Computer Fundamentals](../010-Computer-Fundamentals/README.md) – number systems and conversions (binary, octal, hexadecimal)
 - [C++ Basics](../030-CPP-Basics/README.md) – first program, comments, user input
 - [Operators](../050-Operators/README.md)
-- [Arrays](../080-Arrays/README.md), [Pointers and References](../090-Pointers-References/README.md), [Functions](../110-Functions/README.md) – the derived types in detail
+- [Arrays](../080-Arrays/README.md), [Pointers and References](../090-Pointers-and-References/README.md), [Functions](../110-Functions/README.md) – the derived types in detail
 - [Strings](../100-Strings/README.md) – the `string` class
-- [Structures](../120-Structures/README.md), [Classes and Objects](../130-Introduction-to-OOPS/README.md) – user-defined types in detail
+- [Structures](../120-Structures/README.md), [Classes and Objects](../130-OOP-Classes-and-Objects/README.md) – user-defined types in detail
 - [Inheritance](../160-Inheritance/README.md) – "Constructor in Inheritance" from Deep Dive Section 27 lives there
 - [Polymorphism](../170-Polymorphism/README.md) – virtual functions used by `dynamic_cast`
-- [Constants, Preprocessor and Namespaces](../210-Constants-Preprocessor-Namespaces/README.md) – more on `const`
-- [Modern C++](../240-Modern-CPP/README.md) – C++11 features such as uniform initialization and `using` aliases
+- [Preprocessor Directives](../210-Preprocessor-Directives/README.md) – `#define` constants and macros
+- [Pointers and References](../090-Pointers-and-References/README.md#cc-const-pointers-cheat-sheet) – `const` pointers cheat sheet
+- [Modern C++](../240-Modern-CPP/README.md) – index of C++11 features and where each one lives
 
 ## Sources
 
@@ -520,3 +598,5 @@ int sum = (int)x + 1;  // `x` is explicitly converted to `int`
 - W3Schools C++ Tutorial (personal summary) – [https://www.w3schools.com/cpp/](https://www.w3schools.com/cpp/)
 - GeeksForGeeks – [https://www.geeksforgeeks.org/cpp-data-types/](https://www.geeksforgeeks.org/cpp-data-types/)
 - Unicode – [http://www.unicode.org](http://www.unicode.org)
+- Deep Dive in C++ (Udemy) – Section 20: Constants, Preprocessor Directives, and Namespaces ([PDF notes](../000-Archived/Deep-Dive-in-CPP/20-Constants-Preprocessor-Directives-and-Namespaces/Section20-Constants-Preprocessor-Directives-and-Namespaces.pdf)) – `const`
+- Deep Dive in C++ (Udemy) – Section 24: C++11 ([PDF notes](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf)) – `auto`, `decltype`

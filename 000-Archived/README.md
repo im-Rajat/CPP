@@ -16,8 +16,8 @@ Old root folder → new topic note. For the Deep Dive course sections, see the [
 |---|---|
 | `00_Archived` | `000-Archived/OneNote-Notes/` |
 | `00_Interview_Questions` | [900 Interview Questions](../900-Interview-Questions/README.md) |
-| `00_Tutorials` (C++ Basic Tutorial) | Split into its topics: [030](../030-CPP-Basics/README.md), [040](../040-Data-Types-and-Variables/README.md), [050](../050-Operators/README.md), [060](../060-Conditional-Statements/README.md), [070](../070-Loops/README.md), [080](../080-Arrays/README.md), [090](../090-Pointers-References/README.md), [100](../100-Strings/README.md), [110](../110-Functions/README.md), [130](../130-Introduction-to-OOPS/README.md), [140](../140-Constructors-and-Destructors/README.md), [160](../160-Inheritance/README.md), [170](../170-Polymorphism/README.md), [190](../190-Exception-Handling/README.md), [220](../220-IO-Streams-and-Files/README.md) |
-| `01_Fundamentals` | [010 Essential Fundamentals](../010-Essential-Fundamentals/README.md) + [020 Program Development](../020-Program-Development/README.md) |
+| `00_Tutorials` (C++ Basic Tutorial) | Split into its topics: [030](../030-CPP-Basics/README.md), [040](../040-Data-Types-and-Variables/README.md), [050](../050-Operators/README.md), [060](../060-Conditional-Statements/README.md), [070](../070-Loops/README.md), [080](../080-Arrays/README.md), [090](../090-Pointers-and-References/README.md), [100](../100-Strings/README.md), [110](../110-Functions/README.md), [130](../130-OOP-Classes-and-Objects/README.md), [140](../140-Constructors-and-Destructors/README.md), [160](../160-Inheritance/README.md), [170](../170-Polymorphism/README.md), [190](../190-Exception-Handling/README.md), [220](../220-IO-Streams-and-Files/README.md) |
+| `01_Fundamentals` | [010 Computer Fundamentals](../010-Computer-Fundamentals/README.md) + [020 Program Development](../020-Program-Development/README.md) |
 | `02_Introduction` | [030 C++ Basics](../030-CPP-Basics/README.md), under "Introduction: What is C++" |
 | `03_Basics` | [030 C++ Basics](../030-CPP-Basics/README.md) + [040 Data Types & Variables](../040-Data-Types-and-Variables/README.md) (variables, identifiers, constants) |
 | `04_DataTypes` | [040 Data Types & Variables](../040-Data-Types-and-Variables/README.md) |
@@ -25,14 +25,14 @@ Old root folder → new topic note. For the Deep Dive course sections, see the [
 | `06_Conditional_Statements` | [060 Conditional Statements](../060-Conditional-Statements/README.md) |
 | `07_Loops` | [070 Loops](../070-Loops/README.md) |
 | `08_Arrays` | [080 Arrays](../080-Arrays/README.md) |
-| `09_Pointers` | [090 Pointers & References](../090-Pointers-References/README.md) (function pointers → [110](../110-Functions/README.md)) |
+| `09_Pointers` | [090 Pointers & References](../090-Pointers-and-References/README.md) (function pointers → [110](../110-Functions/README.md)) |
 | `10_Strings` | [100 Strings](../100-Strings/README.md) |
 | `11_Functions` | [110 Functions](../110-Functions/README.md) (function templates → [200](../200-Templates/README.md)) |
 | `12_Structures` | [120 Structures](../120-Structures/README.md) |
-| `13_OOPS` | [130 Introduction to OOPS](../130-Introduction-to-OOPS/README.md) |
+| `13_OOPS` | [130 OOP: Classes & Objects](../130-OOP-Classes-and-Objects/README.md) |
 | `14_Constructor_Destructor` | [140 Constructors & Destructors](../140-Constructors-and-Destructors/README.md) |
 | `99_Miscellaneous` (exit, indentation styles) | [030 C++ Basics](../030-CPP-Basics/README.md) |
-| `99_Miscellaneous/01_Namespace` | [210 Constants, Preprocessor & Namespaces](../210-Constants-Preprocessor-Namespaces/README.md) |
+| `99_Miscellaneous/01_Namespace` | [215 Namespaces](../215-Namespaces/README.md) |
 | `99_Miscellaneous/02_Type_Conversion` | [040 Data Types & Variables](../040-Data-Types-and-Variables/README.md), under "Type Conversion" |
 | `99_Miscellaneous/CPP_STL.cpp` | [230 STL](../230-STL/README.md) → `code/CPP_STL.cpp` |
 | `99_Miscellaneous` PDFs | [950 Resources](../950-Resources/README.md) |

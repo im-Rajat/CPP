@@ -153,7 +153,8 @@ cout << "Hello World!";
 - [Data Types and Variables](../040-Data-Types-and-Variables/README.md) – variables, identifiers, constants and data types
 - [Operators](../050-Operators/README.md) – arithmetic, logical, bitwise operators and math functions
 - [Strings](../100-Strings/README.md) – `string`, `getline` and `cin` with strings
-- [Constants, Preprocessor and Namespaces](../210-Constants-Preprocessor-Namespaces/README.md) – more on `#include` and `namespace std`
+- [Preprocessor Directives](../210-Preprocessor-Directives/README.md) – more on `#include`
+- [Namespaces](../215-Namespaces/README.md) – more on `namespace std`
 - [IO Streams and Files](../220-IO-Streams-and-Files/README.md) – `cin` / `cout` in depth
 - [Interview Questions](../900-Interview-Questions/README.md)
 

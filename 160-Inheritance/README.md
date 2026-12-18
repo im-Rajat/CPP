@@ -373,13 +373,35 @@ int main() {
 }
 ```
 
+## The `final` Keyword (C++11)
+
+* One usage of `final` is to restrict inheritance.
+* If we declare a class as `final` then it can't be inherited.
+* **Virtual Functions:** Only virtual functions can be marked as `final`.
+* The `final` function of a parent class cannot be overridden in the child class.
+
+```mermaid
+classDiagram
+    note "Concept of Final Keyword"
+    class Parent {
+        virtual void show() final
+    }
+    class Child {
+        void show() -- Cannot Override
+    }
+    Parent <|-- Child : Inheritance
+```
+
+* **Summary:** `final` keyword is used in C++ for restricting inheritance as well as restricting overriding of functions.
+* **Comparison:** Same feature is available in Java also. The only difference is the `final` keyword is used *before* the return type of a function in Java, whereas in C++ it is written *after* the name of a function or after the parameter list.
+
 ## Code Files
 
 - [ClassPointer.cpp](code/ClassPointer.cpp) – a `Base*` pointing to a `Derived` object can call only `Base` functions (`ptr->func2()` is commented out as an error); a `Derived*` to a `Base` object is invalid (commented out); heap objects with `new Derived` and `new Derived()`.
 
 ## Related Topics
 
-- [Classes and Objects](../130-Introduction-to-OOPS/README.md) – classes, access specifiers basics, getters/setters
+- [Classes and Objects](../130-OOP-Classes-and-Objects/README.md) – classes, access specifiers basics, getters/setters
 - [Constructors and Destructors](../140-Constructors-and-Destructors/README.md) – constructor/destructor order in inheritance, virtual destructors
 - [Polymorphism](../170-Polymorphism/README.md) – function overriding, virtual functions, abstract classes
 - [Interview Questions](../900-Interview-Questions/README.md) – "Inheritance", "Constructor and Destructor Calling Order"
@@ -390,3 +412,4 @@ int main() {
 - Deep Dive in C++ (Udemy) – Section 15: Base Class Pointer Derived Class Object ([PDF notes](../000-Archived/Deep-Dive-in-CPP/15-Base-Class-Pointer-Derived-Class-Object/Section15-Base-Class-Pointer-Derived-Class-Object.pdf))
 - Deep Dive in C++ (Udemy) – Section 27: Miscellaneous #2 – Constructor in Inheritance ([PDF notes](../000-Archived/Deep-Dive-in-CPP/27-Miscellaneous-2/Section27-Miscellaneous-2.pdf))
 - W3Schools C++ Tutorial (personal summary) – <https://www.w3schools.com/cpp/>
+- Deep Dive in C++ (Udemy) – Section 24: C++11 ([PDF notes](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf)) – `final`

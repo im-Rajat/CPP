@@ -509,7 +509,7 @@ cout << endl << str3;  // Output: TODAY
 ## Related Topics
 
 - [Arrays](../080-Arrays/README.md) – char arrays are arrays of `char`
-- [Pointers and References](../090-Pointers-References/README.md) – `char*` and string literals
+- [Pointers and References](../090-Pointers-and-References/README.md) – `char*` and string literals
 - [STL](../230-STL/README.md) – iterators on other containers
 
 ## Sources

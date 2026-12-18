@@ -1,4 +1,4 @@
-# Friend, Static Members and Inner Classes
+# Friend Functions, Static Members and Nested (Inner) Classes
 
 Friend functions and friend classes get special access to the members of a class, static members belong to the class instead of each object, and inner (nested) classes are classes written inside another class.
 
@@ -213,7 +213,7 @@ int main() {
 ## Related Topics
 
 - [Operator Overloading](../150-Operator-Overloading/README.md) – friend functions are mostly used to overload operators
-- [Classes and Objects](../130-Introduction-to-OOPS/README.md) – access specifiers (private, protected, public)
+- [Classes and Objects](../130-OOP-Classes-and-Objects/README.md) – access specifiers (private, protected, public)
 - [Interview Questions](../900-Interview-Questions/README.md)
 
 ## Sources

@@ -237,7 +237,7 @@ catch (...) {
 ## Related Topics
 
 - [Inheritance](../160-Inheritance/README.md) – custom exception classes derive from `exception`; catch the child class before the parent
-- [Modern C++](../240-Modern-CPP/README.md) – ellipsis (`...`) is also used for variadic functions
+- [Functions](../110-Functions/README.md#ellipses-variable-number-of-arguments) – ellipsis (`...`) is also used for variadic functions
 - [Interview Questions](../900-Interview-Questions/README.md)
 
 ## Sources

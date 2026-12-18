@@ -312,7 +312,7 @@ int main() {
 
 - [Arrays](../080-Arrays/README.md) – built-in arrays and `std::array`
 - [Templates](../200-Templates/README.md) – STL containers and algorithms are templates
-- [Modern C++](../240-Modern-CPP/README.md) – range-based for loop, `auto`
+- [Data Types & Variables](../040-Data-Types-and-Variables/README.md#type-inference-auto-and-decltype-c11) – `auto`; [Loops](../070-Loops/README.md) – range-based for loop
 - [Interview Questions](../900-Interview-Questions/README.md)
 
 ## Conceptual Review Questions

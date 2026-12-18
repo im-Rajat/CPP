@@ -205,6 +205,7 @@ Based on the functions inside the Base Class:
 
 ## Related Topics
 
+- [Inheritance – `final`](../160-Inheritance/README.md#the-final-keyword-c11) – a `final` virtual function cannot be overridden (C++11)
 - [Inheritance](../160-Inheritance/README.md) – base class pointer to derived class object, generalization vs specialization
 - [Virtual Destructor](../140-Constructors-and-Destructors/README.md#virtual-destructor) – why the base class destructor should be `virtual`
 - [Functions](../110-Functions/README.md) – function overloading (compile-time polymorphism)

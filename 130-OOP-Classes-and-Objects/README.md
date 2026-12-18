@@ -1,4 +1,4 @@
-# Introduction to OOPS (Classes and Objects)
+# Introduction to OOP (OOPS): Classes and Objects
 
 OOP stands for **Object-Oriented Programming**. It is about creating objects that contain both data and functions.
 
@@ -453,8 +453,9 @@ struct Demo {
 
 ## Related Topics
 
+- [Constants – const member functions](../040-Data-Types-and-Variables/README.md#const-member-functions) – `void Display() const`
 - [Structures](../120-Structures/README.md) – structures in C/C++
-- [Pointers and References](../090-Pointers-References/README.md) – pointers, `new` and heap memory
+- [Pointers and References](../090-Pointers-and-References/README.md) – pointers, `new` and heap memory
 - [Constructors and Destructors](../140-Constructors-and-Destructors/README.md) – constructors, copy constructors (shallow/deep copy), destructors
 - [Inheritance](../160-Inheritance/README.md) – inheritance, access specifier matrix, modes of inheritance
 - [Polymorphism](../170-Polymorphism/README.md) – function overriding, virtual functions, abstract classes

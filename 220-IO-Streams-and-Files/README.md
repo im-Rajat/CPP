@@ -284,7 +284,7 @@ flowchart LR
 ## Related Topics
 
 - [Operator Overloading](../150-Operator-Overloading/README.md) – overloading `<<` and `>>`
-- [Friend, Static and Inner Classes](../180-Friend-Static-and-Inner-Classes/README.md) – friend functions used for the stream operators
+- [Friend, Static Members and Nested Classes](../180-Friend-Static-Members-Nested-Classes/README.md) – friend functions used for the stream operators
 - [Interview Questions](../900-Interview-Questions/README.md)
 
 ## Sources

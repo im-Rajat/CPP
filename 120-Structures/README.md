@@ -9,7 +9,7 @@ Structures (also called structs) are a way to group several related variables in
 - Unlike an array, a structure can contain many different data types (`int`, `string`, `bool`, etc.).
 - In C language we can only have data members in structures; we cannot have functions inside a structure.
 - In C++, a structure can have data members as well as functions inside the structure.
-- In C++, a structure is very similar to a class (which we will study later, see [Classes and Objects](../130-Introduction-to-OOPS/README.md)).
+- In C++, a structure is very similar to a class (which we will study later, see [Classes and Objects](../130-OOP-Classes-and-Objects/README.md)).
 
 ## Creating a Structure and Accessing Members
 
@@ -78,7 +78,7 @@ Structures (also called structs) are a way to group several related variables in
 
 ## Related Topics
 
-- [Classes and Objects](../130-Introduction-to-OOPS/README.md) – classes, and struct vs class in more detail
+- [Classes and Objects](../130-OOP-Classes-and-Objects/README.md) – classes, and struct vs class in more detail
 - [Arrays](../080-Arrays/README.md) – arrays hold many values of one type; structures group values of different types
 
 ## Sources

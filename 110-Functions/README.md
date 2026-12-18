@@ -444,6 +444,87 @@ int main() {
 - **Concept:** A single function pointer can point to any function with the same signature (as `functionPointer` above points first to `max`, then to `min`).
 - **Runtime Polymorphism:** This mechanism allows calling different functions at runtime based on what the pointer holds, achieving a form of polymorphism (similar to function overriding).
 
+## Lambda Expressions (C++11)
+
+* It is useful for defining unnamed functions.
+* **Syntax:**
+    ```cpp
+    [capture_list](parameter_list) -> return_type { body };
+    ```
+
+**Examples:**
+
+1. **Define and call a function to print "Hello":**
+    ```cpp
+    []() { cout << "Hello"; } ();    // () at the end is for calling the function.
+    ```
+2. **With parameters:**
+    ```cpp
+    [](int x, int y) { cout << "sum: " << x + y; };
+    ```
+    * *For calling:*
+    ```cpp
+    [](int x, int y) { cout << "sum: " << x + y; } (10, 5); // passing 10 and 5
+    ```
+3. **With return type:**
+    ```cpp
+    int x = [](int x, int y) { return x + y; } (10, 5);
+    ```
+    * I don't have to mention the return type, because C++ supports `auto` type deduction. So automatically, whatever the data type is, that data type is returned.
+4. **Assigning to a variable:**
+   Instead of calling the function immediately, we can assign it to an `auto` variable.
+    ```cpp
+    auto f = []() { cout << "Hello"; };
+    f(); // Calling the function using reference f
+    ```
+5. **Explicit Return Type:**
+   If we want to mention the return type (optional):
+    ```cpp
+    int s = [](int x, int y) -> int { return x + y; } (10, 5);
+    ```
+
+**Capture List:**
+
+* We can access the local variables of a function inside an unnamed function (lambda), but we need to capture them using `capture_list`.
+* **By Value:** If we want to access all things in scope by value, write `=`.
+    * *Note:* We cannot modify captured variables by value directly (e.g., `a++` won't work unless `mutable` is used, or captured by reference).
+* **By Reference:** If we want to access all things in scope by reference, write `&`.
+    * To modify captured variables, we usually use reference.
+
+**Applications:**
+
+* We can send a lambda expression to a function as a parameter.
+* Lambda expressions are very flexible for defining the scope of a function within a line or block of statements. Helpful for nested functions.
+* This is a feature of **functional programming** often used in AI.
+
+See [LambdaExpressions.cpp](code/LambdaExpressions.cpp) for capture by value `[b]`, capture by reference `[&c]` and passing a lambda to a template function.
+
+## Ellipses: Variable Number of Arguments (`...`)
+
+* Requires: `#include <stdarg.h>` or `#include <cstdarg>`
+* Ellipses are used for taking a variable number of arguments in a function.
+* *Example:* A function to find the sum of integers, where we can pass 2, 3, 5, etc., elements.
+* We must tell the function how many arguments we are passing (usually the first argument).
+
+**Syntax:**
+
+```cpp
+int sum(int n, ...) {
+    // code using va_list
+}
+```
+
+**Calling:**
+
+```cpp
+sum(3, 1, 3, 3);          // n=3 elements
+sum(5, 1, 4, 3, 10, 2);   // n=5 elements
+```
+
+* **Mechanism:** We use `va_list`, `va_start`, `va_arg`, and `va_end` functions to work with ellipses.
+* This was a feature of C language (used in `printf` and `scanf`), now available in C++.
+* *Note:* C++ also has function overloading and variadic templates which help with different numbers of arguments.
+
 ## Key Notes
 
 > If a function is not returning any value then its return type should be **void**.
@@ -456,6 +537,8 @@ int main() {
 
 - [function_overloading.cpp](code/function_overloading.cpp) – overloaded `sum()` functions (2 ints, 3 ints, 3 floats) and `multiply()` with a default argument
 - [function_pointer.cpp](code/function_pointer.cpp) – pointers to `display()`, `max()` and `min()` and calling functions through them
+- [LambdaExpressions.cpp](code/LambdaExpressions.cpp) – immediately-invoked lambdas, parameters and return values, explicit `-> int`, capture by value and by reference, and passing a lambda to a template function `fun(T x)`.
+- [Ellipses.cpp](code/Ellipses.cpp) – variadic `sum(int n, ...)` using `va_list` / `va_start` / `va_arg`, called with 4 and 7 numbers.
 - [global_local_static_variables.cpp](code/global_local_static_variables.cpp) – global vs local variables, block scope, `::` for the global variable, and a `static` local counter
 - [parameter_calling.cpp](code/parameter_calling.cpp) – swap using call by value, call by address and call by reference
 - [recursive_functions.cpp](code/recursive_functions.cpp) – printing before vs after the recursive call (`5 4 3 2 1 0` vs `0 1 2 3 4 5`)
@@ -463,13 +546,15 @@ int main() {
 
 ## Related Topics
 
-- [Pointers and References](../090-Pointers-References/README.md) – pointers, references and `const` pointers used by call by address / call by reference
+- [Pointers and References](../090-Pointers-and-References/README.md) – pointers, references and `const` pointers used by call by address / call by reference
 - [Templates](../200-Templates/README.md) – function templates (generic functions) and class templates
 - [Polymorphism](../170-Polymorphism/README.md) – function overriding and runtime polymorphism with virtual functions
-- [Constants, Preprocessor Directives and Namespaces](../210-Constants-Preprocessor-Namespaces/README.md) – `const` parameters (`const int &x`) and `const` member functions
+- [Constants (`const`)](../040-Data-Types-and-Variables/README.md#constants-const) – `const` parameters (`const int &x`) and `const` member functions
 
 ## Sources
 
 - Deep Dive in C++ (Udemy) – Section 11: Functions ([PDF notes](../000-Archived/Deep-Dive-in-CPP/11-Functions/Section11-Functions.pdf))
 - W3Schools C++ Tutorial (personal summary) – C++ Functions, Pass By Reference, Pass By Pointer, Function Overloading (<https://www.w3schools.com/cpp/>)
 - C++ Core Guidelines: [GitHub - isocpp/CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
+- Deep Dive in C++ (Udemy) – Section 20: Constants, Preprocessor Directives, and Namespaces ([PDF notes](../000-Archived/Deep-Dive-in-CPP/20-Constants-Preprocessor-Directives-and-Namespaces/Section20-Constants-Preprocessor-Directives-and-Namespaces.pdf)) – `const` reference parameters
+- Deep Dive in C++ (Udemy) – Section 24: C++11 ([PDF notes](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf)) – lambda expressions, ellipses

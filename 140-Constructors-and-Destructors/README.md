@@ -89,7 +89,7 @@ public:
 
 ## C++11: In-Class Initializer & Delegation of Constructors
 
-Both of these are **C++11 features** (the rest of the C++11 notes are in [Modern C++](../240-Modern-CPP/README.md)).
+Both of these are **C++11 features** (see the [Modern C++](../240-Modern-CPP/README.md) index for all C++11 features).
 
 ### In-Class Initializer
 
@@ -322,10 +322,10 @@ int main() {
 
 ## Related Topics
 
-- [Classes and Objects](../130-Introduction-to-OOPS/README.md) – classes, data hiding (setters/getters), types of functions in a class, `this` pointer
+- [Classes and Objects](../130-OOP-Classes-and-Objects/README.md) – classes, data hiding (setters/getters), types of functions in a class, `this` pointer
 - [Inheritance](../160-Inheritance/README.md) – constructors in inheritance, calling a parameterized base constructor
 - [Polymorphism](../170-Polymorphism/README.md) – virtual functions and runtime polymorphism
-- [Modern C++](../240-Modern-CPP/README.md) – other C++11 features (auto, final, lambdas, smart pointers, ellipses)
+- [Modern C++](../240-Modern-CPP/README.md) – index of the other C++11 features (auto, final, lambdas, smart pointers, ellipses)
 - [Interview Questions](../900-Interview-Questions/README.md) – "Constructor and Destructor Calling Order", "Copy Constructor", "Fixing Memory Leaks"
 
 ## Sources
