@@ -213,7 +213,7 @@ int main() {
 ## Related Topics
 
 - [Operator Overloading](../150-Operator-Overloading/README.md) – friend functions are mostly used to overload operators
-- [Classes and Objects](../130-OOP-Classes-and-Objects/README.md) – access specifiers (private, protected, public)
+- [Classes and Objects](../130-OOPS-Classes-and-Objects/README.md) – access specifiers (private, protected, public)
 - [Interview Questions](../900-Interview-Questions/README.md)
 
 ## Sources

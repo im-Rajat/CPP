@@ -104,7 +104,7 @@ int main() {
 
 - [C++ Basics](../030-CPP-Basics/README.md) – `using namespace std;` and the program without it
 - [Preprocessor Directives](../210-Preprocessor-Directives/README.md) – `#include`
-- [Classes and Objects](../130-OOP-Classes-and-Objects/README.md) – scope resolution operator `::`
+- [Classes and Objects](../130-OOPS-Classes-and-Objects/README.md) – scope resolution operator `::`
 - [Interview Questions](../900-Interview-Questions/README.md)
 
 ## Sources

@@ -584,7 +584,7 @@ int sum = (int)x + 1;  // `x` is explicitly converted to `int`
 - [Operators](../050-Operators/README.md)
 - [Arrays](../080-Arrays/README.md), [Pointers and References](../090-Pointers-and-References/README.md), [Functions](../110-Functions/README.md) – the derived types in detail
 - [Strings](../100-Strings/README.md) – the `string` class
-- [Structures](../120-Structures/README.md), [Classes and Objects](../130-OOP-Classes-and-Objects/README.md) – user-defined types in detail
+- [Structures](../120-Structures/README.md), [Classes and Objects](../130-OOPS-Classes-and-Objects/README.md) – user-defined types in detail
 - [Inheritance](../160-Inheritance/README.md) – "Constructor in Inheritance" from Deep Dive Section 27 lives there
 - [Polymorphism](../170-Polymorphism/README.md) – virtual functions used by `dynamic_cast`
 - [Preprocessor Directives](../210-Preprocessor-Directives/README.md) – `#define` constants and macros

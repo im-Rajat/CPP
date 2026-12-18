@@ -322,7 +322,7 @@ int main() {
 
 ## Related Topics
 
-- [Classes and Objects](../130-OOP-Classes-and-Objects/README.md) – classes, data hiding (setters/getters), types of functions in a class, `this` pointer
+- [Classes and Objects](../130-OOPS-Classes-and-Objects/README.md) – classes, data hiding (setters/getters), types of functions in a class, `this` pointer
 - [Inheritance](../160-Inheritance/README.md) – constructors in inheritance, calling a parameterized base constructor
 - [Polymorphism](../170-Polymorphism/README.md) – virtual functions and runtime polymorphism
 - [Modern C++](../240-Modern-CPP/README.md) – index of the other C++11 features (auto, final, lambdas, smart pointers, ellipses)
