@@ -574,8 +574,8 @@ int sum = (int)x + 1;  // `x` is explicitly converted to `int`
 
 ## Code Files
 
-- [DataTypes.cpp](code/DataTypes.cpp) – prints `sizeof` for `char`, `unsigned char`, `int`, `float`, `long`, `double`, `long double` and the `CHAR_MIN`/`CHAR_MAX`, `UCHAR_MAX`, `INT_MIN`/`INT_MAX` limits (note: its comment `// -127 -> 128` for `CHAR_MIN CHAR_MAX` should read `-128 -> 127`; the `long` size shown as 4 is 8 on 64-bit Linux/macOS)
-- [datatypes_size.cpp](code/datatypes_size.cpp) – prints the size of `char`, `bool`, `int`, `float`, `double`, `long`, `short int`, `long int`, `signed/unsigned long int`, `wchar_t` and the `char` min/max values, with sample output
+- [DataTypes.cpp](DataTypes.cpp) – prints `sizeof` for `char`, `unsigned char`, `int`, `float`, `long`, `double`, `long double` and the `CHAR_MIN`/`CHAR_MAX`, `UCHAR_MAX`, `INT_MIN`/`INT_MAX` limits (note: its comment `// -127 -> 128` for `CHAR_MIN CHAR_MAX` should read `-128 -> 127`; the `long` size shown as 4 is 8 on 64-bit Linux/macOS)
+- [datatypes_size.cpp](datatypes_size.cpp) – prints the size of `char`, `bool`, `int`, `float`, `double`, `long`, `short int`, `long int`, `signed/unsigned long int`, `wchar_t` and the `char` min/max values, with sample output
 
 ## Related Topics
 

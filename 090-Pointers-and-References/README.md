@@ -394,7 +394,7 @@ graph TD
 * **Use Case:** If pointers hold objects and request others, they may form a **deadlock**. Weak pointers are useful to avoid circular dependency deadlocks.
 * It is strictly between unique and shared.
 
-See [SmartPointers.cpp](code/SmartPointers.cpp) for `unique_ptr` with `std::move` and two `shared_ptr` sharing one object.
+See [SmartPointers.cpp](SmartPointers.cpp) for `unique_ptr` with `std::move` and two `shared_ptr` sharing one object.
 
 **Recommendation:** It is suggested to use `unique_ptr` or `shared_ptr` instead of normal pointers to avoid memory leaks. It acts like Garbage Collection.
 
@@ -592,10 +592,10 @@ int *&z = y;  // z is a reference to the pointer y
 
 ## Code Files
 
-- [pointers.cpp](code/pointers.cpp) – pointer declaration, initialization, dereferencing, modifying a value through a pointer, and `sizeof` of pointers
-- [pointer_arithmetic.cpp](code/pointer_arithmetic.cpp) – pointer increment/decrement, offsets and negative indexing (`p[-2]`) on arrays
-- [reference.cpp](code/reference.cpp) – references as aliases, updating through a reference, and a reference to a pointer
-- [SmartPointers.cpp](code/SmartPointers.cpp) – `unique_ptr<Rectangle>` with ownership moved by `std::move`, and two `shared_ptr` sharing one object (`use_count()` is 2).
+- [pointers.cpp](pointers.cpp) – pointer declaration, initialization, dereferencing, modifying a value through a pointer, and `sizeof` of pointers
+- [pointer_arithmetic.cpp](pointer_arithmetic.cpp) – pointer increment/decrement, offsets and negative indexing (`p[-2]`) on arrays
+- [reference.cpp](reference.cpp) – references as aliases, updating through a reference, and a reference to a pointer
+- [SmartPointers.cpp](SmartPointers.cpp) – `unique_ptr<Rectangle>` with ownership moved by `std::move`, and two `shared_ptr` sharing one object (`use_count()` is 2).
 
 ## Related Topics
 

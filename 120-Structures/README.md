@@ -74,7 +74,7 @@ Structures (also called structs) are a way to group several related variables in
 
 ## Code Files
 
-- [structures.cpp](code/structures.cpp) – a `Rectangle` struct with data members and a `calculateArea()` member function, accessed with the dot operator
+- [structures.cpp](structures.cpp) – a `Rectangle` struct with data members and a `calculateArea()` member function, accessed with the dot operator
 
 ## Related Topics
 

@@ -96,7 +96,7 @@ When defining member functions outside the class definition, specific syntax rul
     }
     ```
 
-The complete implementation (dynamic array of size `sz`, "Stack is Full" / "Stack is Empty" checks) is in [class_template_stack.cpp](code/class_template_stack.cpp).
+The complete implementation (dynamic array of size `sz`, "Stack is Full" / "Stack is Empty" checks) is in [class_template_stack.cpp](class_template_stack.cpp).
 
 ## Key Rules and Implementation Details
 
@@ -114,8 +114,8 @@ The complete implementation (dynamic array of size `sz`, "Stack is Full" / "Stac
 
 ## Code Files
 
-- [function_template.cpp](code/function_template.cpp) – a generic `sum()` function template called with `int`, `float` and `double`
-- [class_template_stack.cpp](code/class_template_stack.cpp) – a generic `Stack<T>` class template with `push()`/`pop()` defined outside the class, used as `Stack<int>` and `Stack<float>`
+- [function_template.cpp](function_template.cpp) – a generic `sum()` function template called with `int`, `float` and `double`
+- [class_template_stack.cpp](class_template_stack.cpp) – a generic `Stack<T>` class template with `push()`/`pop()` defined outside the class, used as `Stack<int>` and `Stack<float>`
 
 ## Related Topics
 

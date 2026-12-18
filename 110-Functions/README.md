@@ -497,7 +497,7 @@ int main() {
 * Lambda expressions are very flexible for defining the scope of a function within a line or block of statements. Helpful for nested functions.
 * This is a feature of **functional programming** often used in AI.
 
-See [LambdaExpressions.cpp](code/LambdaExpressions.cpp) for capture by value `[b]`, capture by reference `[&c]` and passing a lambda to a template function.
+See [LambdaExpressions.cpp](LambdaExpressions.cpp) for capture by value `[b]`, capture by reference `[&c]` and passing a lambda to a template function.
 
 ## Ellipses: Variable Number of Arguments (`...`)
 
@@ -535,14 +535,14 @@ sum(5, 1, 4, 3, 10, 2);   // n=5 elements
 
 ## Code Files
 
-- [function_overloading.cpp](code/function_overloading.cpp) – overloaded `sum()` functions (2 ints, 3 ints, 3 floats) and `multiply()` with a default argument
-- [function_pointer.cpp](code/function_pointer.cpp) – pointers to `display()`, `max()` and `min()` and calling functions through them
-- [LambdaExpressions.cpp](code/LambdaExpressions.cpp) – immediately-invoked lambdas, parameters and return values, explicit `-> int`, capture by value and by reference, and passing a lambda to a template function `fun(T x)`.
-- [Ellipses.cpp](code/Ellipses.cpp) – variadic `sum(int n, ...)` using `va_list` / `va_start` / `va_arg`, called with 4 and 7 numbers.
-- [global_local_static_variables.cpp](code/global_local_static_variables.cpp) – global vs local variables, block scope, `::` for the global variable, and a `static` local counter
-- [parameter_calling.cpp](code/parameter_calling.cpp) – swap using call by value, call by address and call by reference
-- [recursive_functions.cpp](code/recursive_functions.cpp) – printing before vs after the recursive call (`5 4 3 2 1 0` vs `0 1 2 3 4 5`)
-- [return_pointer_reference.cpp](code/return_pointer_reference.cpp) – returning a heap array by pointer and returning by reference to use a function call as an L-value
+- [function_overloading.cpp](function_overloading.cpp) – overloaded `sum()` functions (2 ints, 3 ints, 3 floats) and `multiply()` with a default argument
+- [function_pointer.cpp](function_pointer.cpp) – pointers to `display()`, `max()` and `min()` and calling functions through them
+- [LambdaExpressions.cpp](LambdaExpressions.cpp) – immediately-invoked lambdas, parameters and return values, explicit `-> int`, capture by value and by reference, and passing a lambda to a template function `fun(T x)`.
+- [Ellipses.cpp](Ellipses.cpp) – variadic `sum(int n, ...)` using `va_list` / `va_start` / `va_arg`, called with 4 and 7 numbers.
+- [global_local_static_variables.cpp](global_local_static_variables.cpp) – global vs local variables, block scope, `::` for the global variable, and a `static` local counter
+- [parameter_calling.cpp](parameter_calling.cpp) – swap using call by value, call by address and call by reference
+- [recursive_functions.cpp](recursive_functions.cpp) – printing before vs after the recursive call (`5 4 3 2 1 0` vs `0 1 2 3 4 5`)
+- [return_pointer_reference.cpp](return_pointer_reference.cpp) – returning a heap array by pointer and returning by reference to use a function call as an L-value
 
 ## Related Topics
 

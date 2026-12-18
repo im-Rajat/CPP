@@ -278,8 +278,8 @@ switch (grade) {
 
 ## Code Files
 
-- [conditional_statements.cpp](code/conditional_statements.cpp) – reads a number and prints whether it is positive, negative or zero using `if` / `else if` / `else`.
-- [switch_statement.cpp](code/switch_statement.cpp) – reads a grade (`A`–`F`) and prints a message using a `switch` with `break` and `default`.
+- [conditional_statements.cpp](conditional_statements.cpp) – reads a number and prints whether it is positive, negative or zero using `if` / `else if` / `else`.
+- [switch_statement.cpp](switch_statement.cpp) – reads a grade (`A`–`F`) and prints a message using a `switch` with `break` and `default`.
 
 ## Related Topics
 

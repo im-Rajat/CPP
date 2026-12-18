@@ -185,9 +185,9 @@ classDiagram
 
 ## Code Files
 
-- [OperatorOverloading.cpp](code/OperatorOverloading.cpp) – `Complex` with a normal `add()` member and a member `operator+`; calls `c1.add(c2)`, `c1.operator+(c2)` and `c1 + c2`, all giving the same result.
-- [FriendOperatorOverloading.cpp](code/FriendOperatorOverloading.cpp) – `Complex` with `operator+` overloaded as a friend function defined outside the class; `c3 = c1 + c2` (equivalent to `operator+(c1, c2)`).
-- [InsertionOperatorOverloading.cpp](code/InsertionOperatorOverloading.cpp) – friend `operator<<` for `Complex`, called both as `operator<<(cout, c1)` and as `cout << c1`.
+- [OperatorOverloading.cpp](OperatorOverloading.cpp) – `Complex` with a normal `add()` member and a member `operator+`; calls `c1.add(c2)`, `c1.operator+(c2)` and `c1 + c2`, all giving the same result.
+- [FriendOperatorOverloading.cpp](FriendOperatorOverloading.cpp) – `Complex` with `operator+` overloaded as a friend function defined outside the class; `c3 = c1 + c2` (equivalent to `operator+(c1, c2)`).
+- [InsertionOperatorOverloading.cpp](InsertionOperatorOverloading.cpp) – friend `operator<<` for `Complex`, called both as `operator<<(cout, c1)` and as `cout << c1`.
 
 ## Related Topics
 

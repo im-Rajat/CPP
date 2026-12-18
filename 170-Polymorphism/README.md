@@ -198,10 +198,10 @@ Based on the functions inside the Base Class:
 
 ## Code Files
 
-- [FunctionOverriding.cpp](code/FunctionOverriding.cpp) – `Derived` overrides `display()`; its `print(int)` has a different signature, so it hides `Base::print()` (`d.print()` is commented out) and the base version is called with `d.Base::print()`.
-- [VirtualFunctions.cpp](code/VirtualFunctions.cpp) – through a `Base*` to a `Derived` object, non-virtual `fun()` runs the Base version while virtual `dance()` runs the Derived version.
-- [PureVirtualFunctions.cpp](code/PureVirtualFunctions.cpp) – `Car` with a non-virtual `start()` and a virtual `stop()` (no pure virtual function yet) overridden by `Innova` and `Swift`; through a `Car*`, `start()` always prints "Car started" while `stop()` calls the derived version. (Its output comment for the Innova `ptr->stop()` says "Innova started"; the real output is "Innova stopped".)
-- [AbstractClass.cpp](code/AbstractClass.cpp) – abstract class `Car` with pure virtual `start()`, implemented by `Innova` and `Swift`; `Car c;` is an error, but a `Car*` can point to either derived object.
+- [FunctionOverriding.cpp](FunctionOverriding.cpp) – `Derived` overrides `display()`; its `print(int)` has a different signature, so it hides `Base::print()` (`d.print()` is commented out) and the base version is called with `d.Base::print()`.
+- [VirtualFunctions.cpp](VirtualFunctions.cpp) – through a `Base*` to a `Derived` object, non-virtual `fun()` runs the Base version while virtual `dance()` runs the Derived version.
+- [PureVirtualFunctions.cpp](PureVirtualFunctions.cpp) – `Car` with a non-virtual `start()` and a virtual `stop()` (no pure virtual function yet) overridden by `Innova` and `Swift`; through a `Car*`, `start()` always prints "Car started" while `stop()` calls the derived version. (Its output comment for the Innova `ptr->stop()` says "Innova started"; the real output is "Innova stopped".)
+- [AbstractClass.cpp](AbstractClass.cpp) – abstract class `Car` with pure virtual `start()`, implemented by `Innova` and `Swift`; `Car c;` is an error, but a `Car*` can point to either derived object.
 
 ## Related Topics
 

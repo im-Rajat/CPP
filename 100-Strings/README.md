@@ -234,7 +234,7 @@ Let's first understand char array.
         token = strtok(NULL, "=;");             // Token: value1 .....
     }
     ```
-- Working code with all above examples is in [char_functions.cpp](code/char_functions.cpp).
+- Working code with all above examples is in [char_functions.cpp](char_functions.cpp).
 
 ## 2. Class String (`std::string`)
 
@@ -501,10 +501,10 @@ cout << endl << str3;  // Output: TODAY
 
 ## Code Files
 
-- [char_array.cpp](code/char_array.cpp) – different ways to declare and initialize char-array strings, and reading them with `cin`, `cin.get()` and `cin.getline()`.
-- [char_functions.cpp](code/char_functions.cpp) – examples of `<cstring>` functions: `strlen`, `strcat`, `strncat`, `strcpy`, `strncpy`, `strstr`, `strchr`, `strcmp`, `strtol`, `strtof`, `strtok`.
-- [iterators.cpp](code/iterators.cpp) – uppercases a `string` with `string::iterator`, prints it reversed with `reverse_iterator`, and uppercases via index access.
-- [string_functions.cpp](code/string_functions.cpp) – `std::string` input with `getline`, `push_back`, `pop_back`, and size/length/capacity with `resize` and `shrink_to_fit`.
+- [char_array.cpp](char_array.cpp) – different ways to declare and initialize char-array strings, and reading them with `cin`, `cin.get()` and `cin.getline()`.
+- [char_functions.cpp](char_functions.cpp) – examples of `<cstring>` functions: `strlen`, `strcat`, `strncat`, `strcpy`, `strncpy`, `strstr`, `strchr`, `strcmp`, `strtol`, `strtof`, `strtok`.
+- [iterators.cpp](iterators.cpp) – uppercases a `string` with `string::iterator`, prints it reversed with `reverse_iterator`, and uppercases via index access.
+- [string_functions.cpp](string_functions.cpp) – `std::string` input with `getline`, `push_back`, `pop_back`, and size/length/capacity with `resize` and `shrink_to_fit`.
 
 ## Related Topics
 

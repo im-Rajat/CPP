@@ -255,8 +255,8 @@ cout << log(2);      // Natural logarithm
 
 ## Code Files
 
-- [bitwise_operators.cpp](code/bitwise_operators.cpp) – AND, OR, XOR, NOT, left shift and logical/arithmetic right shift on `unsigned int` and `int`, with output
-- [postfix_prefix.cpp](code/postfix_prefix.cpp) – difference between postfix (`x++`) and prefix (`++y`) increment, with output
+- [bitwise_operators.cpp](bitwise_operators.cpp) – AND, OR, XOR, NOT, left shift and logical/arithmetic right shift on `unsigned int` and `int`, with output
+- [postfix_prefix.cpp](postfix_prefix.cpp) – difference between postfix (`x++`) and prefix (`++y`) increment, with output
 
 ## Related Topics
 
