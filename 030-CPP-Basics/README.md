@@ -2,7 +2,7 @@
 
 What C++ is, how it differs from C, the structure of a first program, comments, console input/output, program termination and indentation styles.
 
-## What is C++
+## Introduction: What is C++
 
 - C++ is a popular programming language.
 - C++ is an extension to the C language.

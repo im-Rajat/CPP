@@ -502,7 +502,7 @@ int sum = (int)x + 1;  // `x` is explicitly converted to `int`
 
 ## Related Topics
 
-- [Computer Fundamentals](../010-Computer-Fundamentals/README.md) – number systems and conversions (binary, octal, hexadecimal)
+- [Essential Fundamentals](../010-Essential-Fundamentals/README.md) – number systems and conversions (binary, octal, hexadecimal)
 - [C++ Basics](../030-CPP-Basics/README.md) – first program, comments, user input
 - [Operators](../050-Operators/README.md)
 - [Arrays](../080-Arrays/README.md), [Pointers and References](../090-Pointers-References/README.md), [Functions](../110-Functions/README.md) – the derived types in detail

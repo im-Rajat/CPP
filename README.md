@@ -6,7 +6,7 @@ Topic-wise C++ notes. Every topic has **one** note that combines what I learned 
 
 | # | Topic | Covers |
 |---|---|---|
-| 010 | [Computer Fundamentals](010-Computer-Fundamentals/README.md) | How a computer works, number systems & conversions, languages, compiler vs interpreter, OS |
+| 010 | [Essential Fundamentals](010-Essential-Fundamentals/README.md) | How a computer works, number systems & conversions, languages, compiler vs interpreter, OS |
 | 020 | [Program Development](020-Program-Development/README.md) | Programming paradigms, flowcharts, build steps, main memory sections |
 | 030 | [C++ Basics](030-CPP-Basics/README.md) | What C++ is, first program, program structure, IDE setup, comments, input, style |
 | 040 | [Data Types & Variables](040-Data-Types-and-Variables/README.md) | Primitive/derived/user-defined types, modifiers, variables, literals, enum, typedef, type conversion |

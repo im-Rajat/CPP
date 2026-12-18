@@ -1,4 +1,4 @@
-# Computer Fundamentals
+# Essential Fundamentals (Computer Fundamentals)
 
 How a computer works, number systems and their conversions, types of programming languages, compiler vs interpreter, and the operating system.
 

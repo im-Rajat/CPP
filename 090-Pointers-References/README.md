@@ -301,14 +301,19 @@ cout << p[-2];
 
 ## Problems with Pointers
 
-1. **Uninitialized Pointer:**
-    - Created a pointer `int *p;` and then assigned `*p = 25;` without `p` pointing to a valid address. This causes undefined behavior.
-2. **Memory Leak:**
-    - Not deleting memory before setting the pointer to null. Always delete the memory first, then set the pointer to null.
-    - Note: `NULL` = `0` = `nullptr`. `nullptr` is recommended in modern C++ as it is type-safe (it's an address).
-3. **Dangling Pointer:**
-    - A pointer pointing to a location that does not exist or has been deleted/deallocated.
-    - Accessing or dereferencing such a pointer can lead to undefined behavior and potentially serious bugs in our program.
+### 1. Uninitialized Pointer
+
+- Created a pointer `int *p;` and then assigned `*p = 25;` without `p` pointing to a valid address. This causes undefined behavior.
+
+### 2. Memory Leak
+
+- Not deleting memory before setting the pointer to null. Always delete the memory first, then set the pointer to null.
+- Note: `NULL` = `0` = `nullptr`. `nullptr` is recommended in modern C++ as it is type-safe (it's an address).
+
+### 3. Dangling Pointer
+
+- A pointer pointing to a location that does not exist or has been deleted/deallocated.
+- Accessing or dereferencing such a pointer can lead to undefined behavior and potentially serious bugs in our program.
 
 **Dangling Pointer Examples:**
 

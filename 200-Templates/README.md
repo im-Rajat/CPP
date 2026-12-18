@@ -1,4 +1,4 @@
-# Templates
+# Templates (Template Functions and Classes)
 
 Templates are used for generic programming. Generalization is based on the data type: this allows writing a single function or class to work with different data types without rewriting code.
 

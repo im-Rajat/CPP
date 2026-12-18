@@ -142,7 +142,7 @@ flowchart TD
 
 ## Related Topics
 
-- [Computer Fundamentals](../010-Computer-Fundamentals/README.md) – how a computer works, compiler vs interpreter
+- [Essential Fundamentals](../010-Essential-Fundamentals/README.md) – how a computer works, compiler vs interpreter
 - [C++ Basics](../030-CPP-Basics/README.md) – the `First.cpp` program and the online IDE
 - [Pointers and References](../090-Pointers-References/README.md) – using heap memory with `new` / `delete`
 - [Functions](../110-Functions/README.md) – function calls and stack frames

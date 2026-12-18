@@ -13,7 +13,7 @@ This folder keeps the raw material for the course. The notes themselves live in 
 | Section | Section notes (PDF) | Now merged into |
 |---|---|---|
 | 01 Introduction | [PDF](01-Introduction/Section01-Introduction.pdf) | [030 C++ Basics](../../030-CPP-Basics/README.md) |
-| 02 Essential Fundamentals | [PDF](02-Essential-Fundamentals/Section02-Essential-Fundamentals.pdf) | [010 Computer Fundamentals](../../010-Computer-Fundamentals/README.md) |
+| 02 Essential Fundamentals | [PDF](02-Essential-Fundamentals/Section02-Essential-Fundamentals.pdf) | [010 Essential Fundamentals](../../010-Essential-Fundamentals/README.md) |
 | 03 Program Development | [PDF](03-Program-Development/Section03-Program-Development.pdf) | [020 Program Development](../../020-Program-Development/README.md) |
 | 04 Compiler and IDE Setup | [PDF](04-Compiler-and-IDE-Setup/Section04-Compiler-and-IDE-Setup.pdf) | [030 C++ Basics](../../030-CPP-Basics/README.md) |
 | 05 C++ Basics | [PDF](05-CPP-Basics/Section05-CPP-Basics.pdf) | [030 Basics](../../030-CPP-Basics/README.md), [040 Data Types](../../040-Data-Types-and-Variables/README.md), [050 Operators](../../050-Operators/README.md) |
@@ -37,7 +37,7 @@ This folder keeps the raw material for the course. The notes themselves live in 
 | 23 STL | [PDF](23-STL/Section23-STL.pdf) | [230 STL](../../230-STL/README.md) |
 | 24 C++11 | [PDF](24-CPP-11/Section24-CPP-11.pdf) | [240 Modern C++](../../240-Modern-CPP/README.md) (in-class initializers & delegating constructors → [140](../../140-Constructors-and-Destructors/README.md)) |
 | 25 Student Project: Banking System | [PDF](25-Student-Project-Banking-System/Section25-Student-Project-Banking-System.pdf) | [910 Projects](../../910-Projects/README.md) |
-| 26 Miscellaneous #1 (number systems) | [PDF](26-Miscellaneous-1/Section26-Miscellaneous-1.pdf) | [010 Computer Fundamentals](../../010-Computer-Fundamentals/README.md) |
+| 26 Miscellaneous #1 (number systems) | [PDF](26-Miscellaneous-1/Section26-Miscellaneous-1.pdf) | [010 Essential Fundamentals](../../010-Essential-Fundamentals/README.md) |
 | 27 Miscellaneous #2 | [PDF](27-Miscellaneous-2/Section27-Miscellaneous-2.pdf) | [040 Data Types](../../040-Data-Types-and-Variables/README.md), [160 Inheritance](../../160-Inheritance/README.md) |
 
 Full notebook: [Deep-Dive-in-CPP.pdf](00-Archived/Deep-Dive-in-CPP.pdf) (OneNote original: `00-Archived/Deep-Dive-in-CPP.one`)

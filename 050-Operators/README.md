@@ -260,7 +260,7 @@ cout << log(2);      // Natural logarithm
 
 ## Related Topics
 
-- [Computer Fundamentals](../010-Computer-Fundamentals/README.md) – binary numbers used by the bitwise operators
+- [Essential Fundamentals](../010-Essential-Fundamentals/README.md) – binary numbers used by the bitwise operators
 - [Data Types and Variables](../040-Data-Types-and-Variables/README.md) – `signed` / `unsigned` types
 - [Conditional Statements](../060-Conditional-Statements/README.md) – using relational/logical operators in `if`, short circuit evaluation
 - [Operator Overloading](../150-Operator-Overloading/README.md) – defining operators for your own classes

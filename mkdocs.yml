@@ -53,7 +53,7 @@ markdown_extensions:
 nav:
   - Home: README.md
   - Foundations:
-      - Computer Fundamentals: 010-Computer-Fundamentals/README.md
+      - Essential Fundamentals: 010-Essential-Fundamentals/README.md
       - Program Development: 020-Program-Development/README.md
   - Core C++:
       - C++ Basics: 030-CPP-Basics/README.md
