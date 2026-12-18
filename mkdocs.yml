@@ -49,3 +49,40 @@ markdown_extensions:
         - name: mermaid
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Home: README.md
+  - Foundations:
+      - Computer Fundamentals: 010_Computer_Fundamentals/README.md
+      - Program Development: 020_Program_Development/README.md
+  - Core C++:
+      - C++ Basics: 030_CPP_Basics/README.md
+      - Data Types & Variables: 040_Data_Types_and_Variables/README.md
+      - Operators: 050_Operators/README.md
+      - Conditional Statements: 060_Conditional_Statements/README.md
+      - Loops: 070_Loops/README.md
+      - Arrays: 080_Arrays/README.md
+      - Pointers & References: 090_Pointers_References/README.md
+      - Strings: 100_Strings/README.md
+      - Functions: 110_Functions/README.md
+      - Structures: 120_Structures/README.md
+  - OOP:
+      - Classes & Objects: 130_Classes_and_Objects/README.md
+      - Constructors & Destructors: 140_Constructors_and_Destructors/README.md
+      - Operator Overloading: 150_Operator_Overloading/README.md
+      - Inheritance: 160_Inheritance/README.md
+      - Polymorphism: 170_Polymorphism/README.md
+      - Friend, Static & Inner Classes: 180_Friend_Static_and_Inner_Classes/README.md
+  - Advanced:
+      - Exception Handling: 190_Exception_Handling/README.md
+      - Templates: 200_Templates/README.md
+      - Constants, Preprocessor & Namespaces: 210_Constants_Preprocessor_Namespaces/README.md
+      - I/O Streams & Files: 220_IO_Streams_and_Files/README.md
+      - STL: 230_STL/README.md
+      - Modern C++: 240_Modern_CPP/README.md
+  - More:
+      - Interview Questions: 900_Interview_Questions/README.md
+      - Projects: 910_Projects/README.md
+      - Resources: 950_Resources/README.md
+      - Sources: 990_Sources/README.md
+      - Deep Dive in C++ (course map): 990_Sources/Deep-Dive-in-CPP/README.md
