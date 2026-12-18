@@ -6,7 +6,7 @@ Raw material the topic notes were built from. Nothing in here is a note in its o
 - `OneNote-Notes/`: original OneNote notebooks and PDF exports of my earlier notes:
     - [CPP-Basic-Tutorial.pdf](OneNote-Notes/CPP-Basic-Tutorial.pdf) (`.one` original alongside): W3Schools-style basics, now merged into the topic notes
     - [C-CPP-Interview-Questions.pdf](OneNote-Notes/C-CPP-Interview-Questions.pdf) (`.one` original alongside): see [Interview Questions](../900-Interview-Questions/README.md)
-- `Original-Markdown-Notes/`: an unchanged safety copy of the old root notes and Deep Dive READMEs from before the topic merge (not published). See its README.
+- The old markdown notes from before the merge (root `01_Fundamentals` … `14_Constructor_Destructor`, `00_Tutorials`, `99_Miscellaneous`, and `Deep-Dive-in-CPP/NN-*/README.md`) are still in git history. To view one, run `git show 65478c4:09_Pointers/README.md` (that commit is the last one before the restructure).
 
 ## Where did my old notes go?
 
