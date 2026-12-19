@@ -34,7 +34,6 @@ markdown_extensions:
   - attr_list                 # Allows you to resize images directly in markdown: ![img](file.png){ width="300" }
   - md_in_html                # Allows markdown to work inside raw HTML tags
   - pymdownx.details          # Creates collapsible dropdown sections
-  - pymdownx.superfences      # Required for complex code blocks
   - pymdownx.inlinehilite     # Allows syntax highlighting on single inline words
   - pymdownx.tasklist:        # Checkboxes for to-do lists
       custom_checkbox: true
@@ -44,11 +43,16 @@ markdown_extensions:
       pygments_lang_class: true
   - pymdownx.arithmatex:      # Renders complex math and Big-O notation
       generic: true
-  - pymdownx.superfences:
+  - pymdownx.superfences:     # Required for complex code blocks and mermaid diagrams
       custom_fences:
         - name: mermaid
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
+
+# Math rendering for pymdownx.arithmatex ($...$ and $$...$$)
+extra_javascript:
+  - assets/javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
 nav:
   - Home: README.md
