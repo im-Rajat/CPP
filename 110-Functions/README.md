@@ -21,8 +21,6 @@ A function is a piece of a program (a block of code) that performs a specific ta
     }
     ```
 
-- If a function is not returning any value then its return type should be `void`.
-
 ## Default Arguments
 
 - **Rule:** When defining default arguments, start from the **rightmost** parameter and move to the left without skipping any.

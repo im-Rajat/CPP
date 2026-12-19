@@ -347,8 +347,7 @@ str.resize(len);
 - `s.insert(3, "Apple", 2)`: Inserts first 2 chars of "Apple" at index 3.
 - `s.replace(3, 5, "aa")`: 3 is starting index, 5 is length from starting index; replaces the next 5 chars with "aa".
 - `s.erase()`: Same as `clear()`.
-- `s.push_back('z')`: Insert char at end.
-- `s.pop_back()`: Delete last char.
+- `s.push_back()` / `s.pop_back()`: see [Input Functions](#input-functions) above.
 - `s1.swap(s2)`: Swaps the contents of two strings.
 
 #### Search & Copy

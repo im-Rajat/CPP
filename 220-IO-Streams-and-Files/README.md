@@ -1,6 +1,6 @@
 # I/O Streams and Files
 
-A stream is a flow of data or flow of characters. The `<fstream>` library allows us to work with files.
+The `<fstream>` library allows us to work with files.
 
 ## Streams Overview
 

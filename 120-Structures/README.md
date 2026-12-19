@@ -1,7 +1,5 @@
 # Structures (struct)
 
-Structures (also called structs) are a way to group several related variables into one place.
-
 ## What is a Structure?
 
 - Structures (also called structs) are a way to group several related variables into one place.

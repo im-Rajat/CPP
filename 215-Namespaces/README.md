@@ -93,8 +93,6 @@ int main() {
 ## Key Notes
 
 * We can keep namespaces in separate files, include the header file, and use that namespace in our main function.
-* **Syntax for accessing:** `namespace::variable`
-* **Keyword to bring into scope:** `using` (e.g., `using namespace std;`)
 
 ## Code Files
 

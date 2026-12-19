@@ -307,7 +307,7 @@ cout << p[-2];
 
 ### 2. Memory Leak
 
-- Not deleting memory before setting the pointer to null. Always delete the memory first, then set the pointer to null.
+- Not deleting memory before setting the pointer to null (explained above in [Memory Leak](#memory-leak)).
 - Note: `NULL`, `0` and `nullptr` can all be used to make a null pointer, but `NULL` is just a macro for `0` (or `0L`), an integer. `nullptr` is recommended in modern C++ as it is type-safe (its type is `std::nullptr_t`, which converts only to pointer types).
 
 ### 3. Dangling Pointer

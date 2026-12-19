@@ -11,8 +11,6 @@
     - specify the name of the array followed by square brackets and
     - specify the number of elements it should store:
 - `string cars[4];`
-- `int myNum[3] = {10, 20, 30};`
-- Can't declare array as `int a[];  // error` (size must be known or initialized)
 
 ```cpp
 // 1. Standard Declaration

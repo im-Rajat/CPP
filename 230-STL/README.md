@@ -1,7 +1,5 @@
 # Standard Template Library (STL)
 
-The STL is C++'s built-in library of generic classes and functions (templates) for managing collections of data.
-
 ## What is STL?
 
 * **STL (Standard Template Library):** A collection of built-in classes in C++ meant for managing collections of data.
