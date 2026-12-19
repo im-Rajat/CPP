@@ -305,8 +305,7 @@ cout << p[-2];
 
 ### 1. Uninitialized Pointer
 
-- Created a pointer (int *p) and then assign (*p = 2.5) but pointer p is not pointing to any address
-- Created a pointer `int *p;` and then assigned `*p = 25;` without `p` pointing to a valid address. This causes undefined behavior.
+- Created a pointer (int *p) and then assign (*p = 2.5) but pointer p is not pointing to any address. This is undefined behavior.
 
 ### 2. Memory Leak
 

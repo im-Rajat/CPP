@@ -93,8 +93,7 @@ graph TD
 
 - For loop is a counter-controlled loop.
     - Usually for loop is written with counter. `for(int i = 0; i < n; i++)` here i is a counter
-- for loop can be written like this for(;;)
-- **Infinite Loop:** A for loop can be written with empty parameters to create an infinite loop: `for(;;)`
+- for loop can be written like this for(;;), it will be an infinite loop.
 
 **Examples:**
 

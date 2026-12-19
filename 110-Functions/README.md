@@ -252,8 +252,7 @@ graph TD
 
 ### Return by Reference
 
-- Mostly we make the functions as R values, but we can make it as L value using references.
-- While functions usually act as **R-values** (appearing on the right side of an assignment), returning by reference allows a function to act as an **L-value** (appearing on the left side).
+- Mostly we make the functions as R values, but we can make it as L value using references. (R value = right side of `=`, L value = left side of `=`)
 - *Example:* `fun(x) = 25;` (Only possible if `fun` returns by reference).
 
     ```cpp
@@ -387,8 +386,7 @@ int main() {
 ## Function Pointers
 
 - Pointers can also be used to store the address of functions, enabling dynamic function invocation.
-- When we declared a pointer to a function it must be inside the brackets otherwise it will not be a pointer to a function. It must be enclosed in a bracket
-- **Declaration**: The pointer name must be enclosed in brackets, otherwise, the compiler treats it as a function returning a pointer.
+- When we declared a pointer to a function it must be inside the brackets otherwise it will not be a pointer to a function. It must be enclosed in a bracket, otherwise compiler will take it as a function which returns a pointer.
     - Declaration of pointer: `void (*fp)();`
 - Initialization of pointer: `fp = functionName`
 - **Function call:** `(*fp)();`
