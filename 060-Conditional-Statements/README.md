@@ -2,9 +2,9 @@
 
 - C++ has the following conditional statements:
     - `if, else, else if, switch`
-- We use **Relational operators** for conditions:
+- We use **Relational operators** for conditions :
     - `<, <=, >, >=, ==, !=`
-- We can have multiple conditions using **Logical operators**:
+- We can have multiple conditions using **Logical operators** :
     - `&&, ||` AND, OR
 
 > The full tables of relational and logical operators are in [Operators](../050-Operators/README.md).
@@ -21,7 +21,7 @@
 ## if-else Statement
 
 - The `if-else` statement allows you to specify two blocks of code.
-- It checks a condition: one block is executed if the condition is true (the `if` block) and another is executed if the condition is false (the `else` block).
+- One to be executed if the condition is true and another to be executed if the condition is false.
     ```cpp
     if (condition) {
         // Code to be executed if the condition is true
@@ -46,7 +46,7 @@ else
 
 ## if-else if-else Statement
 
-- The `if-else if-else` statement allows you to check multiple conditions in sequence.
+- The `if-else if-else` statement allows you to check multiple conditions.
 - And execute the corresponding block of code for the first true condition.
     ```cpp
     if (condition1 && condition2) {
@@ -58,7 +58,7 @@ else
     }
     ```
 
-**Example: finding the maximum of three numbers (a, b, c)**
+Example: Finding the maximum of three numbers (a, b, c).
 
 ```cpp
 if(a > b && a > c)
@@ -105,7 +105,7 @@ if (num > 0) {
 
 - Used to replace multiple lines of code with a single line.
 - It is often used to replace simple if else statements.
-- Syntax: `variable = (condition) ? expressionTrue : expressionFalse;`
+- Syntax : `variable = (condition) ? expressionTrue : expressionFalse;`
     ```cpp
     int marks = 45;
     string result = (marks >= 33) ? "passed" : "failed";
@@ -119,16 +119,16 @@ if (num > 0) {
 
 ## Short-Circuit Evaluation
 
-- Behavior of logical operators (like `&&` and `||`) where the evaluation of the second operand is skipped (**not evaluated**) if the result can be determined by the value of the first operand alone.
+- Behavior of logical operators (like `&&` and `||`) where the evaluation of the second operand is skipped if the result can be determined by the value of the first operand alone.
 - This can be especially useful in conditional statements.
 
 ### Logical AND (`&&`)
 
-- **Rule:** If the left (first) operand of `&&` is **false**, the whole expression is false, so the right (second) operand is not evaluated, because the overall result will be false regardless of its value.
+- If the left operand of `&&` is **false**, the right operand is not evaluated because the overall result will be false regardless of the value of the right operand.
 - **Visual:** `if ( False && X )` $\rightarrow$ Result is False (X is not checked).
     ```cpp
     if (num > 0 && num < 10) {
-        // If num is not greater than 0, the right operand (num < 10) will not be evaluated due to short-circuiting.
+        // In the first if statement, if num is not greater than 0, the right operand (num < 10) will not be evaluated due to short-circuiting.
     }
     ```
 - **Example:** `if ( a > b && a > c )`
@@ -137,11 +137,11 @@ if (num > 0) {
 
 ### Logical OR (`||`)
 
-- **Rule:** If the left (first) operand of `||` is **true**, the whole expression is true, so the right (second) operand is not evaluated, because the overall result will be true regardless of its value.
+- If the left operand of `||` is **true**, the right operand is not evaluated because the overall result will be true regardless of the value of the right operand.
 - **Visual:** `if ( True || X )` $\rightarrow$ Result is True (X is not checked).
     ```cpp
     if (num > 0 || num < 10) {
-        // If num is greater than 0, the right operand (num < 10) will not be evaluated due to short-circuiting.
+        // In the second if statement, if num is greater than 0, the right operand (num < 10) will not be evaluated due to short-circuiting.
     }
     ```
 - **Example:** `if ( a > b || a > c )`
@@ -150,8 +150,8 @@ if (num > 0) {
 
 ## Dynamic Declaration
 
-- If a variable is declared inside a specific block (like an `if` statement), its memory is allocated only for that scope and is deleted once the program comes out of that block.
-- Its scope (and memory) is limited to that block only.
+- If a variable is declared in a block, its memory will be deleted after the program come out from the block.
+- Its memory limited to that block only.
 
 **1. Scope within a block:**
 
@@ -177,7 +177,7 @@ if(int c = a + b; c > 10)
 ## Switch Statements
 
 - Switch statement is another way to handle multiple cases or conditions.
-- It is a control statement that allows a variable to be tested for equality against a list of values (cases), and selects one of many code blocks to be executed.
+- A control statement that allows a variable to be tested for equality against a list of values (cases).
 - Useful when we have a variable that can take on different values, and we want to perform different actions based on the value of that variable.
     ```cpp
     switch (expression) {
@@ -192,10 +192,11 @@ if(int c = a + b; c > 10)
             // Code to be executed if none of the cases match
     }
     ```
-- **The `break` keyword:** used to exit the switch statement after a case is matched. When C++ reaches a `break` keyword, it breaks out of the switch block. This stops the execution of more code and case testing.
+- The `break` statement is used to exit the switch statement after a case is matched.
 - **The `default` keyword:** if no match is found, the code under the `default` label (if present) is executed. It is usually written last, where it does not need a `break`. It can appear anywhere in the `switch`, but if it is not last and has no `break`, execution falls through into the next case.
-- **Fall-thru:** means executing the next case also. If the `break` keyword is omitted after a case, execution continues ("falls through") to the next case automatically.
-- **Integral types only:** only **integral type data** is allowed in the `switch` expression / `case` statement.
+- **Fall-thru** means executing next case also. (Happens when there is no `break` after case).
+- Only **integral type data** is allowed in case statement. `char` and `int` are integral type data.
+- **Integral Types Only:** The `switch` expression must result in an integral type data.
     - Allowed: `int`, `char`, `long`, `enum`.
     - **Not** allowed: `float`, `string`.
 

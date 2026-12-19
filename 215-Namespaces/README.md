@@ -2,7 +2,7 @@
 
 * **Problem:** If we have 2 functions with the same name *and the same parameters* (e.g. from two different libraries), it gives a compiler error. (Same name with different parameters is just overloading, which is allowed.)
 * **Solution:** To remove this ambiguity, we use **Namespaces**.
-* A namespace allows us to group related functions, classes, variables, objects and other declarations under a specific name, into logical units.
+* A namespace allows us to group related functions, classes, variables, and other declarations under a specific name.
 * It is used to organize code and avoid name conflicts, especially in large projects or when integrating multiple libraries.
 * **Scope Resolution Operator (`::`):** Used to access the namespace.
 
@@ -29,20 +29,20 @@ The function `add` and class `MyClass` are part of `MyNamespace`.
 
 ## Using a Namespace
 
-1. **Fully Qualify Names:** Use the namespace name as a prefix (`namespace::variable`):
+1. Fully Qualify Names: Use the namespace name as a prefix:
     ```cpp
     int result = MyNamespace::add(3, 4);
     MyNamespace::MyClass obj;
     obj.display();
     ```
-2. **`using` Keyword:** Use the `using` keyword to bring a namespace into scope (e.g., `using namespace std;`) and avoid prefixing each identifier with the namespace:
+2. using Keyword: Use the using keyword to avoid prefixing each identifier with the namespace:
     ```cpp
     using namespace MyNamespace;
     int result = add(3, 4);  // No need for MyNamespace::
     MyClass obj;
     obj.display();
     ```
-3. **Selective Use:** We can bring specific members of a namespace into scope:
+3. Selective Use: We can bring specific members of a namespace into scope:
     ```cpp
     using MyNamespace::add;
     int result = add(3, 4);
@@ -93,6 +93,8 @@ int main() {
 ## Key Notes
 
 * We can keep namespaces in separate files, include the header file, and use that namespace in our main function.
+* **Syntax for accessing:** `namespace::variable`
+* **Keyword to bring into scope:** `using` (e.g., `using namespace std;`)
 
 ## Code Files
 

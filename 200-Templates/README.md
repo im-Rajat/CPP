@@ -5,14 +5,16 @@
 - **Definition:** Templates are used for generic programming.
 - **Concept:** Generalization is based on the data type. This allows writing a single function or class to work with different data types without rewriting code.
 
-> **Template Parameter:** It allows passing a "data type" as an argument to a function or class. (Which type of functions can take a data type as a parameter? – Templates.)
+> Which type of functions can take datatype as parameters? - Template
+>
+> **Template Parameter:** It allows passing a "data type" as an argument to a function or class.
 
 ## Function Templates
 
-- **Concept:** Functions that are generic and generalized.
-- **Syntax:** `template <typename T>`, which is the same as `template <class T>`.
-- **Usage:** Instead of writing different functions for every data type, use a template `T` to handle various types.
-- We define a generic function using the `template` keyword.
+- The functions which are generic. Generalized.
+- `template <typename T>` same as `template <class T>`
+- Instead of having different functions for different data type, we can use template T.
+- We can define a generic function using the `template` keyword.
 
     ```cpp
     // function_template.cpp

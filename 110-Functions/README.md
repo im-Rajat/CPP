@@ -1,15 +1,15 @@
 # Functions
 
-A function is a piece of a program (a block of code) that performs a specific task. It only runs when it is called.
+A function is a block of code that only runs when it is called.
 
 ## Introduction to Functions
 
-- **Definition:** A function is a piece of a program that performs a specific task.
-- **Input/Output:** It may take some inputs as parameters/arguments and return a result as a return value.
-- **Purpose:** Functions are fundamental to procedural or modular programming.
-- **Reusability:** They can be reused within the same program or across different programs as many times as needed.
+- It is piece of program which performs a specific task.
+- It may take some inputs as parameter/arguments and return a result as return value.
+- Functions are useful for procedural programming or modular programming.
+- It can reuse in the same program or other program as many times.
 
-> **Best Practice:** It is good practice not to have user interaction (`cin` and `cout`) inside general-purpose functions. Ideally, handle I/O in the `main` function if possible.
+> It is good practice to don't have user interaction (cout and cin) inside the function. Do this only in main function if possible.
 
 ### Syntax
 
@@ -23,7 +23,7 @@ A function is a piece of a program (a block of code) that performs a specific ta
 
 ## Default Arguments
 
-- **Rule:** When defining default arguments, start from the **rightmost** parameter and move to the left without skipping any.
+- **Default Arguments:** Making default argument should start from right side to left only without skipping any.
     - *Correct*: `void fun(int a, int b = 0, int c = 0)`
     - *Incorrect*: `void fun(int a = 0, int b, int c = 0)`
 
@@ -53,8 +53,8 @@ A function is a piece of a program (a block of code) that performs a specific ta
 
 ## Function Overloading
 
-- **Definition:** Functions having the **same name** but a **different argument list** (different parameters).
-- The compiler decides which function to call based on the arguments passed.
+- Functions with same name but different argument list.
+- Compiler decides which function to call based on arguments passed.
 
     ```cpp
     int myFunction(int x);
@@ -85,8 +85,8 @@ A function is a piece of a program (a block of code) that performs a specific ta
     }
     ```
 
-- **Return Type:** The return type is **never considered** in function overloading. Functions that differ *only* in their return type cannot be overloaded.
-- **Conflict:** If the function name and parameter list are exactly the same, but the return type is different, they are not overloaded. It is a **name conflict** (redefinition): we are redefining the same function again.
+- Return type is never consider in function overloading. Functions that differ only in their return type cannot be overloaded.
+- If function name and parameters are exactly same but return type is different means they are not overloaded. It's a name conflict. We are redefining same function again.
 
 **Example Logic:**
 
@@ -102,12 +102,11 @@ $$f(x, y) \rightarrow \text{float}$$
 
 ## Parameter Passing Methods
 
-*(Pass by can also be called Call by, both are the same.)*
+Pass by can be called as call by, both are same
 
 ### 1. Call by Value
 
-- **Mechanism:** Values of actual parameters are copied to formal parameters.
-- **Memory:** Separate memory space is allocated for the formal parameters.
+- Value of variables are copied and different space is allocated to them
 - **Modification:** Changes in the function do not affect the original variables.
 
     ```cpp
@@ -124,7 +123,7 @@ $$f(x, y) \rightarrow \text{float}$$
 
 ### 2. Call by Address (Pass by Pointer)
 
-- **Mechanism:** The **addresses** of the variables are passed to pointers in the function.
+- We pass the addresses of the variables.
 - **Modification:** The function can modify the original variables using dereferencing.
 
     ```cpp
@@ -139,7 +138,7 @@ $$f(x, y) \rightarrow \text{float}$$
     cout << "x: " << x << " y: " << y << endl;  // x: 20 y: 10
     ```
 
-- You can achieve the same result as pass by reference by passing pointers:
+- You can also achieve the same result by passing pointers.
 
     ```cpp
     void swap(int *x, int *y) {
@@ -157,12 +156,12 @@ $$f(x, y) \rightarrow \text{float}$$
 
 ### 3. Call by Reference (C++ Only)
 
-- Only available in C++, not in C.
-- **Mechanism:** References are just a nickname/alias of a variable.
-- **Syntax:** Very similar to call by value; we just use `&` on the parameter in the function definition (e.g., `void fun(int &x)`).
+- Only available in C++ not in C.
+- References are just a nickname/alias of a variable.
+- Syntax is very similar to call by value. It just we can `&` in variable in function definition. But it worked similar to call by address as it can modify the value of actual parameters.
 - To allow a function to modify a variable's value, you can pass it by reference.
 - **Behavior:**
-    - It works similarly to *Call by Address* regarding data modification (it modifies the actual parameters).
+    - It works similarly to *Call by Address* regarding data modification (it modifies actual parameters).
     - **Under the hood:** References are usually implemented like pointers (the address is passed), so the function is still a normal, separate function.
     - **Inlining is separate:** If the piece of machine code of a function is copied at the place of the function call, such functions are called inline functions in C++. Whether a call is inlined is the compiler's own decision and has nothing to do with how parameters are passed; the `inline` keyword is only a hint.
 
@@ -231,7 +230,7 @@ graph TD
 
 ### Return by Address / Pointer
 
-- A function can also return a pointer (address of a variable).
+- We can also return a Pointer/Address
 
     ```cpp
     int* arrPtr(int size) {
@@ -253,6 +252,7 @@ graph TD
 
 ### Return by Reference
 
+- Mostly we make the functions as R values, but we can make it as L value using references.
 - While functions usually act as **R-values** (appearing on the right side of an assignment), returning by reference allows a function to act as an **L-value** (appearing on the left side).
 - *Example:* `fun(x) = 25;` (Only possible if `fun` returns by reference).
 
@@ -285,8 +285,8 @@ graph TD
 - Lifetime: Global variables exist for the entire duration of the program's execution.
 - Initialization: They are automatically initialized to zero if no explicit initialization is provided.
 - Storage: Stored in a different section of memory, typically in the data section or initialized data section.
-    - A small piece of memory belongs to the data section, which is meant only for keeping global variables, and their initial value is zero.
-- We can use scope resolution `::` to access the global variable if a local and a global variable have the same name.
+    - Small piece of memory as belonging to the data section only, which is meant for keeping global variables. So we should look at this and the initial value zero.
+- We can use scope resolution `::` to access global variable if we have same name of local and global variable.
 
 > **Note:** Global variables reside in a specific memory section, often initialized to zero by default.
 
@@ -301,17 +301,17 @@ graph TD
 
 ### Scoping Rules
 
-- C++ follows **Block Level Scope**. Variables declared inside a block `{ }` are only accessible within that block.
-- If we define a variable with the same name as one that's already present, inside a block using `{}`, it will have its own separate memory and scope inside that block.
+- C++ have block level scope.
+- If we define a variable with a same name that's already present inside a block using `{}` it will have its separate memory and scope inside that block
 
 ### Static Variables
 
 - **Comparison:**
-    - **Global Variables:** Accessible everywhere, and remain in memory throughout the program life.
-    - **Static Variables:** Remain in memory throughout the program life (like Global), but are **accessible only** within the function they are declared in (like Local).
-- Static variables are the variables which always remain in memory. They are just like a global variable. The only difference between a global and a static variable is that a global variable can be accessed in any function, but a static variable is accessible only inside the function in which it is declared.
-- **Analogy:** Think of a static variable as a global variable hidden inside a function: it is global, but its scope/visibility is limited to a function.
-- **Availability:** Static variables are available in C++ but not in Java (in the context of local function variables).
+    - There are two points about **Global Variable**. It can be accessible everywhere, and it will remain always in the memory.
+    - Static Variable will remain always in the memory but not accessible everywhere.
+- Static variables are the variables which remains always in the memory. Always in the memory. They are just like a global Variable. Only the difference between global and static variable is global variable can be access in any function, but static variable are accessible only inside the function in which they are declared.
+- Think of a static variable imagine that they are global. But their scope visibility is limited to a function.
+- Static variables are not available in Java (in the context of local function variables).
 
 **Example of Global, Local & Static Variables:**
 
@@ -351,7 +351,7 @@ int main() {
 
 ## Recursive Functions
 
-- **Definition:** A function calling itself is called recursion.
+- A function calling itself is called as recursion.
 - It must have a base condition to terminate the recursive calls.
 - **Tracing Example** (with a base condition `n > 0`):
     - Printing before the recursive call (Tail Recursion, the recursive call is the last statement) -> Output: `5 4 3 2 1`
@@ -386,10 +386,11 @@ int main() {
 
 ## Function Pointers
 
-- Pointers can also be used to store the address of functions, enabling dynamic function invocation (function pointer / pointer to a function).
-- **Declaration:** When we declare a pointer to a function, the pointer name must be enclosed in brackets; otherwise it will not be a pointer to a function (the compiler treats it as a function returning a pointer).
+- Pointers can also be used to store the address of functions, enabling dynamic function invocation.
+- When we declared a pointer to a function it must be inside the brackets otherwise it will not be a pointer to a function. It must be enclosed in a bracket
+- **Declaration**: The pointer name must be enclosed in brackets, otherwise, the compiler treats it as a function returning a pointer.
     - Declaration of pointer: `void (*fp)();`
-- **Initialization** of pointer: `fp = functionName;`
+- Initialization of pointer: `fp = functionName`
 - **Function call:** `(*fp)();`
 
     ```cpp
@@ -435,7 +436,7 @@ int main() {
 
 ### Polymorphism via Function Pointers
 
-- **Concept:** A single function pointer can point to any function with the same signature (as `functionPointer` above points first to `max`, then to `min`).
+- **Concept:** A single function pointer can point to any function with the same signature.
 - **Runtime Polymorphism:** This mechanism allows calling different functions at runtime based on what the pointer holds, achieving a form of polymorphism (similar to function overriding).
 
 ## Lambda Expressions (C++11)
@@ -521,11 +522,11 @@ sum(5, 1, 4, 3, 10, 2);   // n=5 elements
 
 ## Key Notes
 
-> If a function is not returning any value then its return type should be **void**.
+> If a function is not returning any value then its return type should be void.
 >
-> **Call by Value** passes just the values (copies) of the actual parameters; the actual parameters cannot be modified.
+> Call by value will pass just values of actual parameters, they cannot be modified.
 >
-> Which type of functions can take a data type as a parameter? – **Templates** allow functions to accept data types as parameters (see [Templates](../200-Templates/README.md)).
+> Which type of functions can take datatype as parameters? - Template (see [Templates](../200-Templates/README.md))
 
 ## Code Files
 

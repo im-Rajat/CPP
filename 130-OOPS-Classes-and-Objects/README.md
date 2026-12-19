@@ -68,24 +68,24 @@ classDiagram
 - Classes and objects are the two main aspects of object-oriented programming.
 - Class is basically a classification. Students, employees, cars, etc., are all classifications or a class.
 - Classification is based on some criteria/property or the common things that we find in them.
-- **Class:** A class is a user-defined data type that encapsulates data and functions into a single unit. It serves as a template/blueprint/definition/design for creating objects.
+- **Class:** A class is a user-defined data type that encapsulates data and functions into a single unit. It serves as a blueprint for creating objects.
 - **Object:** An object is an instance of a class. It represents a real-world entity and encapsulates data and functions.
 - **Class** is a template for objects, and an **object** is an instance of a class.
 - Example:
     - A Fruit is a class and Apple, Banana, Mango are objects.
     - A Car is a class and Volvo, Audi, Tata are objects.
-- When the individual objects are created, they inherit all the variables (attributes) and functions (methods) from the class.
-- Our class will contain data and functions. Data is called as **property** and function is called as **behavior**.
+- When the individual objects are created, they inherit all the variables and functions from the class.
+- Our class will contain data and functions. So data is called as property and function is called as behavior.
 - Defining a class is different from creating its object and using it.
 - Classes are used for defining user-defined data types so that we can declare the variables of that class type.
-- Functions will not occupy any memory space; only data members occupy memory.
-- Whatever we write inside the class, by default, it becomes **private**.
-- Dot operator (`.`) is used for accessing members of an object; we can access data members as well as member functions.
+- Functions will not occupy any memory space, only data members occupy.
+- Whatever we write inside the class by default it becomes private.
+- Dot operators is used for accessing members of an object, we can access data members as well our member functions.
 
 ### Create a Class
 
 - The `class` keyword is used to create a class.
-- The `public`, `private` or `protected` keyword is an access specifier, which specifies whether members (attributes and methods) of the class are accessible or not from outside the class.
+- The `public, private or protected` keyword is an access specifier, which specifies that members (attributes and methods) of the class are accessible or not from outside the class.
 - Inside the class, we define attributes (data members) and methods (functions) which represent actions that can be performed by objects belonging to this class.
 - At last, end the class definition with a semicolon `;`.
 
@@ -139,11 +139,11 @@ int main() {
 
 ### Class Methods
 
-- Methods are functions that belong to the class.
-- We access methods just like we access attributes; by creating an object of the class and using the dot syntax (`.`).
-- There are two ways to define functions that belong to a class:
+- Methods are functions that belongs to the class.
+- We access methods just like you access attributes; by creating an object of the class and using the dot syntax (`.`):
+- There are two ways to define functions that belongs to a class:
     - **Inside class definition**
-    - **Outside class definition:** We have to declare it inside the class and then define it outside of the class. This is done by specifying the name of the class, followed by the scope resolution `::` operator, followed by the name of the function:
+    - **Outside class definition:** We have to declare it inside the class and then define it outside of the class. This is done by specifying the name of the class, followed the scope resolution `::` operator, followed by the name of the function:
         - example: `float Rectangle::perimeter()`
 
 **Inside Class Definition:**
@@ -246,18 +246,18 @@ cout << "Area: " << ptr->area() << endl;            // 10
 cout <<"Perimeter: " << ptr->perimeter() << endl;   // 14
 ```
 
-- We are using a pointer in the above example, but memory is still in stack, not in heap.
-- **Dot operator (`.`)**: used to access members (attributes or methods) of an object directly, using a variable name, when you have an object instance.
-- **Arrow operator (`->`)**: used for accessing the members of an object using a pointer on an object. It is a shorthand notation for dereferencing the pointer and accessing the members.
+- We are using pointer in above example but memory is still in stack not in heap.
+- The dot operator `.` is used to access members (attributes or methods) of an object directly when you have an object instance.
+- The arrow operator `->` is used for accessing the members of an object using a pointer on an object. It is a shorthand notation for dereferencing the pointer and accessing the members.
 - The arrow (`->`) is a de-referencing operator; instead of using `*` (star), we can use this.
 - Every pointer takes the same amount of memory whatever it points to; the size depends on the compiler/platform: 8 bytes on 64-bit, 4 bytes on 32-bit (2 bytes on old 16-bit compilers).
 
 ### How to create an object in Heap
 
-- There is no name for the object, but a pointer is pointing onto that one.
-- **Stack Object:** `Rectangle r;`
-- **Heap Object:** `Rectangle *p = new Rectangle();`
-- *Note:* In Java, we cannot create an object in the stack; objects are always created in a heap using `new`. But C++ gives us an option whether we want it in the stack or the heap.
+- There is no name to the object but pointer is pointing onto that one.
+- Create object in Stack : `Rectangle r`;
+- Create object in Heap : `Rectangle *p = new Rectangle()`;
+- In Java we cannot create an object in stack, objects always are created in a heap only using new but C++ gives us an option whether we want it in stack or whether we want it in heap.
 
 ```mermaid
 graph LR

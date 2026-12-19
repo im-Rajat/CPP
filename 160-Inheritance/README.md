@@ -53,8 +53,8 @@ int main() {
 
 When we create an object of a derived class:
 
-1. The **default constructor of the Base (Parent) class** is executed **first**.
-2. Then, the **Derived (Child) class constructor** is executed **second**.
+1. The **default constructor of the Base class** is executed first.
+2. Then, the **Derived class constructor** is executed.
 
 - **Logic:** The constructors are called from Derived to Base, but the **execution** order is from Base to Derived.
 - Destructors run in the reverse order (Derived first, then Base) – see [Constructors and Destructors in Inheritance](../140-Constructors-and-Destructors/README.md#constructors-and-destructors-in-inheritance).
@@ -82,7 +82,9 @@ int main() {
 
 ### Parametrized Constructors
 
-By default, the non-parameterized (default) constructor of the Base class is called. If we want to call a **parameterized constructor** of the Base class (or if the Parent class has only a parameterized constructor), the Child class must explicitly call it from the Derived class's initializer list.
+By default, the non-parameterized (default) constructor of the Base class is called. If we want to call a **parameterized constructor** of the Base class, we must explicitly call it from the Derived class's initializer list.
+
+If the Parent class has only a parameterized constructor, the Child class must explicitly call it using the initializer list syntax.
 
 **Syntax:**
 
@@ -194,7 +196,7 @@ classDiagram
 1. **Single Inheritance:** A derived from B.
 2. **Hierarchical Inheritance:** Multiple classes derived from one base.
 3. **Multilevel Inheritance:** A derives B, B derives C. A class is derived from a class which is also derived from another class (e.g., Grandchild -> Child -> Parent).
-4. **Multiple Inheritance:** A class is derived from / inherits from more than one base class (e.g., C derives from A and B). *Note: Not possible in Java.*
+4. **Multiple Inheritance:** A class inherits from more than one class (e.g., C derives from A and B). *Note: Not possible in Java.*
 5. **Hybrid Inheritance:** A combination of the above (e.g., mixing Hierarchical and Multiple).
 
 ## Multipath Inheritance & Virtual Base Classes
@@ -294,7 +296,7 @@ We can have a **Base Class Pointer** pointing to a **Derived Class Object**.
 
 #### Visual Representation
 
-The following diagram illustrates the accessibility of functions:
+The following diagram illustrates the accessibility of functions based on your notes:
 
 ```mermaid
 classDiagram

@@ -28,7 +28,7 @@
 - For
 - For each (range-based for)
 
-There are mainly two categories of loops:
+There are mainly two types of loops:
 
 ### Entry Controlled Loops
 
@@ -91,10 +91,10 @@ graph TD
 - For Loop Flow Chart:
 <img src="images/for_loop_flowchart.jpg" alt="For Loop Flow Chart" width="400">
 
-- **Counter-Controlled:** the `for` loop is considered a counter-controlled loop.
-    - Usually, a `for` loop is written with a counter `i`.
-    - Example: `for(int i = 0; i < n; i++)` where `i` is the counter.
-- **Infinite Loop:** a `for` loop can be written with empty parameters to create an infinite loop: `for(;;)`
+- For loop is a counter-controlled loop.
+    - Usually for loop is written with counter. `for(int i = 0; i < n; i++)` here i is a counter
+- for loop can be written like this for(;;)
+- **Infinite Loop:** A for loop can be written with empty parameters to create an infinite loop: `for(;;)`
 
 **Examples:**
 
@@ -156,7 +156,7 @@ while (i < 5) {
 ## do-while loop
 
 - The do-while loop is similar to the while loop, but in the do-while loop the condition is tested at the end of the loop body.
-- It always executes the code block at least once (before checking if the condition is true), even if the condition is initially false. Then it repeats the loop as long as the condition is true.
+- It always executes the code block at least once, even if the condition is initially false.
 
     ```cpp
     initialization expression;

@@ -5,13 +5,13 @@ What C++ is, how it differs from C, the structure of a first program, comments, 
 ## Introduction: What is C++
 
 - C++ is a popular programming language.
-- C++ is an extension to the C language.
+- C++ is extension to C language.
 - The language has major updates like: C++11, C++14, C++17, C++20.
 - C++ is an object oriented language.
 
 ### Main Difference between C and C++
 
-- C++ is an extension of C, both languages have similar syntax.
+- C++ is an extension of C, both language have similar syntax.
 - The main difference is C++ supports OOPS i.e. classes & objects, while C doesn't.
 
 ## Compiler and IDE Setup
@@ -37,7 +37,7 @@ int main() {
 - **Line 2 : `using namespace std;`** means that we can use names for objects and variables from the standard library.
 - **Line 4 : `int main() {`** This is a function. Any code inside its curly brackets `{}` will be executed.
 - **Line 6 : `return 0;`** A return value of 0 usually indicates that the program terminated successfully. A non-zero value typically signifies an error or an abnormal termination.
-    - Not mandatory, just a good practice.
+    - Not mandatory just a good practice.
     - Every C++ statement ends with a semicolon `;`
 
 **Note:** Both `\n` and `endl` are used to create new lines. However, `\n` is generally preferred as it is slightly more performant.
@@ -57,7 +57,7 @@ int main() {
 
 ## Basic Program Structure (with User Input)
 
-A very basic C++ program to take user input and display it.
+A simple C++ program to take user input and display it.
 
 ```cpp
 #include <iostream>
@@ -80,8 +80,8 @@ int main()
 
 ## User Input
 
-- We can use `cin` to get user input from the keyboard.
-- `cin` is a predefined variable (object) that reads data. `cin` is pronounced "see-in". Used for input, and uses the extraction operator `(>>)`.
+- We can use `cin` to get user input.
+- `cin` is a predefined variable that reads data. `cin` is pronounced "see-in". Used for input, and uses the extraction operator `(>>)`
 - `cout` is pronounced "see-out". Used for output, and uses the insertion operator `(<<)`.
 - For example :
 
@@ -103,8 +103,8 @@ cout << "Your number is: " << x; // Display the input value
 - `// This is a comment`
 
 ### Multi-line Comments
-- Multi-line comments start with `/*` and end with `*/`.
-- Any text between `/*` and `*/` will be ignored by the compiler.
+- Multi-line comments start with /* and ends with */.
+- Any text between /* and */ will be ignored by the compiler:
 - For example :
 
 ```cpp
@@ -150,5 +150,5 @@ cout << "Hello World!";
 
 - Deep Dive in C++ – my section notes: [Section 1: Introduction](../000-Archived/Deep-Dive-in-CPP/01-Introduction/Section01-Introduction.pdf) · [Section 4: Compiler and IDE Setup](../000-Archived/Deep-Dive-in-CPP/04-Compiler-and-IDE-Setup/Section04-Compiler-and-IDE-Setup.pdf) · [Section 5: C++ Basics](../000-Archived/Deep-Dive-in-CPP/05-CPP-Basics/Section05-CPP-Basics.pdf)
 - [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
-- Online IDE: [https://www.onlinegdb.com](https://www.onlinegdb.com)
+- Can use online IDE : https://www.onlinegdb.com
 - Indentation styles: [https://en.wikipedia.org/wiki/Indentation_style](https://en.wikipedia.org/wiki/Indentation_style)

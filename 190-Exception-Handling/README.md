@@ -1,6 +1,6 @@
 # Exception Handling
 
-**Exception handling** is a mechanism to handle runtime errors gracefully instead of letting the program crash.
+**Exception handling** is a mechanism to handle runtime errors.
 
 ## 3 Types of Errors
 

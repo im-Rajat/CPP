@@ -36,7 +36,7 @@ int e[] = {1, 2, 3, 4}; // Compiler sets size = 4 automatically
 ### Omit Array Size
 
 - We don't have to specify the size of the array.
-- The compiler is smart enough to determine the size of the array based on the number of inserted values (it will automatically be sized to the number of elements you insert):
+- The compiler is smart enough to determine the size of the array based on the number of inserted values:
 - `string cars[] = {"Volvo", "BMW", "Ford"};`   // Size is 3 automatically
 
 ### Omit Elements on Declaration
@@ -103,7 +103,7 @@ See [Using Reference in Array](#using-reference-in-array) below for a full examp
 
 **Note on `auto`:**
 
-- We can use `auto` instead of `int` if we don't know / don't want to specify the data type manually.
+- We can use `auto` instead of `int` if we don't want to specify the type manually.
 - Example: `for (auto x : A)`
 - Note: the range-based loop (with `auto` or `int`) works on collections of values (vectors, lists, arrays, etc.) but not on a raw pointer, e.g. an array passed to a function, which decays to a pointer and loses its size.
 
@@ -174,7 +174,8 @@ Visually, we think of a 2D array as a grid (Rows x Columns).
 | **2** | ... | ... | ... | ... |
 
 **Reality (Memory):**
-In reality it is a **Single Dimension Array** in memory (Row-Major Order). All rows are stored sequentially.
+In reality it's a single dimension array.
+In memory, it is a **Single Dimension Array** (Row-Major Order). All rows are stored sequentially.
 `[Row 0] [Row 1] [Row 2]`
 
 - 2D array representation in memory:
@@ -189,7 +190,7 @@ int A[2][3] = {
     {6, 9, 15}
 };
 
-// Flat list (Works same as nested braces)
+// Flat list (Works same as above)
 int B[2][3] = {2, 4, 6, 3, 5, 7};   // works same as B[2][3] = {{2,4,6},{3,5,7}};
 ```
 
@@ -212,7 +213,7 @@ string array3D[2][2][2] = {
     }
 };
 
-// array_2d.cpp : We can define 2D array like this also (first size omitted) :
+// array_2d.cpp : We can define 2D array like this also :
 int a[][3] = { {1, 2, 3}, {2, 3, 5}, {5, 6, 7}};
 
 for (auto &i : a) {
@@ -340,7 +341,7 @@ for (auto &row : A) {      // Access each row by reference
 - `for(int &i : array)`: This is a range-based for loop in C++.
 - The loop variable `i` is declared as a reference to an integer (`int &i`), meaning that `i` will refer directly to the actual elements in the container `array`, rather than creating a copy of them.
 - `++i;`: This line increments the value referred to by `i`. Since `i` is a reference to the elements in the container `array`, this operation modifies the original values in the array.
-- We can use `auto` instead of `int` if we don't know data type. The range-based loop itself (with `auto` or `int`) will not work on a pointer, e.g. an array passed to a function decays to a pointer. Works only on collection of values, like array, vector, list, etc.
+- We can use `auto` instead of `int` if we don't know data type. The range-based loop itself (with `auto` or `int`) will not work on a pointer, e.g. an array passed to a function decays to a pointer. Work only on collection of values, like array, vector, list, etc.
 
 ## Standard Template Library (STL) Arrays
 

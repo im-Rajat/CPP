@@ -4,16 +4,16 @@ A constructor is called automatically when an object is created; a destructor is
 
 ## Why do we need a Constructor?
 
-- It's philosophically wrong when we create a rectangle object and its length and breadth are garbage/undefined (and we set them later).
-- While creating or buying any rectangle object, we also tell what should be its length and breadth.
-- So we want the length and breadth to be set at the time of construction of that object. So we should have a function which should be automatically called when this object is constructed, so that it takes these parameters and assigns these values.
+- It's philosophically wrong when we create rectangle object, its length and breadth were garbage/not define (we set later).
+- While creating or buying any rectangle object we also tell what should be its length and breadth
+- So we want the length and breadth to be set at the time of construction of that object. So we should have a function which should be automatically called when this object is constructed so that it take these parameters and assign these values.
 - A constructor is a function which will be automatically called when the object is constructed.
 
 ## What is a Constructor?
 
-- A constructor is a special method/function that is automatically called when an object of a class is created.
-- A constructor is a function which will have the **same name as the class name** (exactly the same).
-- The constructor will not have any return type.
+- A constructor is a special method that is automatically called when an object of a class is created.
+- A constructor is a function which will have the same name as class name.
+- The constructor will not have any return type but it will have same name as class name exactly same.
 
 **Example: Constructor with parameters**
 
@@ -258,7 +258,7 @@ delete p;
 - In C++, functions are called depending on the pointer type, not the object type (static binding).
 - If the Base destructor is not `virtual`, deleting a Derived object through a `Base*` is **undefined behavior**.
 - The C++ compiler thinks the object is of the Base class because we are using a Base pointer.
-- The usual symptom is that, when we call `delete p`, only the **Base Destructor** is executed. This causes a memory leak if the Derived class allocated resources.
+- The usual symptom is that, when we call `delete p`, only the Base Destructor is executed. This causes a memory leak if the Derived class allocated resources.
 
 **Solution:**
 We want it to work normally: first the destructor of Derived, then Base. To achieve this, we have to write `virtual` before the base class destructor.

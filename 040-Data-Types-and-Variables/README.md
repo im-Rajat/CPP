@@ -76,7 +76,7 @@ graph TD
 | **wchar_t** | Wide Character | 2 or 4 | – | Character type larger than the normal 8-bit `char` |
 
 #### int
-- Range from -2147483648 to 2147483647 & size is 4 bytes (on most modern systems).
+- Range from -2147483648 to 2147483647 & size is 4 bytes.
 - `int number = 42;`
 
 #### char
@@ -96,7 +96,7 @@ graph TD
 - `double salary = 250000.75;`
 
 #### void (valueless)
-- Represents a valueless entity & used for those functions which do not return a value.
+- Represents a valueless entity & used for those function which does not return a value.
 - `void` means "nothing".
 - We cannot declare a variable of type `void` (e.g., `void x;` is invalid).
 - However, we **can** declare a pointer of type `void`:
@@ -219,7 +219,7 @@ int main() {
 ```
 
 #### Typedef
-A keyword used to create a new name (alias) for an existing data type. It allows you to define a new name for an existing type, making your code more readable and providing a level of abstraction.
+A keyword used to create an alias for a data type. It allows you to define a new name for an existing type, making your code more readable and providing a level of abstraction
 
 **Syntax:** `typedef <existing_type> <new_name>;`
 
@@ -254,11 +254,11 @@ Modifiers alter the meaning of the base data type to fit various situations.
 
 - **short :** Reduces the range of int (short int).
     - `short smallNumber = 10;`
-- **long :** Increases the size/range of int (long int, long double).
+- **long :** Increases the range of int (long int, long double).
     - `long bigNumber = 1000000;`
     - `long int`: 4 or 8 bytes (platform-dependent: 4 on Windows, 8 on 64-bit Linux/macOS)
     - `long double`: 8, 12 or 16 bytes depending on compiler/platform (extended precision; MSVC uses 8, same as `double`)
-- **unsigned :** Represents (holds) only non-negative / positive values (unsigned int).
+- **unsigned :** Represents only non-negative values (unsigned int).
     - `unsigned int positiveNumber = 100;`
     - `unsigned int`: Range $0$ to $65,535$ (if 2 bytes)
     - `unsigned char`: Range $0$ to $255$
@@ -323,7 +323,7 @@ int d = {10};   // 4. Copy List Initialization
 
 ## Identifiers
 
-- All C++ variables must be identified with unique names.
+- All variables must be identified with unique names.
 - These unique names are called **identifiers**.
 - Names are case sensitive (`myVar` and `myvar` are different variables).
 
@@ -345,7 +345,7 @@ int _x;
 
 ## Constants (`const`)
 
-- When we do not want to change existing variable values (to prevent a variable's value from being changed), we use the `const` keyword.
+- When we do not want to change existing variable values, we use the const keyword.
 - This will declare the variable as "constant", which means unchangeable and read-only.
 
 ```cpp
@@ -445,7 +445,7 @@ Pointer to a constant (`const int *ptr`), constant pointer (`int *const ptr`) an
 
 ### Scientific Numbers (Scientific Notation)
 
-A floating-point number can also be a scientific number with an "e" (or "E") to indicate the power of 10.
+A floating point number can also be a scientific number with an "e" to indicate the power of 10:
 
 ```cpp
 float f1 = 35e3;     // 35 * 10^3 = 35000
@@ -462,7 +462,7 @@ float a2 = 123e-2;   // 123 * 10^-2 = 1.23
 ### Implicit Type Conversion (Type Promotion / Coercion)
 
 - It is performed automatically by the compiler.
-- Implicit conversion of one data type to another by the compiler is called **Coercion** (type coercion).
+- Also called type coercion.
 - Generally involves promoting smaller types to larger types to prevent data loss.
 
 ```cpp
@@ -472,7 +472,7 @@ std::cout << b;  // Output: 10 (b holds 10.0; cout prints it as 10)
 ```
 
 - *Example:* `char a = 65.5;`
-    - The floating-point value `65.5` is implicitly converted to integer `65`, then stored as char 'A'.
+    - The float `65.5` is implicitly converted to integer `65`, then stored as char 'A'.
 - All the data types of the variables are upgraded to the data type of the variable with largest data type.
 - `bool -> char -> short int -> int -> unsigned int -> long -> unsigned long -> long long -> float -> double -> long double`
 

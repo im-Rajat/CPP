@@ -7,7 +7,7 @@
 
 ## Operator Groups
 
-C++ divides the operators into the following 5 groups:
+C++ divides the operators into the 5 groups :
 
 - Arithmetic operators
 - Assignment operators
@@ -32,8 +32,8 @@ C++ divides the operators into the following 5 groups:
 
 ## Increment & Decrement Operators
 
-- The increment operator (`++`) adds 1 to the current value of the variable.
-- The decrement operator (`--`) subtracts 1 from the current value of the variable.
+- The increment operator adds 1 to the current value of the variable.
+- The decrement operator subtract 1 to the current value of the variable.
 - It can be used in both postfix and prefix forms.
 
 ### 1. Pre-Increment / Pre-Decrement (Prefix: `++variable`)
@@ -91,7 +91,7 @@ Shorthand for modifying a variable.
 
 ## Comparison (Relational) Operators
 
-- Used to compare variables (two values).
+- Used to compare variables.
 - The return value of a comparison is either 1 or 0, which means true (1) or false (0).
 - These values are known as Boolean values.
 - `==, !=, >, <, >=, <=`
@@ -112,21 +112,22 @@ Shorthand for modifying a variable.
 
 ## Logical Operators
 
-- Used to perform logical operations on boolean values, and to combine conditional statements.
+- Used to perform logical operations on boolean values.
+- Used to combine conditional statements.
 - The result of a logical operation is a boolean value, which can be either true or false.
 
 | Operator Name | Symbol | Description | Example |
 | :--- | :---: | :--- | :--- |
-| **AND** | `&&` | Returns true if **both** statements are true. | `x < 5 &&  x < 10` |
-| **OR** | `||` | Returns true if **one** of the statements is true. | `x < 5 || x < 4` |
-| **NOT** | `!` | Reverses the result; returns false if the result is true. | `!(x < 5 && x < 10)` |
+| **AND** | `&&` | Returns true if both statements are true. | `x < 5 &&  x < 10` |
+| **OR** | `||` | Returns true if one of the statements is true. | `x < 5 || x < 4` |
+| **NOT** | `!` | Reverse the result, returns false if the result is true. | `!(x < 5 && x < 10)` |
 
 - These logical operators can be combined to create more complex logical expressions.
 - Short circuit evaluation of `&&` and `||` is covered in [Conditional Statements](../060-Conditional-Statements/README.md).
 
 ## Bitwise Operators
 
-- Used to perform operations at the bit level (0 and 1).
+- Used to perform operations at the bit level.
 - These operators work on the individual bits of binary numbers.
 
 **Truth Table:**
@@ -159,7 +160,7 @@ Shorthand for modifying a variable.
 - **Syntax : `x ^ y`. The result is 1 if the bits are different.**
 
 ### NOT (~)
-- Performs a bitwise NOT (one's complement) operation on each bit of a.
+- Performs a bitwise NOT operation on each bit of a.
 - **Syntax : `~a`. It flips each bit, changing 1s to 0s and vice versa.**
 
 ### Left Shift (<<)
@@ -215,7 +216,7 @@ cout << (num >> 1) << endl;  // Output: -4 (Binary: ...1111111111111100, sign bi
 
 ## Operator Precedence
 
-- Operator precedence determines the order in which operators are evaluated (which operator is performed first) in an expression.
+- Operator precedence determines the order in which operators are evaluated in an expression.
 - When an expression contains multiple operators, the one with higher precedence is evaluated first.
 - If two operators have the same precedence, their associativity (left-to-right or right-to-left) determines the order of evaluation.
 

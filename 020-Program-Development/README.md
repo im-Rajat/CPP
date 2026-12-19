@@ -4,7 +4,7 @@ Programming paradigms, flow charts, the steps from writing code to running it, a
 
 ## Programming Paradigm
 
-- There are many types of Programming Paradigm, like Imperative, procedural, functional, declarative, object oriented, etc.
+- There are many type of Programming Paradigm, like Imperative, procedural, functional, declarative, object oriented, etc.
 
 <img src="images/programming_paradigm.png" alt="Programming Paradigm" width="700">
 
@@ -19,7 +19,7 @@ Programming paradigms, flow charts, the steps from writing code to running it, a
 ## Flow Chart
 
 - A flowchart is a type of diagram that represents a workflow or process.
-- A flowchart can also be defined as a diagrammatic representation of an algorithm (a graphical representation of logic).
+- A flowchart can also be defined as a diagrammatic representation of an algorithm.
 - It's a step-by-step approach to solving a task.
 
 ### Standard Symbols
@@ -84,7 +84,7 @@ When a program runs, the **Main Memory (RAM)** is logically divided into section
 - Memory allocated on the stack is automatically reclaimed when a function exits.
 
 ### Heap
-- Used for **dynamic memory allocation**.
+- Used for dynamic memory allocation
 - Memory allocated on the heap persists until explicitly deallocated by the programmer.
 
 ### Code Section (Text Section)

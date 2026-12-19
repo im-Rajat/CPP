@@ -2,10 +2,10 @@
 
 There are two main ways to handle strings in C++:
 
-1. **Using `char` Array** (available in both C and C++)
-2. **`class string`** (`std::string`, only available in C++)
+1. We have char array which is available in C & C++.
+2. We have class String which is only available in C++.
 
-Let's first understand char array.
+Let's first understand char array:
 
 ## Char Array
 
@@ -43,25 +43,26 @@ Let's first understand char array.
 ### Key Concepts
 
 - **Quotes:**
-    - Use Single Quotes `''` for `char`
-    - Use Double Quotes `""` for string
+    - Use Single Quotes for char `''`
+    - use Double Quotes for string `""`
 - **Storage:** String literals are stored in read-only data (not the code section), so they must not be modified.
     - A literal is a notation for representing a fixed value in source code.
     - Literals can be used to represent constants of various types, such as integers, floating-point numbers, characters, and more.
     - If you want a string in the **Heap**: allocate it with `new` and keep its address in a character pointer (`char *s = new char[100];`). A `char*` by itself does not put anything on the heap.
-    - If you want a string in the **Stack**: go for a character array (`char[]`).
+    - If you want in stack, then go for character array.
+- Null character = `'\0'` (or 0 numeric)
 - **Termination:** Strings must end with a Null character `'\0'` (numeric value 0).
 
 ### Reading Input
 
-- Just `cin` only takes characters up to the first white space (reads only the first word, stops at space).
+- just `cin` only takes characters to the first white space.
 - To read sentences (handling spaces):
-    - `cin.get(name, 20);` reads input up to `'\n'` and keeps `'\n'` in the stream.
-        - `get` leaves the 'Enter' key (newline) in the buffer. The next string input will read that empty line.
+    - `cin.get()` reads input up to `'\n'` and keeps `'\n'` in the stream
+        - *Note:* `get` leaves the 'Enter' key (newline) in the buffer. The next string input will read that empty line.
         - **Fix:** Use `cin.ignore();` after using `cin.get()`.
-    - `cin.getline(name, 20);` reads a whole line, up to, but not including the Enter key, and stops (`'\n'` is removed from the stream).
+    - `cin.getline()` reads a whole line, up to, but not including the Enter key.
         - **Recommendation:** Use this for multiple lines as it handles the newline character automatically.
-    - In short: `cin.get()` is the same as `cin.getline()`, except it keeps the newline character.
+    - `cin.get()` is the same, except it keeps the newline character.
 - Example:
     ```cpp
     // char_array.cpp
@@ -140,7 +141,7 @@ Let's first understand char array.
     int length = strlen(str);
     cout << "Length of string: " << length << endl;     // 5
     ```
-- `strcat(destination, source)` // for concatenate strings, source string will be added in destination string, destination will become destination + source.
+- `strcat(destination, source)` // for concatenate strings, source string will added in destination string, destination will become destination + source.
     ```cpp
     // strcat: Concatenate strings
 
@@ -149,7 +150,7 @@ Let's first understand char array.
     strcat(destination, source);
     cout << "Concatenated string: " << destination << endl;     // Hello World
     ```
-- `strncat(destination, source, number of letters of second string to concatenate with first)`   // Concatenate with limited characters
+- `strncat(destination, source, number of letter of second string to concatenate with first)`   // Concatenate with limited characters
     ```cpp
     // strncat: Concatenate with limited characters
 
@@ -166,7 +167,7 @@ Let's first understand char array.
     strcpy(destination2, source3);
     cout << "Copied string: " << destination2 << endl;      // Copy
     ```
-- `strncpy(destination, source, length)` // Copy string with limited characters
+- `strncpy(destination,source, length)` // Copy string with limited characters
     ```cpp
     // strncpy: Copy string with limited characters
     char source4[] = "Partial Copy";
@@ -186,7 +187,7 @@ Let's first understand char array.
         cout << "Substring not found." << endl;
     }
     ```
-- `strchr(main, char)`; // find (first) occurrence of a character in string
+- `strchr(main, char)`; // find occurrence of a character in string
     ```cpp
     // strchr: Find character occurrence
 
@@ -198,7 +199,7 @@ Let's first understand char array.
         cout << "Character not found." << endl;
     }
     ```
-- `strcmp(str1, str2)` ;    // compare 2 strings, return -ve, 0 (when strings are same), +ve
+- `strcmp(str1, str2)` ;    // compare 2 string, return -ve, 0 (when strings are same), +ve
     ```cpp
     // strcmp: Compare strings
 
@@ -234,11 +235,11 @@ Let's first understand char array.
         token = strtok(NULL, "=;");             // Token: value1 .....
     }
     ```
-- Working code with all above examples is in [char_functions.cpp](char_functions.cpp).
+- Working code with all above example is in [char_functions.cpp](char_functions.cpp)
 
 ## Class String (`std::string`)
 
-- Requires: `#include <string>` (you must include the `<string>` library to work with strings).
+- Requires: `#include <string>`
 - How to define a string:
     - `string str`
 - Declaration and Initialization of String:
@@ -253,8 +254,8 @@ Let's first understand char array.
 
 ### Input
 
-- `cin >> str`  // takes only one word
-- `getline(cin, str)`   // can take a full sentence
+- `cin >> str`  // take only one word
+- `getline(cin, str)`   // can take sentence
 
 ```cpp
 string str;
@@ -288,9 +289,9 @@ cout << "Your name is: " << fullName;
 
 #### Input Functions
 
-- `getline(cin, str)`: store a stream of characters as entered by the user
-- `push_back('c')`: input (insert) a character at the end of the string
-- `pop_back()`: delete the last character from the string.
+- `getline(cin, str)` : store a stream of characters as entered by the user
+- `push_back('c')` : input a character at the end of the string
+- `pop_back()` : delete the last character from the string.
     ```cpp
     string str1;
     cout << "Enter str1: ";
@@ -306,15 +307,15 @@ cout << "Your name is: " << fullName;
 
 #### Capacity & Size (String Length)
 
-- `str.size()`: Returns the size (length) of the string
-- `str.length()`: Alias of size, returns the size of the string (`txt.length()` is the same as `txt.size()`)
-- `str.capacity()`: Returns the capacity (current allocated storage) allocated to a string by the compiler
-- `str.reserve(100)`: Changes the capacity of the string
-- `str.resize(30)`: Resizes the string (pads or truncates)
-- `shrink_to_fit()`: reduces the capacity of the string object to fit its actual length
-- `s.max_size()`: Maximum size a string can reach
-- `s.clear()`: Clears the contents
-- `s.empty()`: Returns boolean (true if empty)
+- `str.size()` : Returns the size of the string
+- `str.length()` : Alias of size, returns the size of the string
+- `str.capacity()` : Returns the capacity allocated to a string by the compiler
+- `str.reserve(100)` : Changes the capacity of the string
+- `s.resize(30)`: Resizes the string (pads or truncates).
+- `shrink_to_fit()` : reduces the capacity of the string object to fit its actual length
+- `s.max_size()`: Maximum size string can reach.
+- `s.clear()`: Clears the contents.
+- `s.empty()`: Returns boolean (true if empty).
 
     ```cpp
     cout << "str1.size() = " << str1.size() << endl;
@@ -345,19 +346,19 @@ str.resize(len);
 - `s.append("Bye")`: Adds to end.
 - `s.insert(3, "kk")`: Inserts "kk" at index 3.
 - `s.insert(3, "Apple", 2)`: Inserts first 2 chars of "Apple" at index 3.
-- `s.replace(3, 5, "aa")`: 3 is starting index, 5 is length from starting index; replaces the next 5 chars with "aa".
+- `s.replace(3,5,"aa" )`    // 3 is starting index, 5 is length from starting index to replace with aa
 - `s.erase()`: Same as `clear()`.
 - `s.push_back()` / `s.pop_back()`: see [Input Functions](#input-functions) above.
-- `s1.swap(s2)`: Swaps the contents of two strings.
+- `s1.swap(s2)` // swap 2 strings
 
 #### Search & Copy
 
 - `s.copy(char* des, size_t count, size_t pos = 0)`: Copy `count` characters (starting at `pos`) to a char array `des[]`. The count is required, and no `'\0'` is added.
-- `s.find(str)` or `s.find(char)`: To find occurrence of string or char; returns index of first occurrence.
-- `s.rfind(str)`: To find occurrence of string or char from the **right** (end / right hand side) and return index.
-    - *Note:* If not found, returns `string::npos` (which is effectively -1 / largest unsigned int). So if the returned index is greater than the length of the string, it means it didn't find the string or char.
-- `s.find_first_of('a', 3)`: Find 'a', starting the search from index 3 onwards.
-- `s.find_last_of("le")`: Search from right hand side; returns index of *any* of the characters found first.
+- `s.find(str) or char` // to find occurrence of string or char and return index
+- `s.rfind(str)`        // to find occurrence of string or char from end/right hand side and return index. If return index is greater than length of string it means it didn't find the string or char
+    - *Note:* If not found, returns `string::npos` (which is effectively -1/largest unsigned int).
+- `s.find_first_of('a', 3)` // a character to find and start finding from index 3 onwards
+- `s.find_last_of("le")`    // search from right hand side, will return index of any of character found first
 - `s.substr(start, number)`: Extract a portion of the string.
 - `s.compare(str)`: Dictionary comparison (returns -ve, 0, +ve).
 
@@ -418,7 +419,7 @@ str.resize(len);
     str13.erase(7, 5);  // Erase 5 characters starting from position 7
     ```
 - **Compare:**
-    - Similar to `strcmp`, compares strings in dictionary order and returns result as -ve, 0, +ve.
+    - similar to strcmp, compare string in dictionary order and return result as -ve, 0, +ve.
     ```cpp
     std::string str14 = "apple";
     std::string str15 = "orange";
@@ -430,14 +431,14 @@ str.resize(len);
 - `str.at(5)`   // similar to `str[5]`
 - `str.front()` // return first character of string
 - `str.back()`  // return last character of string
-- `[]`: Overloaded array operator (access via index)
+- `[]`: Overloaded array operator (access via index).
 - `+`: Concatenation
 
 ## String Class Iterators
 
 Iterators act like pointers to characters within the string (can read and modify).
 
-- `string::iterator`: iterator object works like a pointer to a character in a string
+- `string::iterator`  // iterator object will work like a pointer to a character in a string (can read and modify)
 - `begin()`: Points to first char.
 - `end()`: Points to position *after* last char.
 - `string::reverse_iterator`
@@ -486,7 +487,7 @@ for (it2 = str2.rbegin(); it2 != str2.rend(); it2++) {
 cout << endl;  // Output: yadot
 ```
 
-**3. Standard Loop (Equivalent logic, using array indexing)**
+**3. Standard Loop (Equivalent logic)**
 
 ```cpp
 // Part 3: Convert each character to uppercase using array indexing

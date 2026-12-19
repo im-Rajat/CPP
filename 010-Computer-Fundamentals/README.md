@@ -6,7 +6,7 @@ How a computer works, number systems and their conversions, types of programming
 
 ## How Computer Works
 
-Computers work on the **Binary Number System**. This is because they are based on electronics, and electronic signals have two states (low or high):
+Computer works on binary number system. Because it's based on electronic, and in electronic, signals are low or high which means 0 or 1.
 
 * **0** (Low / Off)
 * **1** (High / On)
@@ -47,16 +47,16 @@ flowchart TD
 
 ### Basic Concepts
 
-* **Computer:** A programmable computation device.
-* **Program:** Contains Data and a set of Instructions.
-* **Programming Language:** **The intermediate language between human language and machine language is called programming language.**
+* Computer is a programmable computation device.
+* A Program contains Data and set of Instructions.
+* **Intermediate language between human language and machine language is called programming language.**
 
 ## Number Systems
 
-* **Binary:** Base 2 $\rightarrow \{0, 1\}$
-* **Octal:** Base 8 $\rightarrow \{0, 1, 2, 3, 4, 5, 6, 7\}$
-* **Decimal:** Base 10 $\rightarrow \{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\}$
-* **Hexadecimal:** Base 16 $\rightarrow \{0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F\}$
+* Binary = {0, 1}
+* Octal = {0, 1, 2, 3, 4, 5, 6, 7}
+* Decimal = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9}
+* HexaDecimal = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F}
 
 ### Conversion / Comparison Table
 
@@ -283,46 +283,45 @@ flowchart LR
 
 ### 1. Low-level Language
 
-* **Machine Language (Binary):** Binary code directly understood by hardware.
+* **Machine Language:** Binary code directly understood by hardware.
 * **Assembly:** Uses mnemonic codes (Low-Level).
 
 ### 2. High-level Languages
 
-Examples: C, C++, Java, Python, C\#, etc.
+C, C++, Java, Python, C#, etc
 
-* **Compiler-based languages:** e.g., C++
-* **Interpreter-based languages:** e.g., JavaScript
+* Compiler based languages : C++
+* Interpreter based languages : Javascript
 * **Hybrid languages:** e.g., Java, C\#
 
 ### 3. Hybrid Languages
 
-**Examples:** Java, .NET languages (C\#)
+Java, dot net languages - C#
 
-* They use **both** a compiler and an interpreter.
-* It is a **2-step stage**.
-* **Step 1 (Compiler):** Just checks for errors. Does *not* generate machine code; it generates **Byte Code**.
-* **Step 2 (Interpreter):** The JVM (Java Virtual Machine) acts as the interpreter. It generates machine code from the byte code and also executes it.
+* They have both compiler and interpreter.
+* It's 2 step stages.
+* Compiler just check for error, not generate machine code, it's just byte code. JVM (interpreter) will generate machine code and also execute.
 
-> **Note:** The interpreter is for the byte code, not the source code.
+> Interpreter for byte code not for source code.
 
 ## Compiler vs Interpreter
 
 ### Compiler
 
-* Converts source code to machine code (only if there are no errors).
+* Compiler converts source code to machine code (only if no error).
 * Generates an **executable file** (`.exe`).
-* To run the program, we **don't** require the compiler again.
-* Compiled programs are **faster** and run independently.
+* For running program we don’t require compiler.
+* Compiler programs are faster, run independently.
 
 ### Interpreter
 
-* *Example:* Chrome works as an interpreter for JavaScript.
-* Chrome translates one line and executes it immediately.
-* **Line-by-line** translation as well as execution.
-* **Will not** create an `.exe` file.
-* Interpreter languages are generally easier compared to compiler-based languages.
+* Chrome works as an interpreter for JavaScript.
+* Chrome translate one line and execute it also.
+* Line by line translation as well execution.
+* Will not create exe file.
+* Interpreter languages are easier compared to compiler based languages.
 
-> **Analogy:** Preparing a Chinese dish by reading a Chinese recipe book line-by-line as you cook.
+> Example : Preparing a Chinese dish from reading a Chinese recipe book.
 
 ## Operating System (OS)
 
@@ -361,7 +360,7 @@ flowchart TD
 
 **Q: Which assertion is mainly associated with the feature of Spooling?**
 
-* Maintenance of a queue of jobs to be printed (spooling uses a **queue**, see [STL – Queue](../230-STL/README.md)).
+* Maintenance of a queue of jobs to be printed.
 
 **Q: Where is the root directory of a disk placed?**
 

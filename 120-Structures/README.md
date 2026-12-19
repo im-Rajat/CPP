@@ -5,9 +5,9 @@
 - Structures (also called structs) are a way to group several related variables into one place.
 - Each variable in the structure is known as a member of the structure.
 - Unlike an array, a structure can contain many different data types (`int`, `string`, `bool`, etc.).
-- In C language we can only have data members in structures; we cannot have functions inside a structure.
-- In C++, a structure can have data members as well as functions inside the structure.
-- In C++, a structure is very similar to a class (which we will study later, see [Classes and Objects](../130-OOPS-Classes-and-Objects/README.md)).
+- In C language we can only have data members in structures, we cannot have functions inside a structure.
+- In C++, structure can have data members as well functions inside the structure.
+- In C++, structure is much similar to a class (which will we study later, see [Classes and Objects](../130-OOPS-Classes-and-Objects/README.md)).
 
 ## Creating a Structure and Accessing Members
 
@@ -50,7 +50,7 @@
 
 ## Anonymous Structures
 
-- We can create an **anonymous structure** (a structure without a name). This makes it hard to reuse the struct definition elsewhere in the code because it doesn't have a name.
+- Create a **anonymous structure**. In this way it makes hard to reuse the struct definition elsewhere in the code because it doesn't have a name.
 
     ```cpp
     struct {
@@ -67,8 +67,8 @@
 
 ## Structure vs Class
 
-- In a structure, by default all data members and functions are `public`; they are accessible from outside.
-- In a class, by default all data members and functions are `private`. To make anything public, we have to write `public`.
+- In structure, by default all data members and functions are public, they are accessible from outside
+- In class, by default all data members and functions are private. To make anything public, we have to write public.
 
 | Feature | Class | Structure (`struct`) |
 | --- | --- | --- |
