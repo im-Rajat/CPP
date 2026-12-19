@@ -2,11 +2,9 @@
 
 Instructions handled by the preprocessor before compilation: `#define` constants, aliases and macros, the stringifying operator `#`, and include guards.
 
-## Preprocessor Directives / Macros
-
 These are instructions to the compiler performed *before* the compilation process starts.
 
-### Defining Constants
+## Defining Constants
 
 `#define` vs `const`: see [Constants](../040-Data-Types-and-Variables/README.md#constants-const).
 
@@ -18,7 +16,7 @@ These are instructions to the compiler performed *before* the compilation proces
 * The compiler sees `3.14` everywhere, not `PI`.
 * In machine code: It is `cout << 3.14`, not `cout << PI`.
 
-### Defining Aliases
+## Defining Aliases
 
 ```cpp
 #define C cout
@@ -26,7 +24,7 @@ These are instructions to the compiler performed *before* the compilation proces
 C << 10; // becomes cout << 10;
 ```
 
-### Macros (Functions)
+## Macros (Functions)
 
 We can define small functions using `#define`.
 
@@ -36,7 +34,7 @@ We can define small functions using `#define`.
 
 * If we write `SQR(5)`, it is replaced by `5*5` before compilation.
 
-### Stringifying Operator (`#`)
+## Stringifying Operator (`#`)
 
 ```cpp
 #define MSG(x) #x
@@ -45,7 +43,7 @@ We can define small functions using `#define`.
 * This converts whatever `x` is into a string (adds double quotes).
 * `cout << MSG(Hello);` is equal to `cout << "Hello";`
 
-### Include Guards (`#ifndef`)
+## Include Guards (`#ifndef`)
 
 Used to prevent header files from being included multiple times.
 

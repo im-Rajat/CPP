@@ -7,7 +7,7 @@ There are two main ways to handle strings in C++:
 
 Let's first understand char array.
 
-## 1. Char Array
+## Char Array
 
 ### Declaring and Initializing
 
@@ -236,7 +236,7 @@ Let's first understand char array.
     ```
 - Working code with all above examples is in [char_functions.cpp](char_functions.cpp).
 
-## 2. Class String (`std::string`)
+## Class String (`std::string`)
 
 - Requires: `#include <string>` (you must include the `<string>` library to work with strings).
 - How to define a string:
@@ -434,7 +434,7 @@ str.resize(len);
 - `[]`: Overloaded array operator (access via index)
 - `+`: Concatenation
 
-## 3. String Class - Iterators
+## String Class Iterators
 
 Iterators act like pointers to characters within the string (can read and modify).
 

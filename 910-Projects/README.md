@@ -2,7 +2,9 @@
 
 Practice projects from the courses.
 
-## Banking System (Deep Dive in C++, Section 25)
+## Banking System
+
+Student project from the Deep Dive in C++ course (Section 25).
 
 A menu-driven console banking system that saves every account to a file, so the data survives between runs.
 

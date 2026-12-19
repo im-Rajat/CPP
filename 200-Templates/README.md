@@ -1,8 +1,6 @@
 # Templates (Template Functions and Classes)
 
-Templates are used for generic programming. Generalization is based on the data type: this allows writing a single function or class to work with different data types without rewriting code.
-
-## Templates
+## What are Templates?
 
 - **Definition:** Templates are used for generic programming.
 - **Concept:** Generalization is based on the data type. This allows writing a single function or class to work with different data types without rewriting code.
