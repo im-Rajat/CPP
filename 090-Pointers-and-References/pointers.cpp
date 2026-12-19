@@ -26,19 +26,19 @@ int main() {
     *ptrFood = "Burger";    // Change the value of the pointer
     cout << "food = " << food << endl;   // Burger
 
-    cout << "sizeof(ptr) = " << sizeof(ptr) << endl;    // 4
+    cout << "sizeof(ptr) = " << sizeof(ptr) << endl;    // 8 on 64-bit, 4 on 32-bit
     cout << "sizeof(*ptr) = " << sizeof(*ptr) << endl;    // 4 (size of int datatype)
 
     // Pointer size will remain same irrespective of datatype
     char *ptrChar;
-    cout << "sizeof(ptrChar) = " << sizeof(ptrChar) << endl;    // 4
+    cout << "sizeof(ptrChar) = " << sizeof(ptrChar) << endl;    // 8 on 64-bit, 4 on 32-bit
     cout << "sizeof(*ptrChar) = " << sizeof(*ptrChar) << endl;    // 1 (size of char datatype)
 
     return 0;
 }
 
 
-/* Output :
+/* Output (recorded with a 32-bit compiler, so pointers are 4 bytes; a 64-bit build prints 8):
 
 x = 10
 &x = 0x62ff00

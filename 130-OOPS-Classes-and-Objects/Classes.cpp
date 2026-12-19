@@ -10,7 +10,7 @@ class Rectangle {
             return length * breadth;
         }
 
-        int parameter() {
+        int perimeter() {
             return 2 * (length + breadth);
         }
 };
@@ -34,6 +34,7 @@ int main()
     ptr2->breadth = 20;
 
     cout<<ptr2->area()<<endl;
+    delete ptr2;    // free the heap object
 
 
     return 0;

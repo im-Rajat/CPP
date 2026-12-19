@@ -25,7 +25,7 @@ int main() {
     cout << "Maximum of 5 and 8 is: " << functionPointer(5, 8) << endl;   // Calling through the pointer
 
     functionPointer = min;      // Assigning address of 'min' to the pointer
-    cout << "Maximum of 5 and 8 is: " << functionPointer(5, 8) << endl;   // Calling through the pointer
+    cout << "Minimum of 5 and 8 is: " << functionPointer(5, 8) << endl;   // Calling through the pointer
 
     return 0;
 }
@@ -35,6 +35,6 @@ int main() {
 
 Hello
 Maximum of 5 and 8 is: 8
-Maximum of 5 and 8 is: 5
+Minimum of 5 and 8 is: 5
 
 */

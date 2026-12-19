@@ -450,7 +450,7 @@ struct Demo {
 
 ## Code Files
 
-- [Classes.cpp](Classes.cpp) – `Rectangle` class with public `length`/`breadth`, `area()` and a perimeter function (named `parameter()`); uses an object on the stack, a pointer to a stack object, and an object created on the heap with `new Rectangle()`.
+- [Classes.cpp](Classes.cpp) – `Rectangle` class with public `length`/`breadth`, `area()` and `perimeter()`; uses an object on the stack, a pointer to a stack object, and an object created on the heap with `new Rectangle()` (then freed with `delete`).
 - [class_object.cpp](class_object.cpp) – `Rectangle` with `float` members, `area()` defined inside and `perimeter()` defined outside the class with `::`; stack object, pointer to an object, heap objects with `new Rectangle` vs `new Rectangle()`, with the expected output.
 
 ## Sources

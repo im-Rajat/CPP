@@ -55,9 +55,9 @@ arr6 = Hello
 arr7 = Hello
 Enter name: Rajat
 name = Rajat
-Enter Something for cin.get(): how are you?
-data2 = How are you?
+Enter Something for cin.get(): How are you?
+data = How are you?
 Enter Something for cin.getline(): I am fine
-data = I am fine
+data2 = I am fine
 
 */

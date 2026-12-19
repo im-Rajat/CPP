@@ -13,7 +13,7 @@ class Rectangle {
                 length = l;
             }
             else {
-                l = 1;
+                length = 1;
             }
         }
 
@@ -22,7 +22,7 @@ class Rectangle {
                 breadth = b;
             }
             else {
-                b = 1;
+                breadth = 1;
             }
         }
 
@@ -38,7 +38,7 @@ class Rectangle {
             return length * breadth;
         }
 
-        int parameter() {
+        int perimeter() {
             return 2 * (length + breadth);
         }
 };
@@ -47,7 +47,7 @@ class Rectangle {
 int main()
 {
     Rectangle r1;
-    cout<<r1.area();
+    cout<<r1.area();    // garbage value: length and breadth were never set (this is why we need a constructor)
 
     return 0;
 }

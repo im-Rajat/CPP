@@ -1,3 +1,8 @@
+// Non-virtual vs virtual functions through a base class pointer:
+// start() is not virtual, so the Car version always runs;
+// stop() is virtual, so the derived class version runs.
+// (Pure virtual functions are in abstract_class.cpp.)
+
 #include <iostream>
 using namespace std;
 
@@ -29,7 +34,7 @@ int main()
 
     ptr = new Innova();
     ptr->start();           // output : Car started
-    ptr->stop();           // output : Innova started
+    ptr->stop();            // output : Innova stopped
 
     ptr = new Swift();
     ptr->start();           // output : Car started

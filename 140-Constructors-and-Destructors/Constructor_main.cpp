@@ -23,7 +23,7 @@ class Rectangle {
             setBreadth(b);
         }
 
-        Rectangle(Rectangle &r) {
+        Rectangle(const Rectangle &r) {    // copy constructor
             length = r.length;
             breadth = r.breadth;
         }
@@ -33,7 +33,7 @@ class Rectangle {
                 length = l;
             }
             else {
-                l = 1;
+                length = 1;
             }
         }
 
@@ -42,7 +42,7 @@ class Rectangle {
                 breadth = b;
             }
             else {
-                b = 1;
+                breadth = 1;
             }
         }
 
@@ -58,12 +58,12 @@ class Rectangle {
             return length * breadth;
         }
 
-        int parameter();
+        int perimeter();
         ~Rectangle();
 };
 
 
-int Rectangle::parameter() {
+int Rectangle::perimeter() {
     return 2 * (length + breadth);
 }
 
@@ -84,9 +84,9 @@ int main()
     Rectangle r3;
     cout<<r3.area()<<endl;
 
-    Rectangle r4(r2);
-    cout<<r2.area()<<endl;
-    cout<<r2.parameter()<<endl;
+    Rectangle r4(r2);                 // copy of r2
+    cout<<r4.area()<<endl;            // 20
+    cout<<r4.perimeter()<<endl;       // 18
 
     return 0;
 }
