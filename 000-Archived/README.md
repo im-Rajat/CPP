@@ -34,6 +34,6 @@ Old root folder → new topic note. For the Deep Dive course sections, see the [
 | `99_Miscellaneous` (exit, indentation styles) | [030 C++ Basics](../030-CPP-Basics/README.md) |
 | `99_Miscellaneous/01_Namespace` | [215 Namespaces](../215-Namespaces/README.md) |
 | `99_Miscellaneous/02_Type_Conversion` | [040 Data Types & Variables](../040-Data-Types-and-Variables/README.md), under "Type Conversion" |
-| `99_Miscellaneous/CPP_STL.cpp` | [230 STL](../230-STL/README.md) → `CPP_STL.cpp` |
+| `99_Miscellaneous/CPP_STL.cpp` | [230 STL](../230-STL/README.md) → `stl_cheat_sheet.cpp` |
 | `99_Miscellaneous` PDFs | [950 Resources](../950-Resources/README.md) |
 | `Deep-Dive-in-CPP` | Notes merged into the topics ([map](Deep-Dive-in-CPP/README.md)). PDFs and course files are in `000-Archived/Deep-Dive-in-CPP/`. |

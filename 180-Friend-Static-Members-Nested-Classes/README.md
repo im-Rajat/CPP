@@ -206,9 +206,9 @@ int main() {
 
 ## Code Files
 
-- [FriendFunctionAndClass.cpp](FriendFunctionAndClass.cpp) – class `Your` declared as a friend of `My`, so it sets the private, protected and public members of a `My` object it contains.
-- [InnerNestedClass.cpp](InnerNestedClass.cpp) – `Outer` holds an `Inner` object and calls its `Display()`; `main` also creates `Outer::Inner` directly.
-- [StaticMembers.cpp](StaticMembers.cpp) – static `count` incremented by every constructor and read via the class name, objects and the static function `getCount()`.
+- [friend_function_and_class.cpp](friend_function_and_class.cpp) – class `Your` declared as a friend of `My`, so it sets the private, protected and public members of a `My` object it contains.
+- [nested_class.cpp](nested_class.cpp) – `Outer` holds an `Inner` object and calls its `Display()`; `main` also creates `Outer::Inner` directly.
+- [static_members.cpp](static_members.cpp) – static `count` incremented by every constructor and read via the class name, objects and the static function `getCount()`.
 
 ## Sources
 

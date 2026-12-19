@@ -281,13 +281,13 @@ int main() {
 }
 ```
 
-[STL_Map.cpp](STL_Map.cpp) also shows `m.find(key)` (returns an iterator to the pair) and `m[key]` access.
+[stl_map.cpp](stl_map.cpp) also shows `m.find(key)` (returns an iterator to the pair) and `m[key]` access.
 
 ---
 
-## STL Cheat Sheet (CPP_STL.cpp)
+## STL Cheat Sheet (stl_cheat_sheet.cpp)
 
-[CPP_STL.cpp](CPP_STL.cpp) is a personal quick-reference of STL syntax, with the container contents written in comments after each call. It is **not meant to compile** (the file says so: variable names are reused on purpose to explain). It covers:
+[stl_cheat_sheet.cpp](stl_cheat_sheet.cpp) is a personal quick-reference of STL syntax, with the container contents written in comments after each call. It is **not meant to compile** (the file says so: variable names are reused on purpose to explain). It covers:
 
 * **Pairs** – `pair<int,int>`, nested `pair<int, pair<int,int>>`, arrays of pairs, `.first` / `.second`.
 * **Vector** – `push_back` vs `emplace_back`, `vector<pair<int,int>>`, size/fill constructors (`v(5, 100)`, `v(5)`), copy constructor, iterators (`begin`, `end`, `rbegin`, `rend`), `v[i]` / `at()` / `back()`, three ways to print, `erase` (single and `[start, end)` range), `insert` (single, count, range from another vector), `size`, `pop_back`, `swap`, `clear`, `empty`.
@@ -304,9 +304,9 @@ int main() {
 
 ## Code Files
 
-- [CPP_STL.cpp](CPP_STL.cpp) – the owner's big STL cheat sheet (pairs, vector, list, deque, stack, queue, priority queue, set, multiset, unordered set, map, multimap, unordered map, sort/comparators and other algorithms); explanation only, not compilable.
-- [STL.cpp](STL.cpp) – `std::list` with `push_back`, iterator loop that increments each value (`++*itr`), `pop_back` and a range-based for loop.
-- [STL_Map.cpp](STL_Map.cpp) – `std::map<int, string>` with `insert(pair...)`, iterator loop over `first`/`second`, `find()` and `operator[]`.
+- [stl_cheat_sheet.cpp](stl_cheat_sheet.cpp) – the owner's big STL cheat sheet (pairs, vector, list, deque, stack, queue, priority queue, set, multiset, unordered set, map, multimap, unordered map, sort/comparators and other algorithms); explanation only, not compilable.
+- [stl_list.cpp](stl_list.cpp) – `std::list` with `push_back`, iterator loop that increments each value (`++*itr`), `pop_back` and a range-based for loop.
+- [stl_map.cpp](stl_map.cpp) – `std::map<int, string>` with `insert(pair...)`, iterator loop over `first`/`second`, `find()` and `operator[]`.
 
 ## Conceptual Review Questions
 

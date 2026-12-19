@@ -315,10 +315,10 @@ int main() {
 
 ## Code Files
 
-- [constructor.cpp](constructor.cpp) – `Rectangle` with private data, setters/getters, `area()` and `perimeter()` but no user-defined constructor, so `length`/`breadth` stay uninitialized and `area()` prints a garbage value (why we need constructors)
-- [Constructor_main.cpp](Constructor_main.cpp) – `Rectangle` with one constructor using default arguments `Rectangle(int l = 1, int b = 1)` (replacing the commented-out non-parameterized + parameterized pair), a copy constructor (`r4` copies `r2`), setters/getters, `perimeter()` and a destructor
-- [Destructor.cpp](Destructor.cpp) – `Demo` class: a local object is destroyed when `fun()` ends; a heap object is destroyed only when `delete p` is called.
-- [VirtualDestructor.cpp](VirtualDestructor.cpp) – `Base` with a `virtual` destructor and `Derived`; shows the construction/destruction order for a local `Derived` object and for `delete` through a `Base*`.
+- [without_constructor.cpp](without_constructor.cpp) – `Rectangle` with private data, setters/getters, `area()` and `perimeter()` but no user-defined constructor, so `length`/`breadth` stay uninitialized and `area()` prints a garbage value (why we need constructors)
+- [constructors.cpp](constructors.cpp) – `Rectangle` with one constructor using default arguments `Rectangle(int l = 1, int b = 1)` (replacing the commented-out non-parameterized + parameterized pair), a copy constructor (`r4` copies `r2`), setters/getters, `perimeter()` and a destructor
+- [destructor.cpp](destructor.cpp) – `Demo` class: a local object is destroyed when `fun()` ends; a heap object is destroyed only when `delete p` is called.
+- [virtual_destructor.cpp](virtual_destructor.cpp) – `Base` with a `virtual` destructor and `Derived`; shows the construction/destruction order for a local `Derived` object and for `delete` through a `Base*`.
 
 ## Sources
 

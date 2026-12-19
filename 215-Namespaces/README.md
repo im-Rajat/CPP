@@ -98,7 +98,7 @@ int main() {
 
 ## Code Files
 
-- [Namespaces.cpp](Namespaces.cpp) – two namespaces `First` and `Second` each define `fun()`; `using namespace First` makes `fun()` call the first one, `Second::fun()` calls the other.
+- [namespaces.cpp](namespaces.cpp) – two namespaces `First` and `Second` each define `fun()`; `using namespace First` makes `fun()` call the first one, `Second::fun()` calls the other.
 
 ## Sources
 

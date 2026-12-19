@@ -206,7 +206,7 @@ public:
 };
 ```
 
-See [Serialization.cpp](Serialization.cpp) for the full program, including the operator definitions.
+See [serialization.cpp](serialization.cpp) for the full program, including the operator definitions.
 
 ---
 
@@ -275,10 +275,10 @@ flowchart LR
 
 ## Code Files
 
-- [FileHandling.cpp](FileHandling.cpp) – writes a name, a number and a sport to `my.txt` with `ofstream` (`ios::trunc`), then reads them back with `ifstream` and prints them.
-- [Serialization.cpp](Serialization.cpp) – `Student` class with friend `operator<<` / `operator>>` overloads that write an object to `Student.txt` and read it back.
-- [my.txt](my.txt) – data file written and read by `FileHandling.cpp` (`RJ`, `22`, `Cricket`).
-- [Student.txt](Student.txt) – data file written and read by `Serialization.cpp` (`John`, `10`, `CS`).
+- [file_handling.cpp](file_handling.cpp) – writes a name, a number and a sport to `my.txt` with `ofstream` (`ios::trunc`), then reads them back with `ifstream` and prints them.
+- [serialization.cpp](serialization.cpp) – `Student` class with friend `operator<<` / `operator>>` overloads that write an object to `Student.txt` and read it back.
+- [my.txt](my.txt) – data file written and read by `file_handling.cpp` (`RJ`, `22`, `Cricket`).
+- [Student.txt](Student.txt) – data file written and read by `serialization.cpp` (`John`, `10`, `CS`).
 - [Test.txt](Test.txt) – same student data (`John`, `10`, `CS`); it is the file name used by the course version of the serialization program (`Serialization248.cpp` in the Section 22 Course_Files).
 
 ## Sources

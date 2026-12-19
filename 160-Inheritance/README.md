@@ -397,7 +397,7 @@ classDiagram
 
 ## Code Files
 
-- [ClassPointer.cpp](ClassPointer.cpp) – a `Base*` pointing to a `Derived` object can call only `Base` functions (`ptr->func2()` is commented out as an error); a `Derived*` to a `Base` object is invalid (commented out); heap objects with `new Derived` and `new Derived()`.
+- [base_pointer_derived_object.cpp](base_pointer_derived_object.cpp) – a `Base*` pointing to a `Derived` object can call only `Base` functions (`ptr->func2()` is commented out as an error); a `Derived*` to a `Base` object is invalid (commented out); heap objects with `new Derived` and `new Derived()`.
 
 ## Sources
 

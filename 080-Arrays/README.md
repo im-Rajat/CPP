@@ -235,7 +235,7 @@ string array3D[2][2][2] = {
     }
 };
 
-// arrray_2d.cpp : We can define 2D array like this also (first size omitted) :
+// array_2d.cpp : We can define 2D array like this also (first size omitted) :
 int a[][3] = { {1, 2, 3}, {2, 3, 5}, {5, 6, 7}};
 
 for (auto &i : a) {
@@ -387,7 +387,7 @@ for (auto &row : A) {      // Access each row by reference
 ## Code Files
 
 - [array.cpp](array.cpp) – declares and initializes 1D arrays, computes element count with `sizeof`, and prints them with a `for` loop and a for-each loop.
-- [arrray_2d.cpp](arrray_2d.cpp) – defines a 2D array with the first size omitted (`int a[][3]`) and prints it with nested for-each loops.
+- [array_2d.cpp](array_2d.cpp) – defines a 2D array with the first size omitted (`int a[][3]`) and prints it with nested for-each loops.
 - [reference_in_array.cpp](reference_in_array.cpp) – shows that a for-each copy does not change the array while `int &i` does, and iterates a 2D `string` array by reference.
 - [stl_array.cpp](stl_array.cpp) – creates a `std::array<int, 5>` and reads elements with `[]` and `.at()`.
 

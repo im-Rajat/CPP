@@ -232,7 +232,7 @@ catch (...) {
 
 ## Code Files
 
-- [ExceptionHandling.cpp](ExceptionHandling.cpp) – throws `y` when dividing by zero, catches it as `int` and prints "Division by 0 not possible", then continues to print "Bye".
+- [exception_handling.cpp](exception_handling.cpp) – throws `y` when dividing by zero, catches it as `int` and prints "Division by 0 not possible", then continues to print "Bye".
 
 ## Sources
 

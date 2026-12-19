@@ -200,10 +200,10 @@ Based on the functions inside the Base Class:
 
 ## Code Files
 
-- [FunctionOverriding.cpp](FunctionOverriding.cpp) – `Derived` overrides `display()`; its `print(int)` has a different signature, so it hides `Base::print()` (`d.print()` is commented out) and the base version is called with `d.Base::print()`.
-- [VirtualFunctions.cpp](VirtualFunctions.cpp) – through a `Base*` to a `Derived` object, non-virtual `fun()` runs the Base version while virtual `dance()` runs the Derived version.
-- [PureVirtualFunctions.cpp](PureVirtualFunctions.cpp) – `Car` with a non-virtual `start()` and a virtual `stop()`, overridden by `Innova` and `Swift`; through a `Car*`, `start()` always prints "Car started" while `stop()` calls the derived version (pure virtual functions are in `AbstractClass.cpp`)
-- [AbstractClass.cpp](AbstractClass.cpp) – abstract class `Car` with pure virtual `start()`, implemented by `Innova` and `Swift`; `Car c;` is an error, but a `Car*` can point to either derived object.
+- [function_overriding.cpp](function_overriding.cpp) – `Derived` overrides `display()`; its `print(int)` has a different signature, so it hides `Base::print()` (`d.print()` is commented out) and the base version is called with `d.Base::print()`.
+- [virtual_functions.cpp](virtual_functions.cpp) – through a `Base*` to a `Derived` object, non-virtual `fun()` runs the Base version while virtual `dance()` runs the Derived version.
+- [virtual_vs_non_virtual.cpp](virtual_vs_non_virtual.cpp) – `Car` with a non-virtual `start()` and a virtual `stop()`, overridden by `Innova` and `Swift`; through a `Car*`, `start()` always prints "Car started" while `stop()` calls the derived version (pure virtual functions are in `abstract_class.cpp`)
+- [abstract_class.cpp](abstract_class.cpp) – abstract class `Car` with pure virtual `start()`, implemented by `Innova` and `Swift`; `Car c;` is an error, but a `Car*` can point to either derived object.
 
 ## Sources
 
