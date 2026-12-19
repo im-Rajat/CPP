@@ -234,7 +234,7 @@ There are three modes to derive a class. The mode determines the visibility of t
 
 - **Public Inheritance:** `class Child : public Parent`
 - **Protected Inheritance:** `class Child : protected Parent`
-- **Private Inheritance:** `class Child : private Parent` (Default if not specified)
+- **Private Inheritance:** `class Child : private Parent` (Default if not specified for a `class`; for a `struct` the default is `public`)
 
 ### Effect on Members in Derived Class
 

@@ -6,7 +6,7 @@
 // Base class
 class Animal {
   public:
-    void animalSound() {
+    virtual void animalSound() {   // virtual: call depends on the actual object
     cout << "The animal makes a sound \n" ;
   }
 };
@@ -26,6 +26,16 @@ class Dog : public Animal {
     cout << "The dog says: bow wow \n" ;
   }
 };
+
+int main() {
+  Pig pig;
+  Dog dog;
+  Animal *a = &pig;
+  a->animalSound();   // The pig says: wee wee
+  a = &dog;
+  a->animalSound();   // The dog says: bow wow  (same call, different forms)
+  return 0;
+}
 ```
 
 ## Function Overriding
@@ -33,7 +43,8 @@ class Dog : public Animal {
 - **Definition:** A function redefined in a child class which is already defined in the parent class.
 - **Key Concept:** Redefining a function of the parent class again in the child class.
 - **Rule:** Function overriding means the **prototype** (return type, name, arguments) of a function must be **exactly the same**. It cannot have any variation.
-- **Note:** If the signature/prototype is not exactly the same, it is treated as *Function Overloading*, not Overriding.
+- **Note:** If the signature/prototype is not exactly the same, it is **not** overriding, and it is not overloading either. A derived-class function with the same name but a different signature **hides** all base-class functions of that name (*name hiding*); they do not overload across the class boundary. To use the base version, add `using Base::name;` in the derived class, or call `obj.Base::name()` (see [function_overriding.cpp](function_overriding.cpp)).
+- **C++11 `override`:** write `void display() override;` in the derived class to mark it. The compiler then checks that it really overrides a `virtual` base function, and gives an error if the signature doesn't match.
 
 ### Example Code (Overriding)
 

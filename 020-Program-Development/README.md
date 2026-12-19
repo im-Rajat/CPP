@@ -68,17 +68,18 @@ flowchart TD
 ## Steps for Program Development and Execution
 
 1.  **Coding / Editing:** Writing the code.
-2.  **Compiling:** Converting source code (to machine code).
-3.  **Linking:** Linking Libraries (Header Files).
-4.  **Loading:** Bringing program from **Hard Disk** to **Main Memory**.
-5.  **Execution:** Running the program.
+2.  **Preprocessing:** Handling `#` directives, e.g. `#include` copies the contents of header files into the source.
+3.  **Compiling:** Converting source code (to machine code, an object file).
+4.  **Linking:** Joining the object files with the library code (e.g. the standard library) into one executable.
+5.  **Loading:** Bringing program from **Hard Disk** to **Main Memory**.
+6.  **Execution:** Running the program.
 
 ## Main Memory Architecture
 
 When a program runs, the **Main Memory (RAM)** is logically divided into sections. It has 4 sections: Stack, Heap, Code (Text) Section and Data Section.
 
 ### Stack
-- Used to store local variables and function call information (all variables and data with static allocation, e.g. `a, b, c`).
+- Used to store local variables and function call information (automatic local variables whose size is known at compile time, e.g. `a, b, c`). Static and global variables are not on the stack; they live in the Data Section.
 - Each function call creates a new stack frame, and local variables are allocated within that frame.
 - Memory allocated on the stack is automatically reclaimed when a function exits.
 

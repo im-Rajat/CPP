@@ -32,7 +32,7 @@ void func() {
 ## Friend Class
 
 * If we want one class to access private members of another class *upon an object* (without inheritance), we have to declare the accessing class as a **friend** inside the target class.
-* **Note:** You need to declare the friend class (e.g., `class Your`) before the target class (e.g., `class My`), otherwise the compiler will not recognize it (Forward Declaration).
+* **Note:** With `friend class Your;` no forward declaration is needed (that line itself declares `Your`). Only the C++11 short form `friend Your;` (used below) needs `Your` to be declared before the target class (e.g., `class Your;` before `class My`), otherwise the compiler will not recognize it (Forward Declaration).
 * They can access members of objects of other classes.
 * **Container Concept:** We can call the friend class a "container" of objects of the other class. If the container class needs to access private or protected members of the contained objects, we declare them as friends.
 
@@ -72,7 +72,7 @@ public:
 
 ```mermaid
 graph TD
-    subgraph Heap/Stack Memory
+    subgraph HeapStack ["Heap/Stack Memory"]
         obj1[Object T1]
         obj2[Object T2]
 
@@ -164,9 +164,9 @@ int main() {
 
 * **Definition:** Writing a class inside another class. This is useful when the inner class is relevant only within the context of the outer class.
 * **Access Rules:**
-    * The Inner class can access members of the Outer class **if they are static**.
+    * Since C++11 the Inner class is a member of the Outer class, so it can access **all** members of the Outer class, private ones included. Static members can be used directly; non-static members need an Outer object.
     * The Outer class can create an object of the Inner class.
-    * Using that object, the Outer class can access **public** members of the Inner class. (It typically cannot access private/protected members of the inner class directly without friendship, though rules vary slightly by compiler context; standard practice is public access).
+    * Using that object, the Outer class can access only the **public** members of the Inner class. The Outer class has no special access to the private/protected members of the Inner class (unless Inner declares Outer a friend).
 * **Scope:** It is a limited scope class, visible mainly inside the outer class.
 * **Instantiation Outside:** We can create objects of the inner class outside the outer class using the scope resolution operator `::`, **only if the inner class is declared public**.
 

@@ -65,7 +65,7 @@ int *p = malloc(sizeof(int)*10);
 ### Q) What is the use of a static variable in C?
 
   * A **static variable** retains its value between multiple function calls.
-  * Its scope is available throughout the entire program.
+  * Its lifetime is the entire program, but its scope is only the block/function where it is declared.
   * If not explicitly initialized, a static variable is automatically initialized to zero.
 
 <!-- end list -->
@@ -74,7 +74,7 @@ int *p = malloc(sizeof(int)*10);
 void f() {
     static int i; // Initialized to 0 only once
     ++i;
-    printf(“%d “, i);
+    printf("%d ", i);
 }
 ```
 
@@ -149,8 +149,8 @@ void *ptr;
 char *str = "Hello";
 
 ptr = str;      // Valid: a pointer of any type can be assigned to a void pointer.
-// str = ptr;   // Error: a void pointer cannot be assigned to a typed pointer directly.
-str = (char*)ptr; // Valid: explicit type casting is required.
+str = ptr;      // Valid in C (void* converts implicitly); an error in C++.
+str = (char*)ptr; // Valid: explicit type casting (required in C++).
 ```
 
 

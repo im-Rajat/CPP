@@ -1,6 +1,6 @@
 # Namespaces
 
-* **Problem:** If we have 2 functions with the same name, it gives a compiler error.
+* **Problem:** If we have 2 functions with the same name *and the same parameters* (e.g. from two different libraries), it gives a compiler error. (Same name with different parameters is just overloading, which is allowed.)
 * **Solution:** To remove this ambiguity, we use **Namespaces**.
 * A namespace allows us to group related functions, classes, variables, objects and other declarations under a specific name, into logical units.
 * It is used to organize code and avoid name conflicts, especially in large projects or when integrating multiple libraries.

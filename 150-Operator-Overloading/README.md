@@ -116,9 +116,9 @@ This refers to overloading the output stream operator (`<<`), also known as the 
 
 - We use `cout` and `cin` for displaying values and reading data. These use the insertion (`<<`) and extraction (`>>`) operators, which we can overload for our custom classes.
 - **Why Friend?**
-    - Syntax: `ostream& operator<<(ostream &o, Complex &c)`
+    - Syntax: `ostream& operator<<(ostream &o, const Complex &c)`
     - The operator function takes 2 parameters from two *different* types of objects (`ostream` and `Complex`).
-    - Because the left operand (`cout`) is an object of the `ostream` class (not our `Complex` class), this function cannot be a member of the `Complex` class. It must be a **friend**.
+    - Because the left operand (`cout`) is an object of the `ostream` class (not our `Complex` class), this function cannot be a member of the `Complex` class. It must be a **non-member** function. It needs to be a **friend** only because it accesses the private members (`real`, `img`); if it used public getters, a plain non-member function would do.
 
 ### Example 3: Overloading Insertion (`<<`)
 
@@ -134,11 +134,11 @@ public:
     Complex(int r=0, int i=0) { real = r; img = i; }
 
     // Friend declaration
-    friend ostream& operator<<(ostream &o, Complex &c1);
+    friend ostream& operator<<(ostream &o, const Complex &c1);
 };
 
 // Definition
-ostream& operator<<(ostream &o, Complex &c1) {
+ostream& operator<<(ostream &o, const Complex &c1) {
     o << c1.real << "+i" << c1.img;
     return o; // Returns ostream object to allow chaining (cout << c1 << c2)
 }
@@ -155,10 +155,11 @@ int main() {
 
 ## Summary Points
 
-- Insertion (`<<`) and extraction (`>>`) operators are overloaded by implementing **friend functions**.
+- Insertion (`<<`) and extraction (`>>`) operators are overloaded as **non-member functions** (left operand is a stream), made **friends** when they need private members.
 - Operators can be overloaded using **Friend** or **Member** functions.
 - Assignment (`=`) and Type cast operators can also be overloaded.
-- **Restriction:** The Scope Resolution Operator (`::`) **cannot** be overloaded.
+- **Restriction:** These **cannot** be overloaded: scope resolution `::`, member access `.`, pointer-to-member `.*`, ternary `?:`, `sizeof`, `typeid` (and the cast operators like `static_cast`).
+- `=`, `()`, `[]` and `->` can be overloaded only as **member** functions.
 
 ### Structural Overview (Mermaid Diagram)
 

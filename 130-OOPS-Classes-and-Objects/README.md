@@ -236,10 +236,10 @@ int main() {
 ### Pointer to an object (memory still in stack)
 
 ```cpp
-// Pointer to an Object in Heap  (Memory is still in Stack)
+// Pointer to an object in Stack (object r2 is in Stack, not in Heap)
 Rectangle r2;
 Rectangle *ptr;
-ptr = &r1;
+ptr = &r2;
 ptr->length = 2;
 ptr->breadth = 5;
 cout << "Area: " << ptr->area() << endl;            // 10
@@ -291,14 +291,14 @@ cout << p->area(); // Accessing using arrow operator
 // Rectangle *ptr2;
 // ptr2 = new Rectangle;
 // Define in 1 line, both are same
-Rectangle *ptr2 = new Rectangle;    // Object created, but constructor not explicitly called 
+Rectangle *ptr2 = new Rectangle;    // Default-initialized: no user constructor here, so members are garbage until set
 
 ptr2->length = 8;
 ptr2->breadth = 4;
 cout << "Area: " << ptr2->area() << endl;            // 32
 cout <<"Perimeter: " << ptr2->perimeter() << endl;   // 24
 
-Rectangle *ptr3 = new Rectangle();    // Object created, default constructor called explicitly
+Rectangle *ptr3 = new Rectangle();    // Value-initialized: no user constructor here, so members are zeroed
 ptr3->length = 9;
 ptr3->breadth = 11;
 cout << "Area: " << ptr3->area() << endl;            // 99
@@ -308,8 +308,8 @@ cout <<"Perimeter: " << ptr3->perimeter() << endl;   // 40
 ### `new Rectangle` vs `new Rectangle()`
 
 - `Rectangle *ptr2 = new Rectangle` vs `Rectangle *ptr3 = new Rectangle()`:
-    - If our class has a user-defined default constructor that initializes member variables or performs other necessary setup, using `new Rectangle();` ensures that the constructor is explicitly called during the object creation.
-    - If our class has no user-defined default constructor, both forms are roughly equivalent.
+    - If our class has a user-defined default constructor, **both forms call it**; there is no difference.
+    - If our class has no user-defined constructor (a plain aggregate like the `Rectangle` above), `new Rectangle` **default-initializes**, leaving the members uninitialized (garbage), while `new Rectangle()` **value-initializes**, which zeroes them.
     - It's a good practice to explicitly call the constructor for clarity and consistency.
 - Constructors are covered in [Constructors and Destructors](../140-Constructors-and-Destructors/README.md).
 
@@ -385,7 +385,7 @@ int main() {
 - This shows that the scope of this function is within the class specified.
 - **Mechanism:**
     - If we write the function **outside**, the machine code for that function is separately generated. Calls go to that function and return.
-    - If we write the function **inside** the class, the machine code is replaced at the place of the function call (Inline).
+    - If we write the function **inside** the class, it is implicitly `inline`, so the compiler *may* replace the call with the function's code. `inline` is only a request (and a linkage rule); the compiler decides whether to actually substitute it.
 - In C++, it is good practice to write the function outside using scope resolution unless logic is simple.
 
 **Code Example:**
@@ -406,7 +406,7 @@ int Rectangle::area() {
 ## Inline Functions
 
 - The functions which expand in the same line where they are called.
-- There is no separate block for that function in machine code; it is pasted/copied at the place of call.
+- If the compiler accepts it, there is no separate block for that function in machine code; it is pasted/copied at the place of call. `inline` is only a request (and a linkage rule allowing the definition in multiple files); the compiler decides whether to actually expand it.
 - **Automatic:** If we define a function *inside* a class, it is automatically inline.
 - **Manual:** If we write a function *outside*, we can make it inline by adding the `inline` keyword.
 

@@ -180,6 +180,7 @@ Shorthand for modifying a variable.
     - If the sign bit is 1 (indicating a negative number), it will be replicated to fill the empty positions.
     - `int num = -8;  // Binary: ...1111111111111000`
     - `int result = num >> 1;  // Result: ...1111111111111100 (sign bit replicated)`
+    - Before C++20, right-shifting a negative signed number was implementation-defined (most compilers did an arithmetic shift). From C++20 it is always an arithmetic (sign-extending) shift.
 
 ### Bitwise Example
 
@@ -241,8 +242,9 @@ cout << (num >> 1) << endl;  // Output: -4 (Binary: ...1111111111111100, sign bi
 
 The `<cmath>` library contains several useful math functions.
 
-- `max(x,y)`: finds the highest value between `x` and `y`.
-- `min(x,y)`: finds the lowest value between `x` and `y`.
+- `std::max(x,y)`: finds the highest value between `x` and `y` (from `<algorithm>`).
+- `std::min(x,y)`: finds the lowest value between `x` and `y` (from `<algorithm>`).
+- `<cmath>` has the floating-point versions `fmax(x,y)` and `fmin(x,y)`.
 
 ```cpp
 // Include the cmath library

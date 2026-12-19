@@ -165,12 +165,8 @@ $$f(x, y) \rightarrow \text{float}$$
 - To allow a function to modify a variable's value, you can pass it by reference.
 - **Behavior:**
     - It works similarly to *Call by Address* regarding data modification (it modifies the actual parameters).
-    - **Inline Expansion:** Often, call by reference does not generate a separate piece of machine code (stack frame). Instead, the compiler may copy the function's machine code to the place of the function call. The function will not be a separate function, it will be part of the `main` function only.
-    - **If the piece of machine code of a function is copied at the place of the function call, such functions are called inline functions in C++.**
-    - **When we use call by reference, the function (automatically) behaves like an inline function.**
-- **Limitations:**
-    - When using call by reference, avoid complex code like loops inside the function (may get warnings).
-    - If complex code exists, the compiler may automatically change it to **Call by Address** logic, meaning it won't be inline anymore. Therefore we should not write complex code inside functions which use call by reference.
+    - **Under the hood:** References are usually implemented like pointers (the address is passed), so the function is still a normal, separate function.
+    - **Inlining is separate:** If the piece of machine code of a function is copied at the place of the function call, such functions are called inline functions in C++. Whether a call is inlined is the compiler's own decision and has nothing to do with how parameters are passed; the `inline` keyword is only a hint.
 
     ```cpp
     void swap3(int &a, int &b) {
@@ -546,6 +542,6 @@ sum(5, 1, 4, 3, 10, 2);   // n=5 elements
 
 ## Sources
 
-- Deep Dive in C++ – my section notes: [Section 11: Functions](../000-Archived/Deep-Dive-in-CPP/11-Functions/Section11-Functions.pdf) · [Section 20: Constants, Preprocessor Directives, and Namespaces](../000-Archived/Deep-Dive-in-CPP/20-Constants-Preprocessor-Directives-and-Namespaces/Section20-Constants-Preprocessor-Directives-and-Namespaces.pdf) (`const` reference parameters) · [Section 24: C++11](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf) (lambda expressions, ellipses)
+- Deep Dive in C++ – my section notes: [Section 11: Functions](../000-Archived/Deep-Dive-in-CPP/11-Functions/Section11-Functions.pdf) · [Section 24: C++11](../000-Archived/Deep-Dive-in-CPP/24-CPP-11/Section24-CPP-11.pdf) (lambda expressions, ellipses)
 - [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
 - C++ Core Guidelines: [GitHub - isocpp/CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)

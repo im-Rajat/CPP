@@ -193,7 +193,7 @@ if(int c = a + b; c > 10)
     }
     ```
 - **The `break` keyword:** used to exit the switch statement after a case is matched. When C++ reaches a `break` keyword, it breaks out of the switch block. This stops the execution of more code and case testing.
-- **The `default` keyword:** if no match is found, the code under the `default` label (if present) is executed. It must be the last statement and does not need a `break`.
+- **The `default` keyword:** if no match is found, the code under the `default` label (if present) is executed. It is usually written last, where it does not need a `break`. It can appear anywhere in the `switch`, but if it is not last and has no `break`, execution falls through into the next case.
 - **Fall-thru:** means executing the next case also. If the `break` keyword is omitted after a case, execution continues ("falls through") to the next case automatically.
 - **Integral types only:** only **integral type data** is allowed in the `switch` expression / `case` statement.
     - Allowed: `int`, `char`, `long`, `enum`.

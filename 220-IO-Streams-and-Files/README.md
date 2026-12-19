@@ -223,7 +223,7 @@ flowchart LR
 ```
 
 * If we open this in Notepad, it converts every 8 bits into an ASCII code and displays a symbol/character.
-* **Space:** Takes more space (due to conversion overhead).
+* **Space:** Depends on the value: each digit takes 1 byte. `25` takes 2 bytes as text vs 4 bytes as a binary `int`, but `1000000` takes 7 bytes as text vs still 4 bytes in binary.
 * **Speed:** Slower because reading/writing requires conversion logic.
 
 ### 2. Binary Files

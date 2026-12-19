@@ -38,20 +38,16 @@ The STL consists mainly of **Algorithms**, **Containers**, and **Iterators**.
 
 ### 1. Algorithms
 
-Built-in functions meant for managing containers and performing operations on them.
+Built-in functions (in `<algorithm>`) meant for managing containers and performing operations on them.
 
-* `Search()`
-* `Sort()`
-* `Binary_search()`
-* `Reverse()`
-* `Concat()`
-* `Copy()`
-* `Union()`
-* `Intersection()`
-* `Merge()`
-* `Heap()`
-
-> **Note:** In code the function names are lowercase and live in `<algorithm>`, e.g. `search()`, `sort()`, `binary_search()`, `reverse()`, `copy()`, `set_union()`, `set_intersection()`, `merge()`, `make_heap()`. There is no `concat()`; joining is done with `insert()` or `copy()`.
+* **Search:** `find()`, `search()`, `binary_search()`
+* **Sort:** `sort()`
+* **Reverse:** `reverse()`
+* **Copy / join:** `copy()` (there is no `concat()`; joining is done with `insert()` or `copy()`)
+* **Union / Intersection:** `set_union()`, `set_intersection()`
+* **Merge:** `merge()`
+* **Heap:** `make_heap()`, `push_heap()`, `pop_heap()`
+* **Min / Max:** `min_element()`, `max_element()`
 
 ### 2. Containers
 
@@ -108,7 +104,7 @@ graph TD
 **C. Forward_list (Introduced in C++11)**
 
 * Implemented as a **Singly Linked List**.
-* **Functions:** Same as List, but **`push_back` is not available** (expensive for singly linked lists).
+* **Functions:** Same as List, but **`push_back`, `pop_back`, `back()` and `size()` are not available** (a singly linked list only knows its front). Use `push_front()`, `pop_front()`, `front()`, `insert_after()`.
 
 **D. Deque (Double Ended Queue)**
 
@@ -123,13 +119,14 @@ graph TD
 * **Functions:**
     * `push()`
     * `pop()`
+    * `top()`: Access the largest element (the one `pop()` will delete).
     * `empty()`
     * `size()`
 
 **F. Stack**
 
 * **LIFO** (Last In, First Out).
-* **Functions:** Same as `priority_queue`.
+* **Functions:** Same as `priority_queue`: `push()`, `pop()`, `top()` (access the last inserted element), `empty()`, `size()`.
 
 **G. Set**
 
@@ -150,7 +147,7 @@ graph TD
 
 **J. Multimap**
 
-* Same as Map but **keys can be duplicate**. (However, exact same key-value pairs should not be redundant).
+* Same as Map but **keys can be duplicate**. Even exactly the same key-value pair can be stored more than once.
 
 **K. Queue**
 

@@ -107,7 +107,7 @@ See [Using Reference in Array](#using-reference-in-array) below for a full examp
 
 - We can use `auto` instead of `int` if we don't know / don't want to specify the data type manually.
 - Example: `for (auto x : A)`
-- Note: `auto` works on collections of values (vectors, lists, arrays, etc.) but does not work on raw pointers in this context.
+- Note: the range-based loop (with `auto` or `int`) works on collections of values (vectors, lists, arrays, etc.) but not on a raw pointer, e.g. an array passed to a function, which decays to a pointer and loses its size.
 
 ## Simple Array Program
 
@@ -363,12 +363,12 @@ for (auto &row : A) {      // Access each row by reference
 - `for(int &i : array)`: This is a range-based for loop in C++.
 - The loop variable `i` is declared as a reference to an integer (`int &i`), meaning that `i` will refer directly to the actual elements in the container `array`, rather than creating a copy of them.
 - `++i;`: This line increments the value referred to by `i`. Since `i` is a reference to the elements in the container `array`, this operation modifies the original values in the array.
-- We can use `auto` instead of `int` if we don't know data type. This will not work on pointer. Works only on collection of values, like vector, list, etc.
+- We can use `auto` instead of `int` if we don't know data type. The range-based loop itself (with `auto` or `int`) will not work on a pointer, e.g. an array passed to a function decays to a pointer. Works only on collection of values, like array, vector, list, etc.
 
 ## Standard Template Library (STL) Arrays
 
 - C++ also provides the `std::array` template class as part of the Standard Template Library.
-- Using `std::array` provides additional benefits, such as bounds checking and compatibility with other STL algorithms.
+- Using `std::array` provides additional benefits, such as bounds checking with `.at()` (it throws `std::out_of_range`; `[]` is unchecked, just like a raw array) and compatibility with other STL algorithms.
 - In C++ **Arrays have fixed sizes**, and modifying their size requires creating a new array. If we need a dynamic-size array, consider using `std::vector` from the STL.
 
     ```cpp
@@ -379,7 +379,7 @@ for (auto &row : A) {      // Access each row by reference
 
     // Accessing elements
     int value = stlArray[2];    // Retrieves the element at index 2
-    int value2 = stlArray.at(0);    // Retrieves the element at index 0
+    int value2 = stlArray.at(0);    // Retrieves the element at index 0 (bounds-checked)
 
     cout << value << " " << value2 << endl;  // 30 10
     ```

@@ -30,7 +30,7 @@ The three keywords:
 
 - `try`: A block of code to be tested for errors.
 - `throw`: Throws an exception when a problem is detected.
-- `catch`: A block of code to be executed if an error occurs in the `try` block.
+- `catch`: A block of code to be executed if an exception is thrown in the `try` block.
 
 ### Construct/Structure
 
@@ -48,8 +48,8 @@ graph TD
 ```
 
 * **Try Block (`try { ... }`):**
-    * If there is any error on any line inside the `try` block, it will stop execution at that line and jump to the `catch` block.
-    * If there is *no* error in the `try` block, the `catch` block will **not** execute.
+    * If an exception is **thrown** on any line inside the `try` block (by `throw`, directly or from a called function), it will stop execution at that line and jump to the `catch` block. Other errors (like dividing by zero) don't jump to `catch` by themselves.
+    * If *no* exception is thrown in the `try` block, the `catch` block will **not** execute.
 * **Catch Block (`catch() { ... }`):** Executes statements to handle the error.
     * It is similar logic to `if-else`.
 
@@ -106,7 +106,7 @@ catch (int myNum) {
 * Exception handling is primarily used to communicate errors *between* functions (e.g., a worker function telling the main function something went wrong).
 * If everything is in one function, simple `if-else` logic often suffices. Exception handling is more useful for separating error detection from error handling.
 
-#### Code Example: Function Communication
+### Code Example: Function Communication
 
 ```cpp
 #include <iostream>
@@ -147,7 +147,7 @@ int main() {
     * *Note: This signals to other programmers via the signature that this function might throw specific exceptions, so they are supposed to catch them.*
     * *Note: dynamic exception specifications like `throw(MyException)` were deprecated in C++11 and removed in C++17; modern code uses `noexcept` instead.*
 
-#### Code Example: Throwing Class Objects
+### Code Example: Throwing Class Objects
 
 ```cpp
 class MyException : public exception {
@@ -226,7 +226,7 @@ catch (...) {
 * We can have a `try` block inside another `try` block (Nesting of try-catch).
 * **Inheritance in Catch Blocks:**
     * If exception classes are in an inheritance hierarchy, you must write the `catch` for the **Child class first**, and then the **Parent class**.
-* `void fun() throw()` means the function guarantees it throws **no** exception (the modern spelling is `void fun() noexcept`).
+* `void fun() throw()` means the function guarantees it throws **no** exception. `throw()` was deprecated in C++11 and removed in C++20; use `void fun() noexcept` instead.
 * Exceptions are raised by the program.
 * A `try` block can have multiple `catch` blocks.
 

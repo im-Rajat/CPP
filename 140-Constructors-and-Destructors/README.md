@@ -70,7 +70,7 @@ public:
     }
 
     // Copy Constructor
-    Rectangle(Rectangle &r) {
+    Rectangle(const Rectangle &r) {
         length = r.length;
         breadth = r.breadth;
     }
@@ -256,9 +256,9 @@ delete p;
 ```
 
 - In C++, functions are called depending on the pointer type, not the object type (static binding).
-- Since the pointer is of the **Base** class, only the **Base class destructor** will be called.
+- If the Base destructor is not `virtual`, deleting a Derived object through a `Base*` is **undefined behavior**.
 - The C++ compiler thinks the object is of the Base class because we are using a Base pointer.
-- So, when we call `delete p`, only the Base Destructor is executed. This causes a memory leak if the Derived class allocated resources.
+- The usual symptom is that, when we call `delete p`, only the **Base Destructor** is executed. This causes a memory leak if the Derived class allocated resources.
 
 **Solution:**
 We want it to work normally: first the destructor of Derived, then Base. To achieve this, we have to write `virtual` before the base class destructor.

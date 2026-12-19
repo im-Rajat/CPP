@@ -190,7 +190,8 @@ User-defined data type with named constant values. If we want to define our own 
 enum Color { RED, GREEN, BLUE };
 Color myColor = BLUE;
 
-enum day {mon=1, tues, wed, thurs, fri, sat, sun};
+// A starting value can be set (alternative to Example 1 below, not both in one program):
+// enum day {mon=1, tues, wed, thurs, fri, sat, sun};  // mon=1, tues=2, ..., sun=7
 ```
 
 **Example 1: Days of Week**
@@ -255,8 +256,8 @@ Modifiers alter the meaning of the base data type to fit various situations.
     - `short smallNumber = 10;`
 - **long :** Increases the size/range of int (long int, long double).
     - `long bigNumber = 1000000;`
-    - `long int`: 4 or 8 bytes
-    - `long double`: 12 or 16 bytes (extended precision)
+    - `long int`: 4 or 8 bytes (platform-dependent: 4 on Windows, 8 on 64-bit Linux/macOS)
+    - `long double`: 8, 12 or 16 bytes depending on compiler/platform (extended precision; MSVC uses 8, same as `double`)
 - **unsigned :** Represents (holds) only non-negative / positive values (unsigned int).
     - `unsigned int positiveNumber = 100;`
     - `unsigned int`: Range $0$ to $65,535$ (if 2 bytes)
@@ -269,7 +270,7 @@ Modifiers alter the meaning of the base data type to fit various situations.
 - Variables are containers for storing data values.
 - **Definition:** Variables are the names given to data storage locations in memory.
 - Variables (also called **identifiers**) are names given by the programmer to store data.
-- A variable must be declared before use. Declaration reserves memory in the Stack.
+- A variable must be declared before use. Declaration reserves memory: in the Stack for local variables, and in the Data Section for global and static variables.
 - Syntax : `type variableName = value;`
 - `int number = 8` here `number` is a variable.
 
@@ -513,7 +514,10 @@ int sum = (int)x + 1;  // `x` is explicitly converted to `int`
     ```cpp
     const int a = 10;
     int* b = const_cast<int*>(&a);
+    // *b = 20;  // Undefined behavior: `a` was originally declared const
     ```
+
+    Modifying an object that was originally declared `const` through the cast pointer is undefined behavior. `const_cast` is only safe for writing when the original object was not `const`.
 
 4) `reinterpret_cast`: For low-level, bitwise reinterpretation of data types.
 
@@ -536,7 +540,7 @@ int sum = (int)x + 1;  // `x` is explicitly converted to `int`
 
 ### decltype
 
-* One more feature of C++11 is when we want to copy the data type of another variable but we don't know its data type, but we have the variable name, then we can use `decltype` function.
+* One more feature of C++11 is when we want to copy the data type of another variable but we don't know its data type, but we have the variable name, then we can use the `decltype` specifier (a keyword, not a function).
     ```cpp
     float y = 10.5;
     decltype(y) z = 12.5;

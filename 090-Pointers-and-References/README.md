@@ -178,7 +178,7 @@ cout << "sizeof(*ptrChar) = " << sizeof(*ptrChar) << endl;    // 1 (size of char
 
 ```mermaid
 graph LR
-    subgraph "Stack (Static Memory)"
+    subgraph "Stack (Automatic Memory)"
         main[main function]
         ptr["int *p"]
     end
@@ -220,19 +220,19 @@ graph LR
 
 #### NULL vs nullptr
 
-- `NULL` is used to indicate that a reference or variable doesn't point to any object or has no value.
-- `nullptr` is used specifically for pointers to indicate a null or no-value state. It is considered safer than using `NULL` or `0` for null pointer assignments because it has a distinct pointer type and can be more type-safe. It was introduced in C++11.
+- `NULL` is a macro for a null pointer constant (usually `0` or `0L`), so it is really an integer.
+- `nullptr` is used specifically for pointers to indicate a null or no-value state. It is considered safer than using `NULL` or `0` for null pointer assignments because it has its own type, `std::nullptr_t`, and can be more type-safe. For example, with overloads `f(int)` and `f(char*)`, `f(NULL)` may call `f(int)`, but `f(nullptr)` always calls `f(char*)`. It was introduced in C++11.
 
 ## Arrays, Pointers and Pointer Arithmetic
 
 - We can perform arithmetic operations on pointers.
 - It involves moving the pointer to different memory locations based on the size of the data type it points to.
-- The name of an array is essentially a pointer to its first element.
+- In most expressions, the name of an array decays (converts) to a pointer to its first element. The array itself is not a pointer: `sizeof(arr)` gives the size of the whole array, not of a pointer.
 
     ```cpp
     int arr[5] = {1, 2, 3, 4, 5};
 
-    // The name of an array is essentially a pointer to its first element.
+    // Here the array name decays to a pointer to its first element.
 
     int* arrPtr = arr;  // Points to the beginning of the array
     int thirdElement = *(arrPtr + 2);   // Accessing the third element
@@ -308,7 +308,7 @@ cout << p[-2];
 ### 2. Memory Leak
 
 - Not deleting memory before setting the pointer to null. Always delete the memory first, then set the pointer to null.
-- Note: `NULL` = `0` = `nullptr`. `nullptr` is recommended in modern C++ as it is type-safe (it's an address).
+- Note: `NULL`, `0` and `nullptr` can all be used to make a null pointer, but `NULL` is just a macro for `0` (or `0L`), an integer. `nullptr` is recommended in modern C++ as it is type-safe (its type is `std::nullptr_t`, which converts only to pointer types).
 
 ### 3. Dangling Pointer
 
@@ -358,7 +358,7 @@ graph TD
     A --> D[weak_ptr]
     B --> B1[Strict ownership<br>Cannot be shared]
     C --> C1[Reference Counting<br>Shared ownership]
-    D --> D1[No Reference Count<br>Prevents Deadlocks]
+    D --> D1[Not counted in use_count<br>Breaks reference cycles]
 ```
 
 ### 1. unique_ptr
@@ -384,19 +384,19 @@ graph TD
 
 ### 3. weak_ptr
 
-* Same as shared pointer, but it **will not maintain a reference counter**.
+* Same as shared pointer, but it **does not add to the reference counter** (`use_count()`). The control block still tracks it separately (the weak count).
 * A `weak_ptr` is created from a `shared_ptr`:
     ```cpp
     shared_ptr<Rectangle> p1(new Rectangle(10, 5));
     weak_ptr<Rectangle> p2(p1);
     ```
 * It holds a "weak" reference. It does not have a strong hold on the object.
-* **Use Case:** If pointers hold objects and request others, they may form a **deadlock**. Weak pointers are useful to avoid circular dependency deadlocks.
-* It is strictly between unique and shared.
+* To use the object, call `p2.lock()`, which gives a `shared_ptr` (empty if the object is already gone). `p2.expired()` tells whether the object has been destroyed.
+* **Use Case:** If `shared_ptr`s point to each other in a cycle (circular dependency), their counts never reach 0 and the objects are never freed, which is a memory leak. Making one link a `weak_ptr` breaks the cycle.
 
 See [smart_pointers.cpp](smart_pointers.cpp) for `unique_ptr` with `std::move` and two `shared_ptr` sharing one object.
 
-**Recommendation:** It is suggested to use `unique_ptr` or `shared_ptr` instead of normal pointers to avoid memory leaks. It acts like Garbage Collection.
+**Recommendation:** It is suggested to use `unique_ptr` or `shared_ptr` instead of normal pointers to avoid memory leaks. Unlike garbage collection, the cleanup is deterministic: the object is deleted automatically as soon as its owner goes out of scope (RAII). Prefer creating them with `std::make_unique<Rectangle>(10, 5)` (C++14) and `std::make_shared<Rectangle>(10, 5)` instead of `new`.
 
 ## Function Pointers
 

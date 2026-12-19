@@ -20,7 +20,7 @@ Let's first understand char array.
     char arr3[] = "Hello";
     char arr4[] = {'H', 'e', 'l', 'l', 'o', '\0'};
     char arr5[] = {65, 66, 67, 68, 69, '\0'};
-    char *arr6 = "Hello";   // warning: ISO C++ forbids converting a string constant to 'char*'
+    char *arr6 = "Hello";   // ill-formed since C++11; GCC accepts it only as an extension, with warning: ISO C++ forbids converting a string constant to 'char*'
     const char *arr7 = "Hello"; // to fix arr6 warning, add const
 
     cout << "arr1 = " << arr1 << endl;      // a
@@ -34,9 +34,9 @@ Let's first understand char array.
 - Declaring & Initializing String:
     <img src="images/char_array.jpg" alt="Char Array" width="500">
 
-> **Warning (ISO C++11):** Conversion from string literal to `char*` is not allowed.
+> **Warning (ISO C++11):** Conversion from string literal to `char*` is not allowed (ill-formed). GCC still compiles it with a warning, only as an extension.
 > ```cpp
-> char *S = "Hello"; // Deprecated/Warning in modern C++
+> char *S = "Hello"; // Not allowed since C++11 (GCC: warning as an extension)
 > const char *S = "Hello"; // Correct way for literals
 > ```
 
@@ -45,10 +45,10 @@ Let's first understand char array.
 - **Quotes:**
     - Use Single Quotes `''` for `char`
     - Use Double Quotes `""` for string
-- **Storage:** Literals are created in the code section.
+- **Storage:** String literals are stored in read-only data (not the code section), so they must not be modified.
     - A literal is a notation for representing a fixed value in source code.
     - Literals can be used to represent constants of various types, such as integers, floating-point numbers, characters, and more.
-    - If you want a string in the **Heap**: go for a character pointer (`char*`).
+    - If you want a string in the **Heap**: allocate it with `new` and keep its address in a character pointer (`char *s = new char[100];`). A `char*` by itself does not put anything on the heap.
     - If you want a string in the **Stack**: go for a character array (`char[]`).
 - **Termination:** Strings must end with a Null character `'\0'` (numeric value 0).
 
@@ -170,9 +170,9 @@ Let's first understand char array.
     ```cpp
     // strncpy: Copy string with limited characters
     char source4[] = "Partial Copy";
-    char destination3[20];
+    char destination3[20] = {};    // zero-initialized: strncpy does not add '\0' here, so the zeros terminate the string
     strncpy(destination3, source4, 7); // Copy only the first 7 characters of source4
-    cout << "Partially copied string: " << destination3 << endl;    // Partial (may be followed by garbage: strncpy does not add '\0' here)
+    cout << "Partially copied string: " << destination3 << endl;    // Partial
     ```
 - `strstr(main, sub)`   // to find substring. Returns `NULL` if not found (using that `NULL` will crash), so use `if(strstr(s1,s2)!=NULL) {…}`
     ```cpp
@@ -353,7 +353,7 @@ str.resize(len);
 
 #### Search & Copy
 
-- `s.copy(char des[])`: Copy string to a char array `des[]`.
+- `s.copy(char* des, size_t count, size_t pos = 0)`: Copy `count` characters (starting at `pos`) to a char array `des[]`. The count is required, and no `'\0'` is added.
 - `s.find(str)` or `s.find(char)`: To find occurrence of string or char; returns index of first occurrence.
 - `s.rfind(str)`: To find occurrence of string or char from the **right** (end / right hand side) and return index.
     - *Note:* If not found, returns `string::npos` (which is effectively -1 / largest unsigned int). So if the returned index is greater than the length of the string, it means it didn't find the string or char.
@@ -455,7 +455,7 @@ graph LR
     end
 
     ptr1["begin()"] --> A
-    ptr2["end()"] -.-> F["null/end"]
+    ptr2["end()"] -.-> F["one past the last char"]
     F --- E
     style F stroke-dasharray: 5 5
 ```
