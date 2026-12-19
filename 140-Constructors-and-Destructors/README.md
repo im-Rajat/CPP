@@ -15,7 +15,7 @@ A constructor is called automatically when an object is created; a destructor is
 - A constructor is a function which will have the **same name as the class name** (exactly the same).
 - The constructor will not have any return type.
 
-**Example: Constructor with parameters (W3Schools style):**
+**Example: Constructor with parameters**
 
 ```cpp
 class Car {

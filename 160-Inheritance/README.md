@@ -23,7 +23,7 @@
 
 - **Note:** The private members of the base class are not accessible inside the derived class directly; we need to use setters and getters.
 
-**Example (W3Schools style):**
+**Example:**
 
 ```cpp
 // Base class

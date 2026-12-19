@@ -89,7 +89,7 @@ classDiagram
 - Inside the class, we define attributes (data members) and methods (functions) which represent actions that can be performed by objects belonging to this class.
 - At last, end the class definition with a semicolon `;`.
 
-**Creating a Class and Object (W3Schools style):**
+**Example: Creating a Class and Object**
 
 ```cpp
 class MyClass {        // The class
@@ -342,7 +342,7 @@ public:
 };
 ```
 
-**Encapsulation example (W3Schools style):**
+**Example: Encapsulation**
 
 ```cpp
 class Employee {

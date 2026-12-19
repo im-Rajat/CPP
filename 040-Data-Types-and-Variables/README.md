@@ -29,22 +29,21 @@ There are 3 main categories of data types in C++:
 
 ### Classification Hierarchy
 
-Section 5 view (here `char` and `bool` are grouped with the integer types):
-
 ```mermaid
 graph TD
-    DT[Data Types] --> P[Primitive]
+    DT[Data Types] --> P[Built-in / Primitive]
     DT --> D[Derived]
     DT --> UD[User Defined]
 
-    P --> INT[Integer]
-    P --> FLT[Float]
+    P --> INT[Integral]
+    P --> FLT[Floating Point]
+    P --> B[Boolean]
     P --> V[Void]
-    
+
     INT --> i[int]
     INT --> c[char]
-    INT --> b[bool]
-    
+    B --> b[bool]
+
     FLT --> f[float]
     FLT --> d[double]
 
@@ -57,37 +56,10 @@ graph TD
     UD --> uni[Union]
     UD --> cls[Class]
     UD --> en[Enum]
+    UD --> td[Typedef]
 ```
 
-Section 27 view (Boolean and Void as separate primitive groups):
-
-```mermaid
-graph TD
-    DT[Data Types]
-    DT --> Primitive[Built-in / Primitive]
-    DT --> Derived[Derived]
-    DT --> User[User Defined]
-
-    Primitive --> Integral
-    Primitive --> Float[Floating Point]
-    Primitive --> Bool
-    Primitive --> Void
-
-    Integral --> Int
-    Integral --> Char
-
-    Float --> FloatType[Float]
-    Float --> Double
-
-    Derived --> Array
-    Derived --> Pointer
-    Derived --> Reference
-
-    User --> Struct
-    User --> Class
-    User --> Enum
-    User --> Union
-```
+> Strictly, `bool` and `char` are both **integral** types in C++ (they can be used in integer arithmetic), so some texts list `bool` under Integer.
 
 ### Primitive Types: Meaning, Size and Range
 

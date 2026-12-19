@@ -45,7 +45,6 @@ A menu-driven console banking system that saves every account to a file, so the 
 - Section notes: [Section25-Student-Project-Banking-System.pdf](../000-Archived/Deep-Dive-in-CPP/25-Student-Project-Banking-System/Section25-Student-Project-Banking-System.pdf)
 - The course's full solution code (`Banking+System.pdf`) is in the repo at `000-Archived/Deep-Dive-in-CPP/25-Student-Project-Banking-System/Course_Files/`. It is course material, so it isn't published on the website.
 
-> The original Deep Dive markdown for this section contained only the heading. The details above come from the course's project PDF.
 
 ## Sources
 

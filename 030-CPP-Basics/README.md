@@ -142,8 +142,7 @@ cout << "Hello World!";
 
 ## Code Files
 
-- [basic_program.cpp](basic_program.cpp) – reads a full name with `getline(cin, name)` and prints "Hello <name>"
-- [first_program.cpp](first_program.cpp) – the course's first program: reads a name with `getline(cin, name)` and prints "Hello <name>"
+- [basic_program.cpp](basic_program.cpp) – reads a full name with `getline(cin, name)` and prints "Hello <name>" (this is also the course's first program, `First.cpp`)
 - [simple_program.cpp](simple_program.cpp) – "Hello World" with `using namespace std;`
 - [simple_program_without_namespace.cpp](simple_program_without_namespace.cpp) – "Hello World" using the `std::` prefix instead of `using namespace std;`
 

@@ -75,7 +75,7 @@ flowchart TD
 
 ## Main Memory Architecture
 
-When a program runs, the **Main Memory (RAM)** is logically divided into sections. The course describes 3 sections (Stack, Heap, Code Section); a more complete picture also includes the Data Section, giving 4 sections:
+When a program runs, the **Main Memory (RAM)** is logically divided into sections. It has 4 sections: Stack, Heap, Code (Text) Section and Data Section.
 
 ### Stack
 - Used to store local variables and function call information (all variables and data with static allocation, e.g. `a, b, c`).
