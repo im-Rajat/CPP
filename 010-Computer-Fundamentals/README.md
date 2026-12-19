@@ -357,6 +357,16 @@ flowchart TD
 4.  Android
 5.  iOS
 
+### OS Review Questions
+
+**Q: Which assertion is mainly associated with the feature of Spooling?**
+
+* Maintenance of a queue of jobs to be printed (spooling uses a **queue**, see [STL – Queue](../230-STL/README.md)).
+
+**Q: Where is the root directory of a disk placed?**
+
+* At a fixed location on the system disk.
+
 ## Sources
 
 - Deep Dive in C++ – my section notes: [Section 2: Essential Fundamentals](../000-Archived/Deep-Dive-in-CPP/02-Essential-Fundamentals/Section02-Essential-Fundamentals.pdf) · [Section 26: Miscellaneous #1 – Number Systems and conversions](../000-Archived/Deep-Dive-in-CPP/26-Miscellaneous-1/Section26-Miscellaneous-1.pdf)

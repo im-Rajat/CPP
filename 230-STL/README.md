@@ -322,14 +322,6 @@ int main() {
 
 * It stores the address of the next node, holding the next element of the queue.
 
-**Q: Which assertion is mainly associated with the feature of Spooling?**
-
-* Maintenance of a queue of jobs to be printed.
-
-**Q: Where is the root directory of a disk placed?**
-
-* At a fixed location on the system disk.
-
 ## Sources
 
 - Deep Dive in C++ – my section notes: [Section 23: Standard Template Library](../000-Archived/Deep-Dive-in-CPP/23-STL/Section23-STL.pdf)

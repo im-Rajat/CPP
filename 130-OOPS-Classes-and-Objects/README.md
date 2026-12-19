@@ -427,26 +427,7 @@ Rectangle(int length, int breadth) {
 
 ## Structure vs Class
 
-- In C language, structures can only have data members.
-- In C++, structures can have data members as well as functions (similar to a class).
-
-| Feature | Class | Structure (`struct`) |
-| --- | --- | --- |
-| **Default Access** | Private | Public |
-| **Usage** | Used for Data Hiding & OOP | Used for grouping public data |
-
-**Code Example:**
-
-```cpp
-struct Demo {
-    int x;
-    int y;
-    
-    void display() {
-        cout << x << " " << y;
-    }
-}; // By default x, y and display are public
-```
+The only difference between a `struct` and a `class` in C++ is the **default access** (`struct`: public, `class`: private). The full comparison is in [Structures – Structure vs Class](../120-Structures/README.md#structure-vs-class).
 
 ## Code Files
 

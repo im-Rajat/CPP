@@ -67,11 +67,33 @@ Structures (also called structs) are a way to group several related variables in
     } myStruct1, myStruct2, myStruct3; // Multiple structure variables separated with commas
     ```
 
-## Structure vs Class (default access)
+## Structure vs Class
 
 - In a structure, by default all data members and functions are `public`; they are accessible from outside.
 - In a class, by default all data members and functions are `private`. To make anything public, we have to write `public`.
 
+| Feature | Class | Structure (`struct`) |
+| --- | --- | --- |
+| **Default Access** | Private | Public |
+| **Usage** | Used for Data Hiding & OOP | Used for grouping public data |
+
+**Code Example:**
+
+```cpp
+struct Demo {
+    int x;
+    int y;
+    
+    void display() {
+        cout << x << " " << y;
+    }
+}; // By default x, y and display are public
+```
+
 ## Code Files
 
 - [structures.cpp](structures.cpp) – a `Rectangle` struct with data members and a `calculateArea()` member function, accessed with the dot operator
+
+## Sources
+
+- Deep Dive in C++ – my section notes: [Section 12: Introduction to OOPS](../000-Archived/Deep-Dive-in-CPP/12-Introduction-to-OOPS/Section12-Introduction-to-OOPS.pdf) (structure vs class)
