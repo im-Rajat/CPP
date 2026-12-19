@@ -28,10 +28,10 @@ int main() {
     cout << "Area: " << r1.area() << endl;              // 50
     cout <<"Perimeter: " << r1.perimeter() << endl;     // 30
 
-    // Pointer to an Object (Memory is still in Stack)
+    // Pointer to an object in Stack (object r2 is in Stack, not in Heap)
     Rectangle r2;
     Rectangle *ptr;
-    ptr = &r1;
+    ptr = &r2;
     ptr->length = 2;
     ptr->breadth = 5;
     cout << "Area: " << ptr->area() << endl;            // 10
@@ -41,14 +41,14 @@ int main() {
     // Rectangle *ptr2;
     // ptr2 = new Rectangle;
     // Define in 1 line, both are same
-    Rectangle *ptr2 = new Rectangle;    // Object created, but constructor not explicitly called 
+    Rectangle *ptr2 = new Rectangle;    // Default-initialized: no user constructor here, so members are garbage until set
 
     ptr2->length = 8;
     ptr2->breadth = 4;
     cout << "Area: " << ptr2->area() << endl;            // 32
     cout <<"Perimeter: " << ptr2->perimeter() << endl;   // 24
 
-    Rectangle *ptr3 = new Rectangle();    // Object created, default constructor called explicitly
+    Rectangle *ptr3 = new Rectangle();    // Value-initialized: no user constructor here, so members are zeroed
     ptr3->length = 9;
     ptr3->breadth = 11;
     cout << "Area: " << ptr3->area() << endl;            // 99

@@ -27,7 +27,7 @@ int main() {
 
     // strncpy: Copy string with limited characters
     char source4[] = "Partial Copy";
-    char destination3[20];
+    char destination3[20] = {};    // zero-initialized: strncpy does not add '\0' here, so the zeros terminate the string
     strncpy(destination3, source4, 7); // Copy only the first 7 characters of source4
     cout << "Partially copied string: " << destination3 << endl;    // Partial
 

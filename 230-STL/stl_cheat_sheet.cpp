@@ -42,8 +42,8 @@ void explainVector() {
 
 	vector<pair<int, int>>vec;
 
-	v.push_back({1, 2});
-	v.emplace_back(1, 2);
+	vec.push_back({1, 2});
+	vec.emplace_back(1, 2);
 
 	// Vector of size 5 with
 	// everyone as 100
@@ -51,8 +51,7 @@ void explainVector() {
 
 	// A vector of size 5
 	// initialized with 0
-	// might take garbage value,
-	// dependent on the vector
+	// (always 0, never garbage)
 	vector<int> v(5); // {0, 0, 0, 0, 0}
 
 	vector<int> v1(5, 20); // {20, 20, 20, 20, 20}
@@ -68,7 +67,7 @@ void explainVector() {
 
 
 	it = it + 2;
-	cout << *(it) << " "; // prints 30
+	cout << *(it) << " "; // prints 40
 
 	vector<int>::iterator it = v.end();
 
@@ -194,7 +193,7 @@ void explainQueue() {
 	q.push(2); // {1, 2}
 	q.emplace(4); // {1, 2, 4}
 
-	q.back() += 5
+	q.back() += 5;
 
 	cout << q.back(); // prints 9
 
@@ -298,7 +297,9 @@ void explainMultiSet() {
 	ms.erase(ms.find(1));
 
 
-	ms.erase(ms.find(1), ms.find(1)+2);
+	// multiset iterators are bidirectional, so ms.find(1)+2 is invalid;
+	// use next() (or advance()) to move the iterator
+	ms.erase(ms.find(1), next(ms.find(1), 2));
 
 	// rest all function same as set
 }
@@ -349,7 +350,7 @@ void explainMap() {
 
 
 	auto it = mpp.find(3); // points to the position where 3 is found
-	cout << *(it).second; 
+	cout << it->second; // or (*it).second
 
 	auto it = mpp.find(5); // points to the end of the map since 5 not there
 
@@ -364,8 +365,8 @@ void explainMap() {
 	// erase, swap, size, empty, are same as above 
 
 }
-{1,2}
-{1,3}
+// {1,2}
+// {1,3}
 
 void explainMultimap() {
 	// everything same as map, only it can store multiple keys
@@ -382,7 +383,7 @@ bool comp(pair<int,int>p1, pair<int,int>p2) {
 	if(p1.second < p2.second) {
 		return true; 
 	} else if(p1.second == p2.second){
-		if(p1.first>p2.second) return true; 
+		if(p1.first>p2.first) return true; 
 	}
 	return false; 
 }
@@ -391,7 +392,7 @@ void explainExtra() {
 
 	sort(a+2, a+4); // [first, last)
 
-	sort(a, a+n, greater<int>); 
+	sort(a, a+n, greater<int>()); 
     
     pair<int,int> a[] = {{1,2}, {2, 1}, {4, 1}}; 
 
@@ -405,10 +406,10 @@ void explainExtra() {
 
 
 	int num = 7; // 111 
-	int cnt = __builtin_popcount(); 
+	int cnt = __builtin_popcount(num); 
 
 	long long num = 165786578687;
-	int cnt = __builtin_popcountll();
+	int cnt = __builtin_popcountll(num);
 
 
 	string s = "123"; 

@@ -16,6 +16,10 @@ class Stack {
             s = new T[size];
         }
 
+        ~Stack() {
+            delete[] s;
+        }
+
         void push(T x);
         T pop();
 };
@@ -33,7 +37,7 @@ void Stack<T>::push(T x) {
 
 template<class T>
 T Stack<T>::pop() {
-    T x;
+    T x{};
     if (top == -1) {
         cout<<"Stack is Empty\n";
     }

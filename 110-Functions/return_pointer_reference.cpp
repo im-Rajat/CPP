@@ -30,5 +30,7 @@ int main() {
     ref(x) = 25;
     cout << "x: " << x << endl;     // x: 25
 
+    delete[] ptr;   // free the heap array returned by arrPtr() (allocated with new[])
+
     return 0;
 }

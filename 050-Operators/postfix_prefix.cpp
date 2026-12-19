@@ -10,7 +10,7 @@ int main() {
 
     int y = 5;
     int resultY = ++y;  // Prefix increment
-    cout << y << ", " << resultY << endl;    // Now, x is 6, and resultY is 6
+    cout << y << ", " << resultY << endl;    // Now, y is 6, and resultY is 6
 
     return 0;
 }

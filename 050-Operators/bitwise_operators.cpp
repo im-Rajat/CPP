@@ -24,8 +24,8 @@ int main() {
     cout << (a >> 1) << endl;  // Output: 2 (Binary: 0010)
 
     // Right Shift (num is signed so it's Arithmetic Shift)
-    int num = -8;  // Binary: ...1111111111111000`
-    cout << (num >> 1) << endl;  // Output: ...1111111111111100 (sign bit replicated)
+    int num = -8;  // Binary: ...1111111111111000
+    cout << (num >> 1) << endl;  // Output: -4 (Binary: ...1111111111111100, sign bit replicated)
 
     return 0;
 }
