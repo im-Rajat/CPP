@@ -1,7 +1,5 @@
 # Computer Fundamentals
 
-> Called "Essential Fundamentals" in the Deep Dive course and in my old `01_Fundamentals` notes.
-
 How a computer works, number systems and their conversions, types of programming languages, compiler vs interpreter, and the operating system.
 
 ## How Computer Works
