@@ -10,7 +10,7 @@ edit_uri: edit/main/                        # Edit button opens the file on the 
 
 theme:
   name: material              # The Material for MkDocs look
-  # variant: classic          # Zensical only: keeps the old Material look. Off = Zensical's newer default style
+  # variant: classic          # Zensical only: keeps the old Material look. Off = Zensical's newer "modern" look (in use)
   features:                   # Optional theme features (a line starting with # is turned off)
     - navigation.tabs         # Top bar tabs: Home, Foundations, Core C++, OOPS, Advanced, More
     - navigation.sections     # Shows each tab's pages as a group in the left sidebar
@@ -30,15 +30,21 @@ theme:
   # Starts with the computer's own setting, then toggles: system -> light -> dark
   palette:
     - media: "(prefers-color-scheme)"          # Follow the computer's setting
+      primary: teal           # Main colour: links, selected items, header bar (via extra.css)
+      accent: amber           # Hover and highlight colour
       toggle:
         icon: material/brightness-auto
         name: Switch to light mode
     - media: "(prefers-color-scheme: light)"   # Light mode
+      primary: teal           # Main colour: links, selected items, header bar (via extra.css)
+      accent: amber           # Hover and highlight colour
       scheme: default
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"    # Dark mode
+      primary: teal           # Main colour: links, selected items, header bar (via extra.css)
+      accent: amber           # Hover and highlight colour
       scheme: slate
       toggle:
         icon: material/brightness-4
@@ -48,6 +54,7 @@ docs_dir: 'docs'              # Folder the site is built from (the workflow copi
 
 markdown_extensions:          # Extra Markdown features the notes can use
   - toc:                      # Table of contents ("On this page") built from the headings
+      title: Table of Contents  # Heading above the list on the right of each page
       permalink: true         # Link icon next to each heading, to link straight to that section
   - tables                    # Markdown tables ( | a | b | )
   - sane_lists                # Lists behave as written (numbered and bullet lists don't mix)
@@ -69,6 +76,10 @@ markdown_extensions:          # Extra Markdown features the notes can use
         - name: mermaid
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
+
+# Our own colour tweaks: teal header bar, headings, selected page, page backgrounds
+extra_css:
+  - assets/stylesheets/extra.css
 
 # Math rendering for pymdownx.arithmatex ($...$ and $$...$$)
 extra_javascript:

@@ -1,0 +1,85 @@
+/* Colour the site title, page headings and the selected page in the sidebar
+   with the primary colour from the palette in mkdocs.yml (teal right now).
+   Change the colour there, not here. */
+
+/* Header bar and tabs in the primary colour (teal), with white text,
+   like the old indigo bar. Change the colour in the palette in mkdocs.yml. */
+.md-header,
+.md-tabs {
+  background-color: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  box-shadow: none;
+}
+.md-header__title,
+.md-header__button,
+.md-tabs__link,
+.md-source,
+.md-search__input::placeholder {
+  color: var(--md-primary-bg-color);
+}
+/* Search box: a slightly darker teal so it stands out on the bar */
+.md-search__form {
+  background-color: rgba(0, 0, 0, 0.18);
+  color: var(--md-primary-bg-color);
+}
+.md-search__input,
+.md-search__icon {
+  color: var(--md-primary-bg-color);
+}
+
+/* Page headings: h1 (page title) to h6 */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+  color: var(--md-primary-fg-color);
+}
+
+/* Selected page in the left sidebar and Table of contents */
+.md-nav__link--active,
+.md-nav__item .md-nav__link--active code {
+  color: var(--md-primary-fg-color);
+  background: color-mix(in srgb, var(--md-primary-fg-color) 10%, transparent);
+}
+
+/* Dark mode: a lighter teal is easier to read on black */
+[data-md-color-scheme="slate"] .md-typeset h1,
+[data-md-color-scheme="slate"] .md-typeset h2,
+[data-md-color-scheme="slate"] .md-typeset h3,
+[data-md-color-scheme="slate"] .md-typeset h4,
+[data-md-color-scheme="slate"] .md-typeset h5,
+[data-md-color-scheme="slate"] .md-typeset h6,
+[data-md-color-scheme="slate"] .md-nav__link--active {
+  color: var(--md-primary-fg-color--light);
+}
+
+/* Page background colours.
+   Light mode: a very light teal-grey instead of pure white.
+   The --light/--lighter/--lightest values are the same colour, more see-through
+   (used by the header and other overlays). */
+[data-md-color-scheme="default"] {
+  --md-default-bg-color:           #f6faf9;
+  --md-default-bg-color--light:    #f6faf9b3;
+  --md-default-bg-color--lighter:  #f6faf94d;
+  --md-default-bg-color--lightest: #f6faf91f;
+  --md-code-bg-color:              #e9f2f0;   /* code blocks */
+  --md-code-bg-color--light:       #e9f2f0b3;
+  --md-code-bg-color--lighter:     #e9f2f04d;
+}
+
+/* Dark mode: the dark colours are built from one hue (0-360).
+   190 gives a dark teal-blue instead of plain black; 230 is navy, 260 is purple. */
+[data-md-color-scheme="slate"] {
+  --md-hue: 190;
+  /* Lighter than the theme's near-black (5%). Raise the last-but-one number (14%)
+     for a lighter page, lower it for a darker one. */
+  --md-default-bg-color:           hsla(var(--md-hue), 15%, 14%, 1);
+  --md-default-bg-color--light:    hsla(var(--md-hue), 15%, 14%, 0.54);
+  --md-default-bg-color--lighter:  hsla(var(--md-hue), 15%, 14%, 0.26);
+  --md-default-bg-color--lightest: hsla(var(--md-hue), 15%, 14%, 0.07);
+  --md-code-bg-color:              hsla(var(--md-hue), 18%, 19%, 1);   /* code blocks */
+  --md-code-bg-color--light:       hsla(var(--md-hue), 18%, 19%, 0.9);
+  --md-code-bg-color--lighter:     hsla(var(--md-hue), 18%, 19%, 0.54);
+}
