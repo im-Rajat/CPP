@@ -40,14 +40,6 @@ Topic-wise C++ notes. Every topic has **one** note that combines what I learned 
 - [Resources](950-Resources/README.md): reference card, coding patterns
 - [Archived](000-Archived/README.md): raw course material and archived OneNote/PDF notes
 
-## How to add new notes
-
-1. Learned something new? Find its **topic** in the table above, wherever you learned it.
-2. Add it to that topic's `README.md` in the right section. If a section already covers it, extend that section; don't write a second copy.
-3. Put runnable examples (`.cpp`) directly in the topic folder, next to its `README.md`, and diagrams in `images/`. List new code files under **Code Files**.
-4. Add where you learned it under the topic's **Sources** section.
-5. New topic? Create a folder with a number between its neighbours (for example `085-Smart-Pointers`), then add it to this table and to `nav` in `mkdocs.yml`.
-
 ## Sources
 
 - [Deep Dive in C++ (Udemy)](https://www.udemy.com/course/cpp-deep-dive/): see [000-Archived/Deep-Dive-in-CPP](000-Archived/Deep-Dive-in-CPP/README.md) for the section → topic map
