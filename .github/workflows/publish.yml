@@ -23,24 +23,14 @@ jobs:
       # Download the repo onto the build machine
       - uses: actions/checkout@v4
       
-      # Install Python (MkDocs is a Python tool)
+      # Install Python (Zensical is installed with pip)
       - uses: actions/setup-python@v5
         with:
           python-version: 3.x
           
-      # Cache key that changes once a week, so the cache below is refreshed weekly
-      - run: echo "cache_id=$(date --utc '+%V')" >> $GITHUB_ENV 
-      
-      # Reuse files from earlier builds to make the build faster
-      - uses: actions/cache@v4
-        with:
-          key: mkdocs-material-${{ env.cache_id }}
-          path: .cache
-          restore-keys: |
-            mkdocs-material-
-            
-      # Versions are capped so a future MkDocs 2.0 (which Material does not support) can't break the site
-      - run: pip install "mkdocs<2" "mkdocs-material<10"
+      # No build cache: Zensical's docs say not to use one in CI yet
+      # Zensical is still before 1.0, so it is capped to the tested 0.1.x versions
+      - run: pip install "zensical<0.2"
       
       # Retaining our folder hack to keep the root directory clean
       # Course_Files (instructor material from the Udemy course), OneNote notebooks and videos
@@ -53,9 +43,9 @@ jobs:
             --exclude='Course_Files' --exclude='*.one' --exclude='*.mp4' --exclude='HOW-TO-ADD-NOTES.md' \
             ./ docs/
           
-      # Build the static HTML files into the default 'site/' folder.
-      # --strict stops the build if a link or image is broken, instead of publishing it.
-      - run: mkdocs build --strict
+      # Build the static HTML files into the default 'site/' folder (Zensical reads mkdocs.yml).
+      # --clean starts from an empty cache; --strict stops the build if a link or image is broken.
+      - run: zensical build --clean --strict
       
       # Package the 'site/' folder into an artifact
       - name: Upload artifact
