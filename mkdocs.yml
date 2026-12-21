@@ -1,36 +1,56 @@
-site_name: Rajat's C++ Notes
-site_url: https://im-rajat.github.io/CPP/
+site_name: Rajat's C++ Notes                # Name shown in the header and browser tab
+site_url: https://im-rajat.github.io/CPP/   # Address of the live website
+# One-line description that search engines (Google etc.) show for the site
+site_description: Topic-wise C++ notes, from computer basics to OOPS, STL and Modern C++, with runnable examples.
+
+# GitHub link in the header and the Edit button on every page
+repo_url: https://github.com/im-Rajat/CPP   # GitHub repo the header link points to
+repo_name: im-Rajat/CPP                     # Text shown next to the GitHub icon
+edit_uri: edit/main/                        # Edit button opens the file on the main branch
 
 theme:
-  name: material
-  features:
-    - navigation.tabs
-    - navigation.sections
-    - navigation.top
+  name: material              # The Material for MkDocs look
+  features:                   # Optional theme features (a line starting with # is turned off)
+    - navigation.tabs         # Top bar tabs: Home, Foundations, Core C++, OOPS, Advanced, More
+    - navigation.sections     # Shows each tab's pages as a group in the left sidebar
+    - navigation.top          # "Back to top" button when you scroll up on a long page
     - navigation.instant      # Prevents full page reloads
     # - navigation.indexes    # Off: every page is README.md, so it hid the first page of each section
     # - navigation.tracking     # Updates the URL hash as you scroll
-    - search.suggest
-    - search.highlight
+    - navigation.footer       # Previous / Next buttons at the bottom of each page
+    - toc.follow              # "On this page" list scrolls along with the page
+    - search.suggest          # Suggests the rest of the word as you type in search
+    - search.highlight        # Highlights the searched words on the page you open
+    - search.share            # Button to copy a link to the current search
     - content.code.copy       # Critical for your C++/Java notes
+    - content.action.edit     # Edit button that opens the page's README on GitHub
   
   # Adds a Light/Dark mode toggle (Developers expect this)
+  # Starts with the computer's own setting, then toggles: system -> light -> dark
   palette:
-    - scheme: default
+    - media: "(prefers-color-scheme)"          # Follow the computer's setting
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"   # Light mode
+      scheme: default
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
-    - scheme: slate
+    - media: "(prefers-color-scheme: dark)"    # Dark mode
+      scheme: slate
       toggle:
         icon: material/brightness-4
-        name: Switch to light mode
+        name: Switch to system preference
 
-docs_dir: 'docs'
+docs_dir: 'docs'              # Folder MkDocs builds from (the workflow copies the notes into it)
 
-markdown_extensions:
-  - tables
-  - sane_lists
-  - admonition
+markdown_extensions:          # Extra Markdown features the notes can use
+  - toc:                      # Table of contents ("On this page") built from the headings
+      permalink: true         # Link icon next to each heading, to link straight to that section
+  - tables                    # Markdown tables ( | a | b | )
+  - sane_lists                # Lists behave as written (numbered and bullet lists don't mix)
+  - admonition                # Note / warning boxes: !!! note "Title"
   - attr_list                 # Allows you to resize images directly in markdown: ![img](file.png){ width="300" }
   - md_in_html                # Allows markdown to work inside raw HTML tags
   - pymdownx.details          # Creates collapsible dropdown sections
@@ -38,22 +58,23 @@ markdown_extensions:
   - pymdownx.tasklist:        # Checkboxes for to-do lists
       custom_checkbox: true
   - pymdownx.highlight:       # The actual syntax highlighting engine
-      anchor_linenums: true
-      line_spans: __span
-      pygments_lang_class: true
+      anchor_linenums: true   # Line numbers (when shown) can be linked to
+      line_spans: __span      # Wraps each code line so single lines can be highlighted
+      pygments_lang_class: true   # Adds the language name (cpp, etc.) to the code block
   - pymdownx.arithmatex:      # Renders complex math and Big-O notation
-      generic: true
+      generic: true           # Leaves math for MathJax (below) to draw
   - pymdownx.superfences:     # Required for complex code blocks and mermaid diagrams
-      custom_fences:
+      custom_fences:          # ```mermaid blocks are drawn as diagrams, not shown as code
         - name: mermaid
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
 
 # Math rendering for pymdownx.arithmatex ($...$ and $$...$$)
 extra_javascript:
-  - assets/javascripts/mathjax.js
-  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+  - assets/javascripts/mathjax.js                      # MathJax settings (and redraw after instant page changes)
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js   # MathJax itself, loaded from the web
 
+# Website menu: tabs, and the pages inside each tab, in this order
 nav:
   - Home: README.md
   - Foundations:
