@@ -10,6 +10,7 @@ edit_uri: edit/main/                        # Edit button opens the file on the 
 
 theme:
   name: material              # The Material for MkDocs look
+  # variant: classic          # Zensical only: keeps the old Material look. Off = Zensical's newer default style
   features:                   # Optional theme features (a line starting with # is turned off)
     - navigation.tabs         # Top bar tabs: Home, Foundations, Core C++, OOPS, Advanced, More
     - navigation.sections     # Shows each tab's pages as a group in the left sidebar
@@ -43,7 +44,7 @@ theme:
         icon: material/brightness-4
         name: Switch to system preference
 
-docs_dir: 'docs'              # Folder MkDocs builds from (the workflow copies the notes into it)
+docs_dir: 'docs'              # Folder the site is built from (the workflow copies the notes into it)
 
 markdown_extensions:          # Extra Markdown features the notes can use
   - toc:                      # Table of contents ("On this page") built from the headings
