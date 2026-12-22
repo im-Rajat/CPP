@@ -101,8 +101,16 @@ When a program runs, the **Main Memory (RAM)** is logically divided into section
     - The values of these variables are initialized to zero during program startup.
 
 ```cpp
-int initializedVariable = 42;   // Goes to the Initialized Data Section
-int uninitializedVariable;      // Goes to the BSS Section
+int totalStudents = 50;         // global with a value      -> Initialized Data Section
+int attendanceCount;            // global without a value   -> BSS Section (starts as 0)
+
+int main() {                    // the machine code of main -> Code Section
+    int marks = 90;             // local variable           -> Stack
+    static int callCount = 0;   // static variable          -> Initialized Data Section
+    int *ratings = new int(5);  // pointer ratings -> Stack, the int it points to -> Heap
+    const char *grade = "A";    // pointer grade -> Stack, the text "A" -> read-only data
+    delete ratings;             // free the Heap memory
+}
 ```
 
 <img src="images/main_memory.png" alt="Main Memory" width="400">

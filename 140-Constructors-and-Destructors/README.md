@@ -81,11 +81,190 @@ public:
 
 - The problem with the copy constructor is if there is a direct memory allocation done by an object, then the copy constructor may not create a new memory for it; it will point on the same memory.
 - We have to be careful with this type of thing.
+- The copy constructor made by the compiler copies the pointer, not the memory it points to. This is a **shallow copy**.
+- Both objects now use the same memory, so changing one changes the other, and when both are destroyed the same memory is deleted twice (crash).
+- The objects `originalBox` and `copiedBox` are on the **stack**. The `int` made by `new` is on the **heap** (see [Heap Memory](../090-Pointers-and-References/README.md#heap-memory)). Shallow copy copies only the pointer, so both point to one block.
+
+```
+Shallow copy:
+
+STACK                          HEAP
+originalBox [ data ] ──────┐
+                           ├────► [ 10 ]   (one block, shared)
+copiedBox   [ data ] ──────┘
+```
 
 ### Deep Copy Constructor
 
 - We need to copy everything.
 - Our copy constructor should create new memory and point to it, instead of just pointing to the memory of the object that passed.
+
+```cpp
+class Box {
+public:
+    int *data;
+    Box(int v) { data = new int(v); }
+    Box(const Box &other) { data = new int(*other.data); }   // new memory, copy the value
+    ~Box() { delete data; }
+};
+```
+
+```
+Deep copy:
+
+STACK                          HEAP
+originalBox [ data ] ─────────► [ 10 ]
+copiedBox   [ data ] ─────────► [ 10 ]   (own block each)
+```
+
+### Copy Assignment
+
+- Constructor is for a **new** object. Assignment is for an object that **already exists**, so it already owns memory.
+
+```cpp
+Box originalBox(10);
+Box copiedBox = originalBox;     // copiedBox is new            -> copy constructor
+Box copyTargetBox(5);
+copyTargetBox = originalBox;     // copyTargetBox already exists -> copy assignment
+```
+
+- In copy assignment we must free the old memory first, otherwise it leaks.
+
+```cpp
+Box& operator=(const Box &other) {
+    if (this != &other) {             // guard for originalBox = originalBox
+        delete data;                  // free our old memory
+        data = new int(*other.data);  // new memory, copy the value
+    }
+    return *this;                     // so that boxOne = boxTwo = originalBox works
+}
+```
+
+```
+copyTargetBox = originalBox;
+Before:  copyTargetBox.data ──► [ 5 ]    originalBox.data ──► [ 10 ]
+After:   copyTargetBox.data ──► [ 10 ]   originalBox.data ──► [ 10 ]   ([ 5 ] is freed)
+```
+
+**Why `Box&` and not `Box`?**
+
+- `operator=` returns the object itself (`*this`) by reference.
+- If it returned `Box` by value, every `copyTargetBox = originalBox;` would make one extra copy (copy constructor runs), even if we ignore the result.
+- With `Box&`, chaining `boxOne = boxTwo = originalBox;` works, same as `int`.
+- Constructors have no return type, so this is only for `operator=`.
+
+## Move Constructor and Move Assignment (C++11)
+
+- Copying a big object makes a full new copy of its data. If the source is a temporary object, that copy is wasted, because the temporary is destroyed right after.
+- **Move:** take the pointer of the temporary object instead of copying the data, and leave the old object empty (`nullptr`). Only 2 pointers change, so it is fast.
+- **Move semantics** is the name of this idea. Move constructor and move assignment are the 2 functions that do it.
+- Move constructor is for a new object. Move assignment is for an existing object, so it frees its old memory first (same as copy assignment).
+- Don't make them `const`, because we change `other`.
+- It uses an rvalue reference `&&` (see [lvalue and rvalue](../090-Pointers-and-References/README.md#lvalue-and-rvalue-c11)).
+
+```cpp
+// Move Constructor (add to the Box class above)
+Box(Box &&other) noexcept {
+    data = other.data;       // take the pointer
+    other.data = nullptr;    // leave the old object empty
+}
+
+// Move Assignment
+Box& operator=(Box &&other) noexcept {
+    if (this != &other) {
+        delete data;             // free what we own now
+        data = other.data;
+        other.data = nullptr;
+    }
+    return *this;
+}
+```
+
+```
+Before move:   other.data ──► [ 10 ]      data = ?
+After move:    other.data = nullptr       data ──► [ 10 ]   (same block, nothing copied)
+```
+
+### std::move
+
+- `std::move` does not move anything. It only converts an lvalue into an rvalue, so the move constructor gets called.
+- After `std::move(originalBox)`, don't use `originalBox` again (it is empty), except to assign it a new value.
+
+```cpp
+Box originalBox(10);
+Box copiedBox = originalBox;              // copy (originalBox is an lvalue)
+Box movedBox = std::move(originalBox);    // move (originalBox is empty now)
+```
+
+- Compiler already moves for us when we return a local object or pass a temporary, like `return Box(5);`.
+
+### Why noexcept?
+
+- `noexcept` is a promise that the function will not throw an exception.
+- A move only copies a pointer and sets another to `nullptr`, there is no `new`, so it can't fail. Copy constructor does `new` (can throw), so it is not `noexcept`.
+- When a `vector` grows, it carries all elements to a new bigger block.
+    - Copy: if something throws halfway, old elements are still safe, so it can just throw the new block away.
+    - Move: if it throws halfway, some old elements are already emptied and can't be restored.
+- So `vector` moves the elements only if our move constructor is `noexcept`, otherwise it copies them (slow, and no warning).
+- If a `noexcept` function throws anyway, the program ends (`std::terminate`).
+
+### Which one runs
+
+```cpp
+Box originalBox(10);
+Box copiedBox = originalBox;                // copy constructor
+Box copyTargetBox(1);
+copyTargetBox = originalBox;                // copy assignment
+Box movedBox = std::move(originalBox);      // move constructor
+Box moveTargetBox(2);
+moveTargetBox = std::move(copiedBox);       // move assignment
+```
+
+| | New object | Existing object |
+|---|---|---|
+| **Source is an lvalue (has a name)** | copy constructor | copy assignment |
+| **Source is an rvalue (temporary or `std::move`)** | move constructor | move assignment |
+
+## Rule of 0, 3 and 5
+
+- A class that owns a resource (like heap memory) needs 5 special functions: destructor, copy constructor, copy assignment, move constructor, move assignment.
+- These rules say which of them we must write.
+
+### Rule of 3
+
+- If we write any one of **destructor, copy constructor, copy assignment**, we almost certainly need all three.
+- Reason: all three deal with the same memory. Destructor frees it, so copy must make new memory (deep copy), in constructor and in assignment too.
+- If we write only a destructor, the compiler's copy is shallow, and both objects delete the same memory (crash).
+
+### Rule of 5 (C++11)
+
+- Rule of 3 + **move constructor** + **move assignment**.
+- The class works with only 3, but it copies even temporaries (slow). The 2 move functions make it fast.
+- The compiler does not create them for us if we write a destructor or a copy function, so everything silently copies.
+- If we write a move function, the compiler deletes the copy functions, so we must write them.
+- So write all 5 together, don't mix.
+
+### Rule of 0
+
+- Best: write **none** of the 5. Don't own raw memory, let the members manage themselves.
+- `vector`, `string`, `unique_ptr` already follow the rule of 5, so the compiler's copy, move and destructor are correct.
+
+```cpp
+class Box {
+    std::vector<int> data;      // vector owns the memory
+public:
+    Box(int v) : data{v} {}
+    // no destructor, copy or move written, all correct
+};
+```
+
+| Rule | We write | When |
+|---|---|---|
+| **0** | nothing | Members manage themselves (`vector`, `string`, `unique_ptr`). Use this by default. |
+| **3** | destructor, copy constructor, copy assignment | Class owns a raw resource, code before C++11 |
+| **5** | those 3 + move constructor, move assignment | Class owns a raw resource and we want speed |
+
+- `= default` asks the compiler to make the normal one. `= delete` says it can't be used, e.g. `Box(const Box &) = delete;` means the class can't be copied (like `unique_ptr`).
 
 ## C++11: In-Class Initializer & Delegation of Constructors
 
@@ -318,6 +497,8 @@ int main() {
 - [without_constructor.cpp](without_constructor.cpp) – `Rectangle` with private data, setters/getters, `area()` and `perimeter()` but no user-defined constructor, so `length`/`breadth` stay uninitialized and `area()` prints a garbage value (why we need constructors)
 - [constructors.cpp](constructors.cpp) – `Rectangle` with one constructor using default arguments `Rectangle(int l = 1, int b = 1)` (replacing the commented-out non-parameterized + parameterized pair), a copy constructor (`r4` copies `r2`), setters/getters, `perimeter()` and a destructor
 - [destructor.cpp](destructor.cpp) – `Demo` class: a local object is destroyed when `fun()` ends; a heap object is destroyed only when `delete p` is called.
+- [shallow_deep_copy.cpp](shallow_deep_copy.cpp) – `Box` owns an `int` on the heap; the copy constructor makes a deep copy, so changing `b` does not change `a`
+- [copy_and_move.cpp](copy_and_move.cpp) – `Box` with constructor, copy constructor, copy assignment, move constructor, move assignment and destructor, each printing its name; the 4 calls from the table, and `std::move` leaves the source with `nullptr`
 - [virtual_destructor.cpp](virtual_destructor.cpp) – `Base` with a `virtual` destructor and `Derived`; shows the construction/destruction order for a local `Derived` object and for `delete` through a `Base*`.
 
 ## Sources

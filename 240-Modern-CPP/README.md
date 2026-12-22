@@ -10,6 +10,8 @@ Modern C++ features are kept with the topic they belong to. This page is the ind
 | `nullptr` | Type-safe null pointer | [Pointers & References](../090-Pointers-and-References/README.md#null-pointers) |
 | Smart pointers (`unique_ptr`, `shared_ptr`, `weak_ptr`) | Automatic memory management | [Pointers & References](../090-Pointers-and-References/README.md#smart-pointers-c11) |
 | Range-based `for` loop | Iterate over arrays/containers | [Loops](../070-Loops/README.md), [Arrays](../080-Arrays/README.md) |
+| rvalue reference (`&&`) | Reference that binds to temporary values, used for move semantics | [Pointers & References](../090-Pointers-and-References/README.md#lvalue-and-rvalue-c11) |
+| Move semantics (`std::move`) | Move constructor / move assignment take a temporary's data instead of copying | [Constructors & Destructors](../140-Constructors-and-Destructors/README.md#move-constructor-and-move-assignment-c11) |
 | Lambda expressions | Unnamed (inline) functions | [Functions](../110-Functions/README.md#lambda-expressions-c11) |
 | `using` type alias | `using RajatInteger = int;`, a newer way to write `typedef` | [Data Types & Variables](../040-Data-Types-and-Variables/README.md#typedef) |
 | Brace (uniform) initialization | `int c {10};` | [Data Types & Variables](../040-Data-Types-and-Variables/README.md#declaration-and-initialization) |

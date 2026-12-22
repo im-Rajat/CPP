@@ -593,12 +593,51 @@ int *&z = y;  // z is a reference to the pointer y
 // Changing where z points will change where y points.
 ```
 
+## lvalue and rvalue (C++11)
+
+- **lvalue:** has a name and an address, and stays after the line ends. Example: `x`, `arr[2]`.
+- **rvalue:** a temporary value with no name, gone at the end of the line. Example: `10`, `x + 5`, value returned by a function.
+- Easy test: if we can take its address with `&`, it is an lvalue. `&x` works, `&(x + 5)` gives error.
+
+```cpp
+int x = 10;     // x is an lvalue, 10 is an rvalue
+int y = x + 5;  // x + 5 is an rvalue (a temporary)
+```
+
+### lvalue reference vs rvalue reference
+
+- `int &r` is an **lvalue reference**, it can bind to lvalues only.
+- `int &&r` is an **rvalue reference**, it can bind to rvalues only.
+- `const int &r` is the exception, it can bind to both.
+
+```cpp
+int x = 10;
+int &r1 = x;         // ok
+// int &r2 = 10;     // error, can't bind lvalue reference to rvalue
+int &&r3 = 10;       // ok
+// int &&r4 = x;     // error, x is an lvalue
+const int &r5 = 10;  // ok, const reference can bind to both
+```
+
+- An rvalue reference variable has a name, so inside the function it is itself an lvalue.
+- Why we need `&&`: the code can know "this is a temporary which will be destroyed, so I can take its data instead of copying it". This is used in [move semantics](../140-Constructors-and-Destructors/README.md#move-constructor-and-move-assignment-c11).
+
+```cpp
+void f(int &x)  { cout << "lvalue"; }
+void f(int &&x) { cout << "rvalue"; }
+
+int a = 1;
+f(a);   // lvalue
+f(5);   // rvalue
+```
+
 ## Code Files
 
 - [pointers.cpp](pointers.cpp) – pointer declaration, initialization, dereferencing, modifying a value through a pointer, and `sizeof` of pointers
 - [pointer_arithmetic.cpp](pointer_arithmetic.cpp) – pointer increment/decrement, offsets and negative indexing (`p[-2]`) on arrays
 - [reference.cpp](reference.cpp) – references as aliases, updating through a reference, and a reference to a pointer
 - [smart_pointers.cpp](smart_pointers.cpp) – `unique_ptr<Rectangle>` with ownership moved by `std::move`, and two `shared_ptr` sharing one object (`use_count()` is 2).
+
 
 ## Sources
 

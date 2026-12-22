@@ -254,6 +254,7 @@ graph TD
 
 - Mostly we make the functions as R values, but we can make it as L value using references. (R value = right side of `=`, L value = left side of `=`)
 - *Example:* `fun(x) = 25;` (Only possible if `fun` returns by reference).
+- More on lvalue and rvalue: [Pointers & References](../090-Pointers-and-References/README.md#lvalue-and-rvalue-c11).
 
     ```cpp
     int& ref(int &a) {
