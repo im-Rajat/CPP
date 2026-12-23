@@ -3,40 +3,6 @@
   max-width: min(79rem, calc(100vw - 4rem));   /* never wider than the window minus a small margin on each side */
 }
 
-/* Table of Contents button (added by toc-toggle.js) */
-.toc-toggle {
-  display: none;              /* hidden on small screens, where the Table of Contents is already hidden */
-  align-items: center;
-  justify-content: center;
-  width: 2rem;
-  height: 2rem;
-  margin: 0 0.4rem;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  background: transparent;
-  color: inherit;
-  cursor: pointer;
-}
-.toc-toggle:hover {
-  background: color-mix(in srgb, currentColor 15%, transparent);   /* works on a white or a dark header */
-}
-.toc-toggle svg {
-  width: 1.3rem;
-  height: 1.3rem;
-  fill: currentColor;
-}
-@media screen and (min-width: 76.25em) {
-  .toc-toggle {
-    display: inline-flex;
-  }
-}
-
-/* When the button was clicked: hide the Table of Contents, the notes get more width */
-html.toc-hidden .md-sidebar--secondary {
-  display: none;
-}
-
 /* ---------- Colours ---------- */
 
 /* Page headings and the selected page in the menu use the teal (primary) colour,
@@ -100,33 +66,4 @@ html.toc-hidden .md-sidebar--secondary {
 }
 .md-tabs {
   background-color: color-mix(in srgb, var(--md-primary-fg-color) 6%, transparent);
-}
-
-/* ---------- Table of Contents: click the title to hide, click the pill to show ---------- */
-
-.md-sidebar--secondary .md-nav__title {
-  cursor: pointer;
-}
-.md-sidebar--secondary .md-nav__title::after {
-  content: " \00d7";          /* a small x after "Table of Contents" */
-  opacity: 0.6;
-}
-.toc-show {
-  display: none;
-}
-@media screen and (min-width: 76.25em) {
-  html.toc-hidden .toc-show {
-    display: block;
-    position: fixed;
-    top: 11rem;
-    right: 0;
-    z-index: 3;
-    padding: 0.5rem 0.8rem;
-    border: 0;
-    border-radius: 0.4rem 0 0 0.4rem;
-    background: var(--md-primary-fg-color);
-    color: var(--md-primary-bg-color);
-    font-size: 0.65rem;
-    cursor: pointer;
-  }
 }
