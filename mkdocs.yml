@@ -8,6 +8,17 @@ repo_url: https://github.com/im-Rajat/CPP   # GitHub repo the header link points
 repo_name: im-Rajat/CPP                     # Text shown next to the GitHub icon
 edit_uri: edit/main/                        # Edit button opens the file on the main branch
 
+# Footer at the bottom of every page: my name and links
+copyright: Copyright &copy; Rajat Kumar        # Text shown at the bottom of every page
+extra:
+  social:                                      # Icons shown at the bottom of every page
+    - icon: fontawesome/brands/github
+      link: https://github.com/im-Rajat/
+      name: GitHub
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/imRajat/
+      name: LinkedIn
+
 theme:
   name: material              # The Material for MkDocs look
   # variant: classic          # Zensical only: the old Material look. Off = Zensical's newer "modern" look (in use)
@@ -30,20 +41,20 @@ theme:
   # Starts with the computer's own setting, then toggles: system -> light -> dark
   palette:
     - media: "(prefers-color-scheme)"          # Follow the computer's setting
-      primary: teal           # Main colour: header bar, tabs, links
+      primary: blue           # Main colour (exact shade is set in extra.css: C++ logo blue)
       accent: amber           # Hover and highlight colour
       toggle:
         icon: material/brightness-auto
         name: Switch to light mode
     - media: "(prefers-color-scheme: light)"   # Light mode
-      primary: teal           # Main colour: header bar, tabs, links
+      primary: blue           # Main colour (exact shade is set in extra.css: C++ logo blue)
       accent: amber           # Hover and highlight colour
       scheme: default
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"    # Dark mode
-      primary: teal           # Main colour: header bar, tabs, links
+      primary: blue           # Main colour (exact shade is set in extra.css: C++ logo blue)
       accent: amber           # Hover and highlight colour
       scheme: slate
       toggle:
@@ -77,7 +88,7 @@ markdown_extensions:          # Extra Markdown features the notes can use
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
 
-# Our own colour and layout tweaks: wider page, teal headings, tinted backgrounds, teal top
+# Our own colour and layout tweaks: wider page, blue headings, tinted backgrounds, blue top
 extra_css:
   - assets/stylesheets/extra.css       # (colour of the whole site comes from primary / accent in the palette above)
 
