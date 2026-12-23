@@ -10,7 +10,7 @@ edit_uri: edit/main/                        # Edit button opens the file on the 
 
 theme:
   name: material              # The Material for MkDocs look
-  variant: classic            # Zensical only: the Material look (colored header bar). Off = Zensical's newer "modern" look
+  # variant: classic          # Zensical only: the old Material look. Off = Zensical's newer "modern" look (in use)
   features:                   # Optional theme features (a line starting with # is turned off)
     - navigation.tabs         # Top bar tabs: Home, Foundations, Core C++, OOPS, Advanced, More
     - navigation.sections     # Shows each tab's pages as a group in the left sidebar
@@ -77,8 +77,13 @@ markdown_extensions:          # Extra Markdown features the notes can use
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
 
+# Our own colour and layout tweaks: wider page, teal headings, tinted backgrounds, teal top
+extra_css:
+  - assets/stylesheets/extra.css       # (colour of the whole site comes from primary / accent in the palette above)
+
 # Math rendering for pymdownx.arithmatex ($...$ and $$...$$)
 extra_javascript:
+  - assets/javascripts/toc-toggle.js                   # Button to hide / show the Table of Contents
   - assets/javascripts/mathjax.js                      # MathJax settings (and redraw after instant page changes)
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js   # MathJax itself, loaded from the web
 
