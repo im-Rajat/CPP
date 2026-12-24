@@ -99,16 +99,21 @@ When a program runs, the **Main Memory (RAM)** is logically divided into section
 - **Uninitialized Data Section (BSS - Block Started by Symbol) :**
     - Holds uninitialized global and static variables.
     - The values of these variables are initialized to zero during program startup.
+- **Read-only Data Section (`.rodata`) :**
+    - Holds string literals (like `"A"`) and usually `const` global variables.
+    - These values can't be changed. Changing them is undefined behavior (usually a crash).
+    - It sits next to the Code Section; both are read-only.
 
 ```cpp
 int totalStudents = 50;         // global with a value      -> Initialized Data Section
 int attendanceCount;            // global without a value   -> BSS Section (starts as 0)
+const int maxMarks = 100;       // const global             -> Read-only Data Section
 
 int main() {                    // the machine code of main -> Code Section
     int marks = 90;             // local variable           -> Stack
     static int callCount = 0;   // static variable          -> Initialized Data Section
     int *ratings = new int(5);  // pointer ratings -> Stack, the int it points to -> Heap
-    const char *grade = "A";    // pointer grade -> Stack, the text "A" -> read-only data
+    const char *grade = "A";    // pointer grade -> Stack, the text "A" -> Read-only Data Section
     delete ratings;             // free the Heap memory
 }
 ```

@@ -25,6 +25,20 @@
       pre: true,
       nameAfter: { "class": "t", "struct": "t", "enum": "t", "namespace": "t", "union": "t" }
     },
+    java: {
+      keywords: set("abstract assert break case catch class const continue default do else enum extends final finally " +
+        "for goto if implements import instanceof interface native new package private protected public return " +
+        "static strictfp super switch synchronized this throw throws transient try volatile while var record"),
+      types: set("boolean byte char double float int long short void String Integer Long Double Float Boolean " +
+        "Character Byte Short Object Number List ArrayList LinkedList Map HashMap TreeMap Set HashSet TreeSet " +
+        "Queue Deque Stack Optional Scanner Thread Runnable Exception RuntimeException Math StringBuilder"),
+      constants: set("true false null"),
+      builtins: set("System out err in println print printf main length size get put add remove equals " +
+        "hashCode toString valueOf"),
+      comment: "//[^\\n]*|/\\*[\\s\\S]*?\\*/",
+      decorator: true,
+      nameAfter: { "class": "t", "interface": "t", "enum": "t", "record": "t", "extends": "t", "implements": "t", "new": "t" }
+    },
     py: {
       keywords: set("and as assert async await break class continue def del elif else except finally for from " +
         "global if import in is lambda nonlocal not or pass raise return try while with yield"),
@@ -39,7 +53,7 @@
       nameAfter: { "def": "f", "class": "t" }
     }
   };
-  var EXT = { py: "py", cpp: "cpp", cc: "cpp", cxx: "cpp", c: "cpp", h: "cpp", hpp: "cpp", java: "cpp" };
+  var EXT = { py: "py", cpp: "cpp", cc: "cpp", cxx: "cpp", c: "cpp", h: "cpp", hpp: "cpp", java: "java" };
 
   function pattern(L) {
     return new RegExp(

@@ -2,7 +2,7 @@
    It has its own file, so a browser that cached an older extra.css still gets these styles. */
 
 .code-popup {
-  width: auto;                               /* as wide as the code needs ... */
+  width: fit-content;                        /* as wide as the code needs ... */
   min-width: min(520px, 92vw);
   max-width: min(900px, 94vw);               /* ... but not wider than this (long lines scroll sideways) */
   max-height: 72vh;
