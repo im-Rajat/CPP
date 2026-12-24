@@ -1,9 +1,11 @@
-/* The popup that shows a code file (assets/javascripts/code-popup.js).
+/* The popup that shows a .py file (assets/javascripts/code-popup.js).
    It has its own file, so a browser that cached an older extra.css still gets these styles. */
 
 .code-popup {
-  width: min(70rem, 94vw);
-  max-height: 88vh;
+  width: auto;                               /* as wide as the code needs ... */
+  min-width: min(520px, 92vw);
+  max-width: min(900px, 94vw);               /* ... but not wider than this (long lines scroll sideways) */
+  max-height: 72vh;
   padding: 0;
   border: 1px solid var(--md-default-fg-color--lightest);
   border-radius: 0.5rem;
@@ -15,7 +17,7 @@
 .code-popup[open] { display: flex; flex-direction: column; }
 .code-popup__bar {
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-  padding: 0.6rem 1rem;
+  padding: 0.45rem 0.9rem;
   border-bottom: 1px solid var(--md-default-fg-color--lightest);
   border-top: 4px solid var(--md-primary-fg-color);
 }
@@ -44,7 +46,7 @@
 .code-popup__code {
   margin: 0; padding: 1rem 1rem 1rem 0; overflow: auto;
   background: var(--md-code-bg-color);
-  font-size: 0.72rem; line-height: 1.55; tab-size: 4;
+  font-size: 0.68rem; line-height: 1.5; tab-size: 4;
   counter-reset: pyline;
 }
 .code-popup__code code { white-space: pre; background: none; color: var(--md-code-fg-color); }
