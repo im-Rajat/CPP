@@ -1,0 +1,77 @@
+/* The popup that shows a code file (assets/javascripts/code-popup.js).
+   It has its own file, so a browser that cached an older extra.css still gets these styles. */
+
+.code-popup {
+  width: min(70rem, 94vw);
+  max-height: 88vh;
+  padding: 0;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.5rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.35);
+}
+.code-popup::backdrop { background: rgba(0, 0, 0, 0.55); }
+.code-popup[open] { display: flex; flex-direction: column; }
+.code-popup__bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  border-top: 4px solid var(--md-primary-fg-color);
+}
+.code-popup__buttons { display: flex; gap: 0.5rem; align-items: center; }
+.code-popup__buttons button,
+.code-popup__buttons a {
+  font: inherit; font-size: 0.7rem; cursor: pointer;
+  padding: 0.25rem 0.7rem; border-radius: 0.3rem;
+  border: 1px solid var(--md-primary-fg-color);
+  background: transparent; color: var(--md-primary-fg-color);
+}
+.code-popup__buttons button:hover,
+.code-popup__buttons a:hover { background: var(--md-primary-fg-color); color: #fff; }
+[data-md-color-scheme="slate"] .code-popup__buttons button,
+[data-md-color-scheme="slate"] .code-popup__buttons a {
+  border-color: var(--md-primary-fg-color--light);
+  color: var(--md-primary-fg-color--light);
+}
+[data-md-color-scheme="slate"] .code-popup__buttons button:hover,
+[data-md-color-scheme="slate"] .code-popup__buttons a:hover {
+  background: var(--md-primary-fg-color--light);
+  color: #111;
+}
+
+/* The code: line numbers on the left, one colour per kind of word */
+.code-popup__code {
+  margin: 0; padding: 1rem 1rem 1rem 0; overflow: auto;
+  background: var(--md-code-bg-color);
+  font-size: 0.72rem; line-height: 1.55; tab-size: 4;
+  counter-reset: pyline;
+}
+.code-popup__code code { white-space: pre; background: none; color: var(--md-code-fg-color); }
+.py-line::before {
+  counter-increment: pyline; content: counter(pyline);
+  display: inline-block; width: 3.2em; padding-right: 1.4em; text-align: right;
+  color: var(--md-default-fg-color--lighter); user-select: none;
+}
+
+/* Light mode colours */
+.py-k { color: #af00db; }            /* keywords: if, for, def, import */
+.py-v { color: #0000ff; }            /* True, False, None, self */
+.py-b { color: #795e26; }            /* built-in functions: print, len */
+.py-f { color: #795e26; }            /* function names */
+.py-t { color: #267f99; }            /* class names */
+.py-s { color: #a31515; }            /* strings */
+.py-n { color: #098658; }            /* numbers */
+.py-c { color: #008000; font-style: italic; }   /* comments */
+.py-d { color: #795e26; }            /* decorators */
+
+/* Dark mode colours */
+[data-md-color-scheme="slate"] .py-k { color: #c586c0; }
+[data-md-color-scheme="slate"] .py-v { color: #569cd6; }
+[data-md-color-scheme="slate"] .py-b,
+[data-md-color-scheme="slate"] .py-f,
+[data-md-color-scheme="slate"] .py-d { color: #dcdcaa; }
+[data-md-color-scheme="slate"] .py-t { color: #4ec9b0; }
+[data-md-color-scheme="slate"] .py-s { color: #ce9178; }
+[data-md-color-scheme="slate"] .py-n { color: #b5cea8; }
+[data-md-color-scheme="slate"] .py-c { color: #6a9955; }
