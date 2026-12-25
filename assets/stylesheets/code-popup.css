@@ -1,5 +1,6 @@
-/* The popup that shows a .py file (assets/javascripts/code-popup.js).
-   It has its own file, so a browser that cached an older extra.css still gets these styles. */
+/* The popup that shows a code file (assets/javascripts/code-popup.js).
+   The same file in every notes repo: it only uses the theme's colours, so nothing needs to change.
+   Add it with  extra_css: - assets/stylesheets/code-popup.css  (see the top of code-popup.js). */
 
 .code-popup {
   width: fit-content;                        /* as wide as the code needs ... */

@@ -96,7 +96,7 @@ extra_css:
 # Math rendering for pymdownx.arithmatex ($...$ and $$...$$)
 extra_javascript:
   - assets/javascripts/mathjax.js                     # MathJax settings (and redraw after instant page changes)
-  - assets/javascripts/code-popup.js                  # Click a code file link and the code opens in a popup
+  - assets/javascripts/code-popup.js                  # Click a link to a code file and the code opens in a popup
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js  # MathJax itself, loaded from the web
 
 # Website menu: tabs, and the pages inside each tab, in this order

@@ -39,6 +39,7 @@ Topic-wise C++ notes. Every topic has **one** note that combines what I learned 
 - [Projects](910-Projects/README.md): practice projects
 - [Resources](950-Resources/README.md): reference card, coding patterns
 - [Archived](000-Archived/README.md): raw course material and archived OneNote/PDF notes
+- How to add new notes: [HOW-TO-ADD-NOTES.md](https://github.com/im-Rajat/CPP/blob/main/950-Resources/HOW-TO-ADD-NOTES.md)
 
 ## Sources
 
