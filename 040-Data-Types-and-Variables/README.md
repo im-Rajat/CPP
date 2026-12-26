@@ -493,14 +493,14 @@ int sum = (int)x + 1;  // `x` is explicitly converted to `int`
 #### Conversion using Cast operator / C++ Cast Operators
 - A Cast operator is an unary operator which forces one data type to be converted into another data type.
 
-1) `static_cast`: For well-defined and non-polymorphic type conversions (without runtime checks).
+1. `static_cast`: For well-defined and non-polymorphic type conversions (without runtime checks).
 
     ```cpp
     int a = 10;
     float b = static_cast<float>(a);
     ```
 
-2) `dynamic_cast`: For safe casting of pointers or references in polymorphic inheritance hierarchies. Only works with polymorphic classes (classes with virtual functions).
+2. `dynamic_cast`: For safe casting of pointers or references in polymorphic inheritance hierarchies. Only works with polymorphic classes (classes with virtual functions).
 
     ```cpp
     class Base { virtual void func() {} };
@@ -509,7 +509,7 @@ int sum = (int)x + 1;  // `x` is explicitly converted to `int`
     Derived* derivedPtr = dynamic_cast<Derived*>(basePtr);  // Downcasting
     ```
 
-3) `const_cast`: For adding or removing const or volatile qualifiers.
+3. `const_cast`: For adding or removing const or volatile qualifiers.
 
     ```cpp
     const int a = 10;
@@ -519,7 +519,7 @@ int sum = (int)x + 1;  // `x` is explicitly converted to `int`
 
     Modifying an object that was originally declared `const` through the cast pointer is undefined behavior. `const_cast` is only safe for writing when the original object was not `const`.
 
-4) `reinterpret_cast`: For low-level, bitwise reinterpretation of data types.
+4. `reinterpret_cast`: For low-level, bitwise reinterpretation of data types.
 
     ```cpp
     int a = 65;

@@ -1,0 +1,4 @@
+# Temporary notes files never need to be committed
+
+notes*
+temp*
